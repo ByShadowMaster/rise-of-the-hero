@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://level_village_001"]
+
+[ext_resource type="PackedScene" path="res://scenes/npcs/village_elder.tscn" id="1_elder"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/merchant.tscn" id="2_merchant"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/blacksmith.tscn" id="3_smith"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/healer.tscn" id="4_healer"]
+[ext_resource type="Script" path="res://scripts/world/spawn_point.gd" id="5_spawn"]
+
+[node name="Village" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 8, 0)
+shadow_enabled = true
+
+[node name="Ground" type="CSGBox3D" parent="."]
+use_collision = true
+size = Vector3(60, 1, 60)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
+script = ExtResource("5_spawn")
+spawn_id = &"village_player"
+is_player_spawn = true
+
+[node name="VillageElder" parent="." instance=ExtResource("1_elder")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -2)
+
+[node name="Merchant" parent="." instance=ExtResource("2_merchant")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+
+[node name="Blacksmith" parent="." instance=ExtResource("3_smith")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="Healer" parent="." instance=ExtResource("4_healer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 2)
+
+[node name="Exits" type="Node3D" parent="."]
+
+[node name="ToForest" type="Marker3D" parent="Exits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -28)

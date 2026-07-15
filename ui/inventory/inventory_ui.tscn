@@ -1,0 +1,95 @@
+[gd_scene load_steps=3 format=3 uid="uid://inventory_ui_001"]
+
+[ext_resource type="Script" path="res://ui/inventory/inventory_ui.gd" id="1_inv"]
+[ext_resource type="PackedScene" path="res://ui/common/panel_frame.tscn" id="2_frame"]
+
+[node name="InventoryUI" type="CanvasLayer"]
+layer = 40
+script = ExtResource("1_inv")
+
+[node name="PanelFrame" parent="." instance=ExtResource("2_frame")]
+unique_name_in_owner = true
+title = "Inventory"
+show_gold = true
+
+[node name="Body" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="Left" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="EquipmentTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+layout_mode = 2
+text = "Equipment"
+
+[node name="EquipmentGrid" type="GridContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 3
+
+[node name="StatsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Stats"
+
+[node name="DetailsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+size_flags_vertical = 3
+autowrap_mode = 3
+text = "Select an item."
+
+[node name="Actions" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="UseButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Use"
+
+[node name="EquipButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Equip"
+
+[node name="UnequipButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Unequip"
+
+[node name="HotbarButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Assign Hotbar"
+
+[node name="Right" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="BagTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Right"]
+layout_mode = 2
+text = "Bag"
+
+[node name="BagGrid" type="GridContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Right"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 5
+
+[node name="Hint" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.65, 0.6, 0.52, 1)
+text = "I toggle · Esc close · Equip gear to compare stats"
+horizontal_alignment = 1

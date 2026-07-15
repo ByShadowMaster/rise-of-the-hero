@@ -1,0 +1,74 @@
+[gd_scene load_steps=8 format=3 uid="uid://graybox_chest_001"]
+
+[ext_resource type="Script" path="res://scripts/interactables/chest.gd" id="1_chest"]
+[ext_resource type="Script" path="res://scripts/components/interactable_component.gd" id="2_interact"]
+[ext_resource type="Script" path="res://scripts/components/loot_drop_component.gd" id="3_loot"]
+[ext_resource type="Resource" path="res://data/loot_tables/village_chest_loot.tres" id="4_loot"]
+[ext_resource type="PackedScene" path="res://scenes/items/item_pickup.tscn" id="5_pickup"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_interact"]
+size = Vector3(2.2, 2.2, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_body"]
+size = Vector3(0.95, 0.42, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wood"]
+albedo_color = Color(0.52, 0.34, 0.18, 1)
+roughness = 0.88
+
+[sub_resource type="BoxMesh" id="BoxMesh_lid"]
+size = Vector3(0.98, 0.14, 0.74)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lid"]
+albedo_color = Color(0.62, 0.42, 0.22, 1)
+roughness = 0.8
+
+[sub_resource type="BoxMesh" id="BoxMesh_band"]
+size = Vector3(1.02, 0.08, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_metal"]
+albedo_color = Color(0.72, 0.68, 0.42, 1)
+metallic = 0.55
+roughness = 0.45
+
+[node name="Chest" type="Node3D"]
+script = ExtResource("1_chest")
+loot_table = ExtResource("4_loot")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+mesh = SubResource("BoxMesh_body")
+surface_material_override/0 = SubResource("StandardMaterial3D_wood")
+
+[node name="BandFront" type="MeshInstance3D" parent="Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0.32)
+mesh = SubResource("BoxMesh_band")
+surface_material_override/0 = SubResource("StandardMaterial3D_metal")
+
+[node name="LidPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, -0.35)
+
+[node name="Lid" type="MeshInstance3D" parent="LidPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0.35)
+mesh = SubResource("BoxMesh_lid")
+surface_material_override/0 = SubResource("StandardMaterial3D_lid")
+
+[node name="LidBand" type="MeshInstance3D" parent="LidPivot/Lid"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+mesh = SubResource("BoxMesh_band")
+surface_material_override/0 = SubResource("StandardMaterial3D_metal")
+
+[node name="InteractableComponent" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2_interact")
+prompt_text = "Open Chest"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+shape = SubResource("BoxShape3D_interact")
+
+[node name="LootDropComponent" type="Node" parent="."]
+script = ExtResource("3_loot")
+loot_table = ExtResource("4_loot")
+pickup_scene = ExtResource("5_pickup")

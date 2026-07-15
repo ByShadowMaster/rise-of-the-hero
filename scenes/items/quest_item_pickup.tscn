@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://pickup_quest_001"]
+
+[ext_resource type="PackedScene" path="res://scenes/items/item_pickup.tscn" id="1_pickup"]
+[ext_resource type="Resource" path="res://data/items/ancient_key_fragment.tres" id="2_item"]
+
+[node name="QuestItemPickup" instance=ExtResource("1_pickup")]
+item = ExtResource("2_item")
+quantity = 1

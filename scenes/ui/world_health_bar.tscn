@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://world_health_bar_001"]
+
+[ext_resource type="Script" path="res://scripts/ui/world_health_bar.gd" id="1_bar"]
+
+[node name="WorldHealthBar" type="Node3D"]
+script = ExtResource("1_bar")
+
+[node name="Background" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Fill" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.01)
+
+[node name="Label" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+pixel_size = 0.008
+text = "100 / 100"
+font_size = 48
+outline_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="AreaData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/area_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"cave"
+display_name = "Cave Region"
+scene_path = "res://scenes/levels/open_world/open_world.tscn"
+is_safe_zone = false
+connected_areas = Array[StringName]([&"forest", &"ruins"])

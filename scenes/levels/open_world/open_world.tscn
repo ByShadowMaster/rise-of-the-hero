@@ -1,0 +1,405 @@
+[gd_scene load_steps=45 format=3 uid="uid://open_world_001"]
+
+[ext_resource type="Script" path="res://scripts/world/open_world.gd" id="1_world"]
+[ext_resource type="Script" path="res://scripts/world/open_world_builder.gd" id="2_builder"]
+[ext_resource type="Script" path="res://scripts/world/open_world_streamer.gd" id="2b_stream"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://ui/hud/player_hud.tscn" id="4_hud"]
+[ext_resource type="PackedScene" path="res://ui/menus/pause_menu.tscn" id="5_pause"]
+[ext_resource type="PackedScene" path="res://ui/inventory/inventory_ui.tscn" id="6_inv"]
+[ext_resource type="Script" path="res://scripts/progression/experience_system.gd" id="7_xp"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/graybox_npc.tscn" id="8_npc"]
+[ext_resource type="Script" path="res://scripts/npc/elder_npc.gd" id="9_elder"]
+[ext_resource type="Script" path="res://scripts/npc/merchant_npc.gd" id="10_merchant"]
+[ext_resource type="Resource" path="res://data/shops/village_merchant.tres" id="11_shop"]
+[ext_resource type="Script" path="res://scripts/npc/blacksmith_npc.gd" id="12_smith"]
+[ext_resource type="Script" path="res://scripts/npc/healer_npc.gd" id="13_healer"]
+[ext_resource type="Script" path="res://scripts/npc/alchemist_npc.gd" id="13b_alchemist"]
+[ext_resource type="Script" path="res://scripts/npc/quest_giver_npc.gd" id="13c_giver"]
+[ext_resource type="Script" path="res://scripts/world/quest_pickup_spawner.gd" id="13d_pickups"]
+[ext_resource type="PackedScene" path="res://ui/crafting/crafting_ui.tscn" id="22b_craft"]
+[ext_resource type="PackedScene" path="res://scenes/interactables/graybox_chest.tscn" id="14_chest"]
+[ext_resource type="Script" path="res://scripts/world/spawn_point.gd" id="15_spawn"]
+[ext_resource type="Resource" path="res://data/enemies/slime.tres" id="16_slime"]
+[ext_resource type="Resource" path="res://data/enemies/wolf.tres" id="17_wolf"]
+[ext_resource type="Resource" path="res://data/enemies/forest_guardian.tres" id="18_boss"]
+[ext_resource type="Resource" path="res://data/enemies/spider_queen.tres" id="18b_queen"]
+[ext_resource type="Resource" path="res://data/enemies/ancient_knight.tres" id="18c_knight"]
+[ext_resource type="Resource" path="res://data/enemies/demon_general.tres" id="18d_general"]
+[ext_resource type="Resource" path="res://data/enemies/demon_king.tres" id="18e_king"]
+[ext_resource type="PackedScene" path="res://ui/story/ending_screen.tscn" id="18f_ending"]
+[ext_resource type="PackedScene" path="res://scenes/world/zone_volume.tscn" id="19_zone"]
+[ext_resource type="PackedScene" path="res://ui/boss/boss_health_bar.tscn" id="20_boss_ui"]
+[ext_resource type="PackedScene" path="res://ui/dialogue/dialogue_ui.tscn" id="21_dialogue"]
+[ext_resource type="PackedScene" path="res://ui/shops/shop_ui.tscn" id="22_shop_ui"]
+[ext_resource type="PackedScene" path="res://ui/shops/blacksmith_ui.tscn" id="23_smith_ui"]
+[ext_resource type="PackedScene" path="res://scenes/items/gold_pickup.tscn" id="24_gold"]
+[ext_resource type="PackedScene" path="res://scenes/items/potion_pickup.tscn" id="25_potion"]
+[ext_resource type="PackedScene" path="res://scenes/items/quest_item_pickup.tscn" id="26_quest"]
+[ext_resource type="Resource" path="res://data/loot_tables/village_chest_loot.tres" id="27_village_loot"]
+[ext_resource type="Resource" path="res://data/loot_tables/forest_chest_loot.tres" id="28_forest_loot"]
+[ext_resource type="Resource" path="res://data/loot_tables/dungeon_chest_loot.tres" id="29_dungeon_loot"]
+[ext_resource type="Resource" path="res://data/loot_tables/boss_chest_loot.tres" id="30_boss_loot"]
+[ext_resource type="PackedScene" path="res://ui/quests/quest_log_ui.tscn" id="31_quest_ui"]
+[ext_resource type="PackedScene" path="res://ui/chest/chest_ui.tscn" id="32_chest_ui"]
+[ext_resource type="PackedScene" path="res://ui/menus/death_screen.tscn" id="33_death"]
+
+[sub_resource type="Environment" id="Env_open"]
+background_mode = 1
+background_color = Color(0.55, 0.62, 0.72, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.62, 0.66, 0.7, 1)
+ambient_light_energy = 0.55
+tonemap_mode = 2
+glow_enabled = false
+fog_enabled = true
+fog_light_color = Color(0.62, 0.68, 0.72, 1)
+fog_density = 0.0045
+fog_sky_affect = 0.6
+adjustment_enabled = false
+
+[node name="OpenWorld" type="Node"]
+script = ExtResource("1_world")
+
+[node name="World" type="Node3D" parent="."]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="World"]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 40, 60, -80)
+shadow_enabled = true
+light_energy = 1.05
+directional_shadow_max_distance = 220.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World"]
+environment = SubResource("Env_open")
+
+[node name="OpenWorldBuilder" type="Node3D" parent="World"]
+script = ExtResource("2_builder")
+
+[node name="Chunks" type="Node3D" parent="World"]
+
+[node name="OpenWorldStreamer" type="Node" parent="World"]
+script = ExtResource("2b_stream")
+enabled = false
+load_radius = 180.0
+unload_radius = 230.0
+
+[node name="Enemies" type="Node3D" parent="World"]
+
+[node name="Zones" type="Node3D" parent="World"]
+
+[node name="VillageZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 48)
+zone_id = &"village"
+zone_display_name = "Village"
+zone_size = Vector3(72, 24, 56)
+
+[node name="ForestZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, -70)
+zone_id = &"forest"
+zone_display_name = "Great Forest"
+zone_size = Vector3(180, 30, 140)
+
+[node name="CaveZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140, 12, -90)
+zone_id = &"cave"
+zone_display_name = "Cave Region"
+zone_size = Vector3(96, 28, 92)
+
+[node name="RuinsZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, -210)
+zone_id = &"ruins"
+zone_display_name = "Ruined Kingdom"
+zone_size = Vector3(112, 28, 100)
+
+[node name="SwampZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -150, 8, -200)
+zone_id = &"swamp"
+zone_display_name = "Swamp"
+zone_size = Vector3(104, 24, 104)
+
+[node name="CorruptedZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 10, -330)
+zone_id = &"corrupted"
+zone_display_name = "Corrupted Lands"
+zone_size = Vector3(140, 28, 110)
+
+[node name="DemonCastleZone" parent="World/Zones" instance=ExtResource("19_zone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14, -440)
+zone_id = &"demon_castle"
+zone_display_name = "Demon Castle"
+zone_size = Vector3(92, 36, 80)
+
+[node name="NPCs" type="Node3D" parent="World"]
+
+[node name="VillageElder" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.2, 40)
+script = ExtResource("9_elder")
+npc_id = &"village_elder"
+display_name = "Village Elder"
+
+[node name="Merchant" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2.2, 40)
+script = ExtResource("10_merchant")
+npc_id = &"merchant"
+display_name = "Merchant"
+shop_data = ExtResource("11_shop")
+offered_quest_ids = Array[StringName]([&"side_v_lost_locket", &"side_v_ledger", &"side_f_stolen_relic"])
+
+[node name="Blacksmith" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 2.2, 50)
+script = ExtResource("12_smith")
+npc_id = &"blacksmith"
+display_name = "Blacksmith"
+offered_quest_ids = Array[StringName]([&"side_v_ore_to_forge", &"side_f_timber_and_ore", &"side_d_ore_delivery"])
+
+[node name="Healer" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 2.2, 50)
+script = ExtResource("13_healer")
+npc_id = &"healer"
+display_name = "Healer"
+offered_quest_ids = Array[StringName]([&"side_v_healer_supplies"])
+
+[node name="Alchemist" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2.2, 42)
+script = ExtResource("13b_alchemist")
+npc_id = &"alchemist"
+display_name = "Alchemist"
+offered_quest_ids = Array[StringName]([&"side_f_essence", &"side_f_venom", &"side_f_essence_delivery", &"side_d_ancient_bone", &"side_e_bone_and_crystal"])
+
+[node name="GuardCaptain" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 48)
+script = ExtResource("13c_giver")
+npc_id = &"guard_captain"
+display_name = "Guard Captain"
+offered_quest_ids = Array[StringName]([&"side_v_slime_patrol", &"side_v_wolf_hides", &"side_v_wolf_threat", &"side_d_clear_approach", &"side_d_endurance", &"side_e_purge"])
+
+[node name="Farmer" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 2.2, 44)
+script = ExtResource("13c_giver")
+npc_id = &"farmer"
+display_name = "Farmer"
+offered_quest_ids = Array[StringName]([&"side_v_wood_run", &"side_v_stone_load", &"side_v_lost_rake", &"side_d_stone_cache"])
+
+[node name="Hunter" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 2.2, 38)
+script = ExtResource("13c_giver")
+npc_id = &"hunter"
+display_name = "Hunter"
+offered_quest_ids = Array[StringName]([&"side_f_beast_cull", &"side_f_scout_forest", &"side_f_hunters_map", &"side_f_guardian_echo", &"side_f_cave_edge", &"side_e_swamp"])
+
+[node name="Scholar" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.2, 34)
+script = ExtResource("13c_giver")
+npc_id = &"scholar"
+display_name = "Scholar"
+offered_quest_ids = Array[StringName]([&"side_d_enter_cave", &"side_d_ore_veins", &"side_d_scholars_tome", &"side_d_ruins_scout", &"side_d_royal_signet", &"side_e_key_fragment"])
+
+[node name="Seer" parent="World/NPCs" instance=ExtResource("8_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2.2, 32)
+script = ExtResource("13c_giver")
+npc_id = &"seer"
+display_name = "Seer"
+offered_quest_ids = Array[StringName]([&"side_e_corrupted", &"side_e_demon_castle", &"side_e_demon_crystal", &"side_e_corrupted_amulet"])
+
+[node name="QuestPickups" type="Node3D" parent="World"]
+script = ExtResource("13d_pickups")
+
+[node name="WorldEvents" type="Node3D" parent="World"]
+
+[node name="Chests" type="Node3D" parent="World"]
+
+[node name="VillageChest" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 2.2, 54)
+chest_id = &"village_chest_1"
+loot_table = ExtResource("27_village_loot")
+
+[node name="ForestChestA" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35, 3, -95)
+chest_id = &"forest_chest_1"
+loot_table = ExtResource("28_forest_loot")
+
+[node name="ForestChestB" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 3, -115)
+chest_id = &"forest_chest_2"
+loot_table = ExtResource("28_forest_loot")
+
+[node name="CaveChestA" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 155, 9, -98)
+chest_id = &"dungeon_chest_1"
+loot_table = ExtResource("29_dungeon_loot")
+
+[node name="CaveChestB" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 162, 9, -110)
+chest_id = &"dungeon_chest_2"
+loot_table = ExtResource("29_dungeon_loot")
+
+[node name="BossChest" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3, -148)
+chest_id = &"boss_chest_reward"
+loot_table = ExtResource("30_boss_loot")
+
+[node name="RuinsChest" parent="World/Chests" instance=ExtResource("14_chest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 4, -230)
+chest_id = &"ruins_chest_1"
+loot_table = ExtResource("29_dungeon_loot")
+
+[node name="WorldPickups" type="Node3D" parent="World"]
+
+[node name="StarterGold" parent="World/WorldPickups" instance=ExtResource("24_gold")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.6, 46)
+
+[node name="StarterPotion" parent="World/WorldPickups" instance=ExtResource("25_potion")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.6, 46)
+
+[node name="StarterQuestItem" parent="World/WorldPickups" instance=ExtResource("26_quest")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 48)
+
+[node name="EnemySpawns" type="Node3D" parent="World"]
+
+[node name="ForestSlime1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 2, -55)
+script = ExtResource("15_spawn")
+spawn_id = &"forest_slime_1"
+enemy_data = ExtResource("16_slime")
+
+[node name="ForestSlime2" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 2, -75)
+script = ExtResource("15_spawn")
+spawn_id = &"forest_slime_2"
+enemy_data = ExtResource("16_slime")
+
+[node name="ForestWolf1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 2, -105)
+script = ExtResource("15_spawn")
+spawn_id = &"forest_wolf_1"
+enemy_data = ExtResource("17_wolf")
+
+[node name="ForestWolf2" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 2, -125)
+script = ExtResource("15_spawn")
+spawn_id = &"forest_wolf_2"
+enemy_data = ExtResource("17_wolf")
+
+[node name="CaveSlime1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 8, -85)
+script = ExtResource("15_spawn")
+spawn_id = &"dungeon_slime_1"
+enemy_data = ExtResource("16_slime")
+
+[node name="CaveSlime2" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 9, -105)
+script = ExtResource("15_spawn")
+spawn_id = &"dungeon_slime_2"
+enemy_data = ExtResource("16_slime")
+
+[node name="CaveWolf1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 160, 9, -92)
+script = ExtResource("15_spawn")
+spawn_id = &"dungeon_wolf_1"
+enemy_data = ExtResource("17_wolf")
+
+[node name="RuinsWolf1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 4, -220)
+script = ExtResource("15_spawn")
+spawn_id = &"dungeon_wolf_2"
+enemy_data = ExtResource("17_wolf")
+
+[node name="CorruptedSlime1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -320)
+script = ExtResource("15_spawn")
+spawn_id = &"dungeon_slime_3"
+enemy_data = ExtResource("16_slime")
+
+[node name="BossSpawn" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -145)
+script = ExtResource("15_spawn")
+spawn_id = &"forest_guardian"
+enemy_data = ExtResource("18_boss")
+
+[node name="SpiderQueenSpawn" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 155, 9, -95)
+script = ExtResource("15_spawn")
+spawn_id = &"spider_queen"
+enemy_data = ExtResource("18b_queen")
+
+[node name="AncientKnightSpawn" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -230)
+script = ExtResource("15_spawn")
+spawn_id = &"ancient_knight"
+enemy_data = ExtResource("18c_knight")
+
+[node name="DemonGeneralSpawn" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 4, -340)
+script = ExtResource("15_spawn")
+spawn_id = &"demon_general"
+enemy_data = ExtResource("18d_general")
+
+[node name="DemonKingSpawn" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -450)
+script = ExtResource("15_spawn")
+spawn_id = &"demon_king"
+enemy_data = ExtResource("18e_king")
+
+[node name="PlayerSpawn" type="Marker3D" parent="World"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 55)
+script = ExtResource("15_spawn")
+spawn_id = &"village_player"
+is_player_spawn = true
+
+[node name="Player" parent="World" instance=ExtResource("3_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 55)
+
+[node name="ExperienceSystem" type="Node" parent="World/Player"]
+script = ExtResource("7_xp")
+player_stats_path = NodePath("PlayerStats")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="PlayerHUD" parent="UI" instance=ExtResource("4_hud")]
+
+[node name="PauseMenu" parent="UI" instance=ExtResource("5_pause")]
+
+[node name="DeathScreen" parent="UI" instance=ExtResource("33_death")]
+
+[node name="InventoryUI" parent="UI" instance=ExtResource("6_inv")]
+
+[node name="QuestLogUI" parent="UI" instance=ExtResource("31_quest_ui")]
+
+[node name="ChestUI" parent="UI" instance=ExtResource("32_chest_ui")]
+
+[node name="DialogueUI" parent="." instance=ExtResource("21_dialogue")]
+
+[node name="ShopUI" parent="." instance=ExtResource("22_shop_ui")]
+
+[node name="BlacksmithUI" parent="." instance=ExtResource("23_smith_ui")]
+
+[node name="CraftingUI" parent="." instance=ExtResource("22b_craft")]
+
+[node name="BossHealthBar" parent="UI" instance=ExtResource("20_boss_ui")]
+
+[node name="EndingScreen" parent="UI" instance=ExtResource("18f_ending")]
+
+[node name="ZoneLabel" type="Label" parent="UI"]
+unique_name_in_owner = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -300.0
+offset_top = 64.0
+offset_right = -24.0
+offset_bottom = 92.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 16
+text = "Zone: Village (Safe)"
+horizontal_alignment = 2
+
+[node name="FlowHint" type="Label" parent="UI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -160.0
+offset_right = 560.0
+offset_bottom = -120.0
+theme_override_font_sizes/font_size = 12
+text = "Elder starts the campaign. I Inventory | J Quests/Codex | E Interact | Esc Pause"

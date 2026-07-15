@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"stolen_relic"
+display_name = "Stolen Relic"
+description = "A small relic taken from the village shrine."
+item_type = 2
+rarity = 1
+max_stack = 1
+sell_value = 0
+buy_value = 0
+is_unique = true

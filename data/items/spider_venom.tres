@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/material_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"spider_venom"
+display_name = "Spider Venom"
+description = "Potent toxin distilled for alchemy."
+item_type = 4
+rarity = 1
+max_stack = 20
+sell_value = 14
+buy_value = 40

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LevelCurveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/level_curve_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+experience_per_level = PackedInt32Array(100, 200, 350, 500, 750, 1000, 1400, 1900)
+health_per_level = 10
+attack_per_level = 2
+defense_per_level = 1

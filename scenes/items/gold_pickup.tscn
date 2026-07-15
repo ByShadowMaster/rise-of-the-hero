@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://pickup_gold_001"]
+
+[ext_resource type="PackedScene" path="res://scenes/items/item_pickup.tscn" id="1_pickup"]
+
+[node name="GoldPickup" instance=ExtResource("1_pickup")]
+gold_amount = 15
+quantity = 0

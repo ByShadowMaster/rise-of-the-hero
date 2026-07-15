@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"knight_sword"
+display_name = "Knight Sword"
+description = "A knight's arming sword reinforced with ancient materials."
+item_type = 0
+rarity = 2
+max_stack = 1
+sell_value = 120
+buy_value = 360
+equipment_slot = 4
+attack_bonus = 18
+damage = 18
+attack_cooldown = 0.42

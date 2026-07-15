@@ -1,0 +1,43 @@
+Audio asset map (swap files in place; keep filenames)
+
+Player SFX
+  audio/sfx/footstep.wav
+  audio/sfx/player_jump.wav
+  audio/sfx/sword_swing.wav          (player_attack)
+  audio/sfx/player_hit.wav
+  audio/sfx/player_death.wav
+
+Enemy SFX
+  audio/sfx/enemy_aggro.wav
+  audio/sfx/enemy_attack.wav
+  audio/sfx/enemy_hit.wav
+  audio/sfx/hit.wav                  (generic fallback)
+  audio/sfx/enemy_death.wav
+
+UI SFX
+  audio/sfx/ui_click.wav
+  audio/sfx/ui_inventory_open.wav
+  audio/sfx/ui_inventory_close.wav
+  audio/sfx/ui_quest_complete.wav
+  audio/sfx/ui_level_up.wav
+
+Boss
+  audio/sfx/boss_intro.wav
+  audio/music/boss_theme.wav
+  audio/sfx/boss_defeat.wav
+
+Ambient beds
+  audio/ambient/forest.wav
+  audio/ambient/wind.wav
+  audio/ambient/river.wav
+  audio/ambient/dungeon.wav
+  audio/ambient/cave.wav
+  audio/ambient/village.wav
+
+Other
+  audio/sfx/chest_open.wav
+  audio/sfx/merchant_open.wav
+  audio/sfx/merchant_coin.wav
+
+Registry: scripts/audio/audio_catalog.gd
+Regenerate placeholders: tools/generate_audio_placeholders.ps1

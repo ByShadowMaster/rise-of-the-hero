@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="ShopData" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/shop_offer_data.gd" id="2_offer_script"]
+[ext_resource type="Resource" path="res://data/shops/offer_health_potion.tres" id="3_potion"]
+[ext_resource type="Resource" path="res://data/shops/offer_iron_sword.tres" id="4_sword"]
+[ext_resource type="Resource" path="res://data/items/wood.tres" id="5_wood"]
+[ext_resource type="Resource" path="res://data/items/iron_ore.tres" id="6_ore"]
+
+[sub_resource type="Resource" id="Offer_wood"]
+script = ExtResource("2_offer_script")
+item = ExtResource("5_wood")
+stock = 12
+price_override = 6
+
+[sub_resource type="Resource" id="Offer_ore"]
+script = ExtResource("2_offer_script")
+item = ExtResource("6_ore")
+stock = 6
+price_override = 14
+
+[resource]
+script = ExtResource("1")
+id = &"traveling_merchant"
+shop_name = "Traveling Merchant"
+offers = Array[ExtResource("2_offer_script")]([ExtResource("3_potion"), ExtResource("4_sword"), SubResource("Offer_wood"), SubResource("Offer_ore")])
+buys_from_player = true
+buy_price_multiplier = 0.55

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"demon_slayer_sword"
+display_name = "Demon Slayer Sword"
+description = "A legendary blade tempering demon crystal into cutting light."
+item_type = 0
+rarity = 3
+max_stack = 1
+sell_value = 300
+buy_value = 0
+equipment_slot = 4
+attack_bonus = 28
+damage = 28
+attack_cooldown = 0.38

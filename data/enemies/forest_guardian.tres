@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/boss_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/boss_attack_data.gd" id="2_atk"]
+[ext_resource type="Resource" path="res://data/loot_tables/forest_guardian_loot.tres" id="3_loot"]
+[ext_resource type="Resource" path="res://data/items/seal_fragment_verdant.tres" id="4_key"]
+[ext_resource type="PackedScene" path="res://scenes/bosses/forest_guardian.tscn" id="5_scene"]
+[ext_resource type="Resource" path="res://data/items/guardian_heart.tres" id="6_unique"]
+
+[sub_resource type="Resource" id="BossAttack_melee"]
+script = ExtResource("2_atk")
+id = &"melee"
+attack_type = 0
+weight = 1.4
+damage = 18
+knockback = 8.0
+cooldown = 1.15
+active_duration = 0.35
+windup_duration = 0.22
+range_min = 0.0
+range_max = 3.2
+
+[sub_resource type="Resource" id="BossAttack_charge"]
+script = ExtResource("2_atk")
+id = &"charge"
+attack_type = 1
+weight = 1.0
+damage = 28
+knockback = 14.0
+cooldown = 2.4
+active_duration = 0.75
+windup_duration = 0.45
+range_min = 3.0
+range_max = 14.0
+charge_speed = 16.0
+charge_duration = 0.8
+
+[resource]
+script = ExtResource("1")
+id = &"forest_guardian"
+display_name = "Forest Guardian"
+max_health = 500
+attack_damage = 18
+defense = 6
+move_speed = 3.4
+detection_range = 18.0
+attack_range = 3.0
+attack_cooldown = 1.2
+experience_reward = 250
+gold_reward_min = 80
+gold_reward_max = 140
+loot_table = ExtResource("3_loot")
+scene = ExtResource("5_scene")
+boss_health_bar_title = "Forest Guardian"
+intro_text = "Roots tear free of earth — the Forest Guardian stands between you and the Verdant Fragment."
+defeat_text = "The forest sighs. The Verdant Fragment pulses into your keeping."
+unique_reward = ExtResource("6_unique")
+progression_item = ExtResource("4_key")
+body_color = Color(0.28, 0.42, 0.22, 1)
+attack_ids = PackedStringArray("melee", "charge")
+attacks = Array[ExtResource("2_atk")]([SubResource("BossAttack_melee"), SubResource("BossAttack_charge")])
+phase_health_thresholds = PackedFloat32Array(0.66, 0.33)
+melee_range = 3.0
+engage_range = 13.0
+show_world_health_bar = false

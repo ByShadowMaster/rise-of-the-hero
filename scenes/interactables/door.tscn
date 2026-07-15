@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://door_001"]
+
+[ext_resource type="Script" path="res://scripts/interactables/door.gd" id="1_door"]
+[ext_resource type="Script" path="res://scripts/components/interactable_component.gd" id="2_interact"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_interact"]
+size = Vector3(2, 3, 2)
+
+[node name="Door" type="Node3D"]
+script = ExtResource("1_door")
+
+[node name="InteractableComponent" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2_interact")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent"]
+shape = SubResource("BoxShape3D_interact")

@@ -1,0 +1,11 @@
+[gd_scene load_steps=4 format=3 uid="uid://npc_merchant_001"]
+
+[ext_resource type="PackedScene" path="res://scenes/npcs/graybox_npc.tscn" id="1_npc"]
+[ext_resource type="Script" path="res://scripts/npc/merchant_npc.gd" id="2_merchant"]
+[ext_resource type="Resource" path="res://data/shops/village_merchant.tres" id="3_shop"]
+
+[node name="Merchant" instance=ExtResource("1_npc")]
+script = ExtResource("2_merchant")
+npc_id = &"merchant"
+display_name = "Merchant"
+shop_data = ExtResource("3_shop")

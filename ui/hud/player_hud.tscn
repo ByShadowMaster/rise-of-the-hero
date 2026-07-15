@@ -1,0 +1,145 @@
+[gd_scene load_steps=5 format=3 uid="uid://player_hud_001"]
+
+[ext_resource type="Script" path="res://ui/hud/player_hud.gd" id="1_hud"]
+[ext_resource type="PackedScene" path="res://ui/common/stat_bar.tscn" id="2_bar"]
+[ext_resource type="PackedScene" path="res://ui/common/gold_counter.tscn" id="3_gold"]
+[ext_resource type="PackedScene" path="res://ui/common/hotbar.tscn" id="4_hotbar"]
+
+[node name="PlayerHUD" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LeftStack" type="VBoxContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -130.0
+offset_right = 300.0
+offset_bottom = -24.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="LevelLabel" type="Label" parent="Root/LeftStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Lv 1"
+
+[node name="HealthBar" parent="Root/LeftStack" instance=ExtResource("2_bar")]
+unique_name_in_owner = true
+layout_mode = 2
+bar_height = 18.0
+
+[node name="ExperienceBar" parent="Root/LeftStack" instance=ExtResource("2_bar")]
+unique_name_in_owner = true
+layout_mode = 2
+bar_height = 10.0
+
+[node name="GoldAnchor" type="Control" parent="Root"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -180.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 56.0
+grow_horizontal = 0
+mouse_filter = 2
+
+[node name="GoldCounter" parent="Root/GoldAnchor" instance=ExtResource("3_gold")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -140.0
+offset_right = 0.0
+offset_bottom = 28.0
+grow_horizontal = 0
+
+[node name="QuestTracker" type="Label" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 96.0
+offset_right = -24.0
+offset_bottom = 160.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 13
+text = ""
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="Hotbar" parent="Root" instance=ExtResource("4_hotbar")]
+layout_mode = 1
+
+[node name="InteractLabel" type="Label" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = 36.0
+offset_right = 160.0
+offset_bottom = 68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "[E] Interact"
+horizontal_alignment = 1
+
+[node name="HitMarker" type="Label" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -80.0
+offset_right = 40.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.35, 0.25, 1)
+theme_override_font_sizes/font_size = 28
+text = "-10"
+horizontal_alignment = 1
+
+[node name="PickupLabel" type="Label" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = 72.0
+offset_right = 200.0
+offset_bottom = 104.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "Notice"
+horizontal_alignment = 1

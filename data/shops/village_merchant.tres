@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ShopData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/shop_offer_data.gd" id="2_offer_script"]
+[ext_resource type="Resource" path="res://data/shops/offer_health_potion.tres" id="3_potion"]
+[ext_resource type="Resource" path="res://data/shops/offer_iron_sword.tres" id="4_sword"]
+
+[resource]
+script = ExtResource("1")
+id = &"village_merchant"
+shop_name = "Village Merchant"
+offers = Array[ExtResource("2_offer_script")]([ExtResource("3_potion"), ExtResource("4_sword")])
+buys_from_player = true
+buy_price_multiplier = 0.5

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"steel_sword"
+display_name = "Steel Sword"
+description = "A tempered blade forged from refined iron and bone."
+item_type = 0
+rarity = 1
+max_stack = 1
+sell_value = 60
+buy_value = 180
+equipment_slot = 4
+attack_bonus = 12
+damage = 12
+attack_cooldown = 0.45

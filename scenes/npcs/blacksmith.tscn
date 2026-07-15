@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://npc_blacksmith_001"]
+
+[ext_resource type="PackedScene" path="res://scenes/npcs/graybox_npc.tscn" id="1_npc"]
+[ext_resource type="Script" path="res://scripts/npc/blacksmith_npc.gd" id="2_smith"]
+
+[node name="Blacksmith" instance=ExtResource("1_npc")]
+script = ExtResource("2_smith")
+npc_id = &"blacksmith"
+display_name = "Blacksmith"

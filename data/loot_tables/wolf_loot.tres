@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="LootTableData" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/loot_table_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/loot_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://data/items/wolf_pelt.tres" id="3_pelt"]
+[ext_resource type="Resource" path="res://data/items/wolf_fang.tres" id="4_fang"]
+[ext_resource type="Resource" path="res://data/items/health_potion.tres" id="5_potion"]
+
+[sub_resource type="Resource" id="Entry_pelt"]
+script = ExtResource("2")
+item = ExtResource("3_pelt")
+drop_chance = 0.75
+min_quantity = 1
+max_quantity = 2
+
+[sub_resource type="Resource" id="Entry_potion"]
+script = ExtResource("2")
+item = ExtResource("5_potion")
+drop_chance = 0.22
+min_quantity = 1
+max_quantity = 1
+
+[sub_resource type="Resource" id="Rare_fang"]
+script = ExtResource("2")
+item = ExtResource("4_fang")
+drop_chance = 0.7
+min_quantity = 1
+max_quantity = 1
+is_rare_drop = true
+
+[sub_resource type="Resource" id="Rare_equip"]
+script = ExtResource("2")
+drop_chance = 0.4
+is_rare_drop = true
+drop_equipment = true
+equipment_slot = 3
+forced_rarity = 1
+
+[resource]
+script = ExtResource("1")
+entries = Array[ExtResource("2")]([SubResource("Entry_pelt"), SubResource("Entry_potion")])
+rare_entries = Array[ExtResource("2")]([SubResource("Rare_fang"), SubResource("Rare_equip")])
+rare_roll_chance = 0.18
+guaranteed_gold_min = 2
+guaranteed_gold_max = 7
+equipment_drop_chance = 0.12
+equipment_luck = 0.05

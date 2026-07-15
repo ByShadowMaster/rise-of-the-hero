@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="LootTableData" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/loot_table_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/loot_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://data/items/health_potion.tres" id="3_potion"]
+[ext_resource type="Resource" path="res://data/items/wolf_pelt.tres" id="4_pelt"]
+[ext_resource type="Resource" path="res://data/items/slime_gel.tres" id="5_gel"]
+[ext_resource type="Resource" path="res://data/items/wood.tres" id="6_wood"]
+[ext_resource type="Resource" path="res://data/items/stone.tres" id="7_stone"]
+
+[sub_resource type="Resource" id="Entry_potion"]
+script = ExtResource("2")
+item = ExtResource("3_potion")
+drop_chance = 0.95
+min_quantity = 1
+max_quantity = 3
+
+[sub_resource type="Resource" id="Entry_pelt"]
+script = ExtResource("2")
+item = ExtResource("4_pelt")
+drop_chance = 0.55
+min_quantity = 1
+max_quantity = 2
+
+[sub_resource type="Resource" id="Entry_gel"]
+script = ExtResource("2")
+item = ExtResource("5_gel")
+drop_chance = 0.5
+min_quantity = 1
+max_quantity = 3
+
+[sub_resource type="Resource" id="Entry_wood"]
+script = ExtResource("2")
+item = ExtResource("6_wood")
+drop_chance = 0.9
+min_quantity = 2
+max_quantity = 5
+
+[sub_resource type="Resource" id="Entry_stone"]
+script = ExtResource("2")
+item = ExtResource("7_stone")
+drop_chance = 0.75
+min_quantity = 1
+max_quantity = 3
+
+[sub_resource type="Resource" id="Rare_equip"]
+script = ExtResource("2")
+drop_chance = 0.7
+is_rare_drop = true
+drop_equipment = true
+forced_rarity = 1
+
+[resource]
+script = ExtResource("1")
+entries = Array[ExtResource("2")]([SubResource("Entry_potion"), SubResource("Entry_pelt"), SubResource("Entry_gel"), SubResource("Entry_wood"), SubResource("Entry_stone")])
+rare_entries = Array[ExtResource("2")]([SubResource("Rare_equip")])
+rare_roll_chance = 0.28
+guaranteed_gold_min = 25
+guaranteed_gold_max = 55
+equipment_drop_chance = 0.35
+equipment_luck = 0.08

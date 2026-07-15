@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://ui_gold_001"]
+
+[ext_resource type="Script" path="res://ui/common/gold_counter.gd" id="1_gold"]
+
+[node name="GoldCounter" type="HBoxContainer"]
+theme_override_constants/separation = 6
+script = ExtResource("1_gold")
+
+[node name="IconLabel" type="Label" parent="."]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.82, 0.35, 1)
+theme_override_font_sizes/font_size = 14
+text = "GOLD"
+
+[node name="ValueLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "0"

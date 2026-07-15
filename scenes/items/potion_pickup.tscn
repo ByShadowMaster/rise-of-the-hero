@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://pickup_potion_001"]
+
+[ext_resource type="PackedScene" path="res://scenes/items/item_pickup.tscn" id="1_pickup"]
+[ext_resource type="Resource" path="res://data/items/health_potion.tres" id="2_item"]
+
+[node name="PotionPickup" instance=ExtResource("1_pickup")]
+item = ExtResource("2_item")
+quantity = 1

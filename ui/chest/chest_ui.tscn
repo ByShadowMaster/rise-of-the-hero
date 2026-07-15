@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://chest_ui_001"]
+
+[ext_resource type="Script" path="res://ui/chest/chest_ui.gd" id="1_chest"]
+[ext_resource type="PackedScene" path="res://ui/common/panel_frame.tscn" id="2_frame"]
+
+[node name="ChestUI" type="CanvasLayer"]
+layer = 40
+script = ExtResource("1_chest")
+
+[node name="PanelFrame" parent="." instance=ExtResource("2_frame")]
+unique_name_in_owner = true
+title = "Chest"
+show_gold = true
+
+[node name="LootRow" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="StatusLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Loot"
+horizontal_alignment = 1
+
+[node name="TakeAllButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Take All"

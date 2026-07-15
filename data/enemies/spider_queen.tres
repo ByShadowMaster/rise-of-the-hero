@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/boss_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/boss_attack_data.gd" id="2_atk"]
+[ext_resource type="Resource" path="res://data/loot_tables/forest_guardian_loot.tres" id="3_loot"]
+[ext_resource type="Resource" path="res://data/items/seal_fragment_venom.tres" id="4_key"]
+[ext_resource type="PackedScene" path="res://scenes/bosses/story_boss.tscn" id="5_scene"]
+[ext_resource type="Resource" path="res://data/items/queens_fang.tres" id="6_unique"]
+
+[sub_resource type="Resource" id="BossAttack_melee"]
+script = ExtResource("2_atk")
+id = &"melee"
+attack_type = 0
+weight = 1.5
+damage = 22
+knockback = 7.0
+cooldown = 1.05
+active_duration = 0.32
+windup_duration = 0.2
+range_min = 0.0
+range_max = 3.4
+
+[sub_resource type="Resource" id="BossAttack_charge"]
+script = ExtResource("2_atk")
+id = &"pounce"
+attack_type = 1
+weight = 1.1
+damage = 32
+knockback = 12.0
+cooldown = 2.2
+active_duration = 0.7
+windup_duration = 0.4
+range_min = 2.5
+range_max = 13.0
+charge_speed = 17.0
+charge_duration = 0.75
+
+[resource]
+script = ExtResource("1")
+id = &"spider_queen"
+display_name = "Spider Queen"
+max_health = 650
+attack_damage = 22
+defense = 7
+move_speed = 3.8
+detection_range = 20.0
+attack_range = 3.2
+attack_cooldown = 1.1
+experience_reward = 350
+gold_reward_min = 100
+gold_reward_max = 170
+loot_table = ExtResource("3_loot")
+scene = ExtResource("5_scene")
+boss_health_bar_title = "Spider Queen"
+intro_text = "Silk whispers in the dark — the Spider Queen descends to guard the Venom Fragment."
+defeat_text = "The web falls silent. The Venom Fragment is yours."
+unique_reward = ExtResource("6_unique")
+progression_item = ExtResource("4_key")
+attack_ids = PackedStringArray("melee", "pounce")
+attacks = Array[ExtResource("2_atk")]([SubResource("BossAttack_melee"), SubResource("BossAttack_charge")])
+phase_health_thresholds = PackedFloat32Array(0.6, 0.3)
+melee_range = 3.2
+engage_range = 14.0
+show_world_health_bar = false
+body_color = Color(0.35, 0.12, 0.42, 1)

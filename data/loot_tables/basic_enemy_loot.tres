@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="LootTableData" format=3 uid="uid://dck5c87odl75c"]
+
+[ext_resource type="Script" uid="uid://bhf26n3w7swlu" path="res://scripts/resources/loot_table_data.gd" id="1"]
+[ext_resource type="Script" uid="uid://b6v81q5x2fgwi" path="res://scripts/resources/loot_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://data/items/health_potion.tres" id="3_potion"]
+
+[sub_resource type="Resource" id="LootEntry_potion"]
+script = ExtResource("2")
+item = ExtResource("3_potion")
+drop_chance = 0.25
+
+[resource]
+script = ExtResource("1")
+entries = Array[ExtResource("2")]([SubResource("LootEntry_potion")])
+guaranteed_gold_min = 1
+guaranteed_gold_max = 5

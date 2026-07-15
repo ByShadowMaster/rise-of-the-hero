@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/boss_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/boss_attack_data.gd" id="2_atk"]
+[ext_resource type="Resource" path="res://data/loot_tables/forest_guardian_loot.tres" id="3_loot"]
+[ext_resource type="Resource" path="res://data/items/seal_fragment_ashen.tres" id="4_key"]
+[ext_resource type="PackedScene" path="res://scenes/bosses/story_boss.tscn" id="5_scene"]
+[ext_resource type="Resource" path="res://data/items/ashen_oath_crest.tres" id="6_unique"]
+
+[sub_resource type="Resource" id="BossAttack_melee"]
+script = ExtResource("2_atk")
+id = &"cleave"
+attack_type = 0
+weight = 1.6
+damage = 26
+knockback = 10.0
+cooldown = 1.2
+active_duration = 0.38
+windup_duration = 0.28
+range_min = 0.0
+range_max = 3.6
+
+[sub_resource type="Resource" id="BossAttack_charge"]
+script = ExtResource("2_atk")
+id = &"oathcharge"
+attack_type = 1
+weight = 1.0
+damage = 36
+knockback = 16.0
+cooldown = 2.6
+active_duration = 0.8
+windup_duration = 0.5
+range_min = 3.0
+range_max = 15.0
+charge_speed = 15.0
+charge_duration = 0.85
+
+[resource]
+script = ExtResource("1")
+id = &"ancient_knight"
+display_name = "Ancient Knight"
+max_health = 800
+attack_damage = 26
+defense = 10
+move_speed = 3.2
+detection_range = 18.0
+attack_range = 3.4
+attack_cooldown = 1.25
+experience_reward = 450
+gold_reward_min = 120
+gold_reward_max = 200
+loot_table = ExtResource("3_loot")
+scene = ExtResource("5_scene")
+boss_health_bar_title = "Ancient Knight"
+intro_text = "A hollow helmet turns — the Ancient Knight rises to honor his final oath."
+defeat_text = "Armor collapses into dust. The Ashen Fragment is free."
+unique_reward = ExtResource("6_unique")
+progression_item = ExtResource("4_key")
+attack_ids = PackedStringArray("cleave", "oathcharge")
+attacks = Array[ExtResource("2_atk")]([SubResource("BossAttack_melee"), SubResource("BossAttack_charge")])
+phase_health_thresholds = PackedFloat32Array(0.55, 0.28)
+melee_range = 3.4
+engage_range = 14.0
+show_world_health_bar = false
+body_color = Color(0.55, 0.52, 0.48, 1)

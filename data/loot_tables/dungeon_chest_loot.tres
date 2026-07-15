@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="LootTableData" load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/loot_table_data.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/resources/loot_entry.gd" id="2"]
+[ext_resource type="Resource" path="res://data/items/health_potion.tres" id="3_potion"]
+[ext_resource type="Resource" path="res://data/items/iron_ore.tres" id="4_ore"]
+[ext_resource type="Resource" path="res://data/items/spider_venom.tres" id="5_venom"]
+[ext_resource type="Resource" path="res://data/items/ancient_bone.tres" id="6_bone"]
+[ext_resource type="Resource" path="res://data/items/stone.tres" id="7_stone"]
+
+[sub_resource type="Resource" id="Entry_potion"]
+script = ExtResource("2")
+item = ExtResource("3_potion")
+drop_chance = 1.0
+min_quantity = 2
+max_quantity = 4
+
+[sub_resource type="Resource" id="Entry_ore"]
+script = ExtResource("2")
+item = ExtResource("4_ore")
+drop_chance = 0.85
+min_quantity = 2
+max_quantity = 4
+
+[sub_resource type="Resource" id="Entry_venom"]
+script = ExtResource("2")
+item = ExtResource("5_venom")
+drop_chance = 0.55
+min_quantity = 1
+max_quantity = 2
+
+[sub_resource type="Resource" id="Entry_bone"]
+script = ExtResource("2")
+item = ExtResource("6_bone")
+drop_chance = 0.45
+min_quantity = 1
+max_quantity = 2
+
+[sub_resource type="Resource" id="Entry_stone"]
+script = ExtResource("2")
+item = ExtResource("7_stone")
+drop_chance = 0.7
+min_quantity = 2
+max_quantity = 4
+
+[sub_resource type="Resource" id="Rare_equip"]
+script = ExtResource("2")
+drop_chance = 0.75
+is_rare_drop = true
+drop_equipment = true
+forced_rarity = 1
+
+[resource]
+script = ExtResource("1")
+entries = Array[ExtResource("2")]([SubResource("Entry_potion"), SubResource("Entry_ore"), SubResource("Entry_venom"), SubResource("Entry_bone"), SubResource("Entry_stone")])
+rare_entries = Array[ExtResource("2")]([SubResource("Rare_equip")])
+rare_roll_chance = 0.35
+guaranteed_gold_min = 40
+guaranteed_gold_max = 80
+equipment_drop_chance = 0.45
+equipment_luck = 0.12

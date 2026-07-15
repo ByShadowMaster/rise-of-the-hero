@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"farmers_rake"
+display_name = "Farmers Rake"
+description = "A sturdy wooden rake lost north of the village."
+item_type = 2
+rarity = 1
+max_stack = 1
+sell_value = 0
+buy_value = 0
+is_unique = true

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"ancient_key_fragment"
+display_name = "Ancient Key Fragment"
+description = "One piece of the key to the Demon Castle."
+item_type = 2
+max_stack = 4
+is_unique = false

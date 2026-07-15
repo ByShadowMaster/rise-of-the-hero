@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MaterialData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/material_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"iron_ore"
+display_name = "Iron Ore"
+description = "Unrefined ore mined from caves and ruins."
+item_type = 4
+rarity = 0
+max_stack = 50
+sell_value = 5
+buy_value = 15

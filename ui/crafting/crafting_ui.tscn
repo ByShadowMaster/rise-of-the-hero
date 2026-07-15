@@ -1,0 +1,76 @@
+[gd_scene load_steps=3 format=3 uid="uid://crafting_ui_001"]
+
+[ext_resource type="Script" path="res://ui/crafting/crafting_ui.gd" id="1_craft"]
+[ext_resource type="PackedScene" path="res://ui/common/panel_frame.tscn" id="2_frame"]
+
+[node name="CraftingUI" type="CanvasLayer"]
+layer = 40
+script = ExtResource("1_craft")
+
+[node name="PanelFrame" parent="." instance=ExtResource("2_frame")]
+unique_name_in_owner = true
+title = "Crafting"
+show_gold = true
+
+[node name="Body" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="RecipeCol" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RecipeTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/RecipeCol"]
+layout_mode = 2
+text = "Recipes"
+
+[node name="RecipeList" type="ItemList" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/RecipeCol"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 280)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="DetailCol" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="PreviewLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailCol"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Select a recipe."
+
+[node name="RequirementsTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailCol"]
+layout_mode = 2
+text = "Materials"
+
+[node name="RequirementsBox" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailCol"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="MissingLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailCol"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = ""
+
+[node name="CraftButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailCol"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Craft"
+
+[node name="UpgradesButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailCol"]
+unique_name_in_owner = true
+layout_mode = 2
+visible = false
+text = "Gold Upgrades"
+
+[node name="StatusLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+text = ""

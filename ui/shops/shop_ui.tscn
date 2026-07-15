@@ -1,0 +1,71 @@
+[gd_scene load_steps=3 format=3 uid="uid://shop_ui_001"]
+
+[ext_resource type="Script" path="res://ui/shops/shop_ui.gd" id="1_shop"]
+[ext_resource type="PackedScene" path="res://ui/common/panel_frame.tscn" id="2_frame"]
+
+[node name="ShopUI" type="CanvasLayer"]
+layer = 40
+script = ExtResource("1_shop")
+
+[node name="PanelFrame" parent="." instance=ExtResource("2_frame")]
+unique_name_in_owner = true
+title = "Merchant"
+show_gold = true
+
+[node name="Columns" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="SellCol" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="SellTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns/SellCol"]
+layout_mode = 2
+text = "Your Items (Sell)"
+
+[node name="SellList" type="ItemList" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns/SellCol"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 260)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SellButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns/SellCol"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Sell"
+
+[node name="BuyCol" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="BuyTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns/BuyCol"]
+layout_mode = 2
+text = "For Sale"
+
+[node name="BuyList" type="ItemList" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns/BuyCol"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 260)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BuyButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Columns/BuyCol"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Buy"
+
+[node name="DetailsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+autowrap_mode = 3
+text = "Select an item."
+
+[node name="StatusLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+text = ""
+horizontal_alignment = 1

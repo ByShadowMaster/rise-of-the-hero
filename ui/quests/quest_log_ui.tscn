@@ -1,0 +1,69 @@
+[gd_scene load_steps=3 format=3 uid="uid://quest_log_ui_001"]
+
+[ext_resource type="Script" path="res://ui/quests/quest_log_ui.gd" id="1_quest"]
+[ext_resource type="PackedScene" path="res://ui/common/panel_frame.tscn" id="2_frame"]
+
+[node name="QuestLogUI" type="CanvasLayer"]
+layer = 40
+script = ExtResource("1_quest")
+
+[node name="PanelFrame" parent="." instance=ExtResource("2_frame")]
+unique_name_in_owner = true
+title = "Quest Journal"
+show_gold = false
+
+[node name="ModeRow" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ModeQuests" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/ModeRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Quests"
+
+[node name="ModeLore" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/ModeRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Codex"
+
+[node name="Body" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 16
+
+[node name="QuestList" type="ItemList" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 360)
+layout_mode = 2
+
+[node name="Detail" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="QuestTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Quest"
+
+[node name="QuestBody" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Description"
+
+[node name="ObjectivesLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+autowrap_mode = 3
+text = "OBJECTIVES"
+
+[node name="RewardsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "REWARDS"

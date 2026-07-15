@@ -1,0 +1,118 @@
+[gd_scene load_steps=19 format=3 uid="uid://player_scene_001"]
+
+[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/player/player_stats.gd" id="2_stats"]
+[ext_resource type="Script" path="res://scripts/player/player_combat.gd" id="3_combat"]
+[ext_resource type="Script" path="res://scripts/components/health_component.gd" id="4_health"]
+[ext_resource type="Script" path="res://scripts/components/hurtbox_component.gd" id="5_hurtbox"]
+[ext_resource type="Script" path="res://scripts/components/hitbox_component.gd" id="6_hitbox"]
+[ext_resource type="Resource" path="res://data/progression/default_player_stats.tres" id="7_stats_data"]
+[ext_resource type="Resource" path="res://data/progression/default_level_curve.tres" id="8_curve"]
+[ext_resource type="Script" path="res://scripts/combat/sword_weapon.gd" id="9_sword"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_hurt"]
+radius = 0.4
+height = 1.85
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hit"]
+size = Vector3(0.9, 0.9, 1.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_blade"]
+size = Vector3(0.08, 0.85, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_blade"]
+albedo_color = Color(0.75, 0.78, 0.85, 1)
+metallic = 0.85
+roughness = 0.25
+
+[sub_resource type="BoxMesh" id="BoxMesh_guard"]
+size = Vector3(0.28, 0.05, 0.06)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_guard"]
+albedo_color = Color(0.55, 0.4, 0.18, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_hilt"]
+size = Vector3(0.05, 0.28, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hilt"]
+albedo_color = Color(0.25, 0.18, 0.12, 1)
+roughness = 0.8
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+collision_layer = 2
+collision_mask = 1
+floor_stop_on_slope = true
+script = ExtResource("1_player")
+stats_data = ExtResource("7_stats_data")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="CameraPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+current = true
+fov = 75.0
+
+[node name="SwordWeapon" type="Node3D" parent="CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, -0.25, -0.45)
+script = ExtResource("9_sword")
+
+[node name="Blade" type="MeshInstance3D" parent="CameraPivot/SwordWeapon"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+mesh = SubResource("BoxMesh_blade")
+surface_material_override/0 = SubResource("StandardMaterial3D_blade")
+
+[node name="Guard" type="MeshInstance3D" parent="CameraPivot/SwordWeapon"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mesh = SubResource("BoxMesh_guard")
+surface_material_override/0 = SubResource("StandardMaterial3D_guard")
+
+[node name="Hilt" type="MeshInstance3D" parent="CameraPivot/SwordWeapon"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.12, 0)
+mesh = SubResource("BoxMesh_hilt")
+surface_material_override/0 = SubResource("StandardMaterial3D_hilt")
+
+[node name="HitboxComponent" type="Area3D" parent="CameraPivot"]
+collision_layer = 0
+collision_mask = 16
+monitoring = false
+monitorable = false
+script = ExtResource("6_hitbox")
+damage = 10
+knockback_force = 7.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CameraPivot/HitboxComponent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.1, -1.0)
+shape = SubResource("BoxShape3D_hit")
+
+[node name="HealthComponent" type="Node" parent="."]
+script = ExtResource("4_health")
+max_health = 100
+current_health = 100
+
+[node name="PlayerStats" type="Node" parent="."]
+script = ExtResource("2_stats")
+level_curve = ExtResource("8_curve")
+
+[node name="PlayerCombat" type="Node" parent="."]
+script = ExtResource("3_combat")
+attack_damage = 10
+
+[node name="HurtboxComponent" type="Area3D" parent="."]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+monitorable = true
+script = ExtResource("5_hurtbox")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HurtboxComponent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_hurt")

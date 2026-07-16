@@ -1,34 +1,33 @@
 # Development Status — Rise of the Hero
 
-**Last updated:** 2026-07-15  
-**Engine:** Godot 4.4 (Forward Plus)  
-**Current build focus:** Graybox vertical slice (Village → Forest → Dungeon → Boss)  
-**Playable entry:** Main Menu → New Game → `scenes/levels/graybox/graybox_world.tscn`
+**Last updated:** 2026-07-16  
+**Engine:** Godot 4.4 (Forward Plus) · validated also against 4.7 headless  
+**Current build focus:** Seamless open-world campaign (Village → Demon Castle)  
+**Playable entry:** Main Menu → New Game → `scenes/levels/open_world/open_world.tscn`  
+**Latest commit:** `eb0aab5` — playable open-world campaign systems  
 
 ---
 
 ## Summary
 
-The game is past the combat-arena-only prototype. **New Game loads a connected graybox world** where you can explore, fight, talk to NPCs, shop, open chests, fight the Forest Guardian, use inventory/hotbar UI, and save/load.
+The game is a **playable fantasy FPS RPG vertical-to-campaign slice** in one seamless open world. New Game starts in the Village with starter gear, crafting materials, and access to the full systems loop: combat, loot, equipment, crafting, side quests, world events, audio, and a **five-chapter main story** ending at the Demon King.
 
-**Roughly playable loop today:** spawn in Village → talk/shop/heal → walk Forest → Dungeon → Boss Arena → defeat Forest Guardian → save & continue.
+**Roughly playable loop today:** Elder → Chapter I → Forest Guardian (Verdant Fragment) → Cave / Spider Queen → Ruins / Ancient Knight → Corrupted Lands / Demon General → four fragments unlock Demon Castle → Demon King (multi-phase) → ending card.
 
-Still unfinished for a content ship: Kenney art, audio, quest objective hooks, death/retry, patrol AI, and all areas/bosses after the first guardian.
+Graybox world still exists as legacy; **it is not the New Game entry anymore.**
 
 ---
 
 ## Playable Loop (today)
 
 1. Launch → **Main Menu** → **New Game**
-2. Start in **Village** with **75 gold**, **Rusty Sword** equipped, **2 Health Potions** on hotbar `1`
-3. Talk to **Elder** (main quest accept), **Merchant** (buy/sell), **Blacksmith** (upgrade Rusty → Iron for 50g), **Healer** (full heal)
-4. Open village/forest/dungeon/boss **chests** (loot UI → Take All)
-5. Walk north: **Forest** (slimes/wolves) → **Dungeon** → **Boss Arena**
-6. Fight **Forest Guardian** (500 HP, melee + charge, boss bar, key fragment + rewards)
-7. Use **I / J / 1–8 / Esc** for inventory, quests, potions, pause + save
-8. **Continue** restores position, inventory, gold, progress, and defeated bosses
-
-Sandbox arena `scenes/main/combat_arena.tscn` still exists but is **not** the New Game entry.
+2. Spawn in **Village** with **75 gold**, **Rusty Sword**, common starter armor rolls, **2 Health Potions** (hotbar `1`), crafting mats
+3. Talk to **Elder** (Chapter I), plus Merchant / Blacksmith / Healer / Alchemist / quest givers
+4. Explore zones: Village → Great Forest → Cave → Ruins → Swamp → Corrupted Lands → (gated) Demon Castle
+5. Fight slimes/wolves, clear **story bosses**, gather **Key Fragments**
+6. Craft at forge / alchemy; take side quests; ambient **world events** while traveling
+7. Use **I / J / 1–8 / Esc** — inventory, Quests + Codex, potions, pause + save
+8. Death → respawn in village (soft gold penalty); Continue restores save
 
 ---
 
@@ -38,83 +37,76 @@ Sandbox arena `scenes/main/combat_arena.tscn` still exists but is **not** the Ne
 
 | System | Status | Notes |
 |---|---|---|
-| Autoloads | Done | EventBus, GameManager, InventoryManager, QuestManager, SaveManager, AudioManager, DataRegistry |
+| Autoloads | Done | EventBus, GameManager, InventoryManager, QuestManager, SaveManager, AudioManager, CraftingManager, WorldEventManager, LoreManager, DataRegistry |
 | Components | Done | Health, Hitbox, Hurtbox, Interactable, LootDrop |
-| Data resources | Done | Items, enemies, bosses, shops, loot tables, quests, areas, level curve |
-| Folder layout | Done | `assets/`, `scenes/`, `scripts/`, `ui/`, `data/`, etc. |
+| Data resources | Done | Items, enemies, bosses, shops, loot, recipes, areas, level curve |
+| Catalogs | Done | Main story, side quests, crafting recipes, world events, lore, audio |
 
-### Player / combat
+### Player / combat / equipment
 
 | System | Status | Notes |
 |---|---|---|
-| FPS controller | Working | WASD, mouse look, jump, gravity |
-| Sword attack | Working | Mesh + swing (LMB); damage scales with equipped weapon |
-| Hit detection | Working | Area + shape query |
-| Block / dodge | Working | RMB ~50% damage; Shift invuln frames |
-| Player health / stats / XP | Working | Level curve; HUD updates |
-| Kill rewards | Working | XP + gold via ExperienceSystem |
+| FPS controller | Working | Move, look, jump, footsteps SFX |
+| Melee combat | Working | Attack / block / dodge; weapon-scaled damage |
+| Stats / XP / level-up | Working | HUD + level-up SFX |
+| Equipment (6 slots) | Working | Rarity rolls via EquipmentGenerator; compare/unequip in inventory |
+| Death / respawn | Working | Village respawn, ~10% gold loss |
 
 ### World / exploration
 
 | System | Status | Notes |
 |---|---|---|
-| Graybox world | Working | Village → Forest path → Dungeon → Boss arena (primitives) |
-| Zone volumes | Working | HUD zone label |
-| Enemy spawns | Working | Slimes + wolves; boss spawn |
-| Area unlock API | Partial | Exists; graybox unlocks all zones for playtest |
-| Authored level scenes | Stubbed | `village.tscn`, `forest.tscn`, etc. are thin shells — not used as entry |
+| Open world | Working | Authored heightfield + regions; single scene, no load screens |
+| Zone volumes | Working | HUD zone label; Demon Castle gated by 4 fragments |
+| Enemy / boss spawns | Working | Regional trash + 5 story bosses |
+| World events | Working | Ambient toasts; merchant, ambushes, treasure, village defense, etc. |
+| Chunk streamer | Present | Disabled by default (world fully resident) |
 
-### Enemies / boss
-
-| System | Status | Notes |
-|---|---|---|
-| Enemy AI FSM | Working | Idle → Chase → Attack → Return |
-| Slime / Wolf | Working | Data + scene; capsule placeholders |
-| Death loot | Working | World pickups via LootDropComponent + `item_pickup.tscn` |
-| Forest Guardian | Working | Unique placeholder model; 500 HP; melee + charge; phases; boss HUD |
-| Boss rewards | Working | Ancient Key Fragment + unique item; loot table; registers defeat for save |
-| Patrol AI | Broken / stub | `patrol()` stands still; Idle never enters Patrol |
-
-### NPCs / economy
+### Story / quests / lore
 
 | System | Status | Notes |
 |---|---|---|
-| Elder | Working | Dialogue + accepts main quest |
-| Merchant | Working | Opens shop UI (buy/sell) |
-| Blacksmith | Working | Upgrade UI (Rusty → Iron) |
-| Healer | Working | Restores player HP |
-| Dialogue UI | Working | Bottom banner, Control-only |
-| Shop UI | Working | Two-column sell / buy |
+| Main campaign (5 chapters) | Working | Elder-driven; auto progress + rewards |
+| Story bosses | Working | Forest Guardian, Spider Queen, Ancient Knight, Demon General, Demon King |
+| Key Fragments | Working | Verdant / Venom / Ashen / Abyssal; castle unlock at 4/4 |
+| Ending sequence | Working | Post–Demon King ending card → title |
+| Side quests (~40) | Working | Village / Forest / Dungeon / Endgame; kill/collect/find/deliver/explore |
+| Quest Journal (`J`) | Working | Quests tab + Codex (lore) tab |
+| Quest progress | Working | Kill / explore / collect / find / deliver / talk hooked |
 
-### Inventory / loot / chests
-
-| System | Status | Notes |
-|---|---|---|
-| Inventory UI (`I`) | Working | Grid, equip, use potion, assign hotbar |
-| Hotbar (`1`–`8`) | Working | HUD bar; potions default to slot 1 |
-| World pickups | Working | Gold / potion / quest item orbs |
-| Chests | Working | Lid anim + loot tables by zone |
-| Chest UI | Working | Take All; leftovers drop as pickups; opened IDs saved |
-
-### Save / load (JSON)
+### Crafting / economy
 
 | System | Status | Notes |
 |---|---|---|
-| Save file | Working | `user://save_slot_1.json` |
-| Snapshot | Working | Position, rotation, health, stats, gold, inventory, hotbar, quests, unlocked areas, chests, defeated bosses, playtime |
-| Continue | Working | Restores managers + deferred player restore |
-| Pause Save | Working | Notice + button feedback |
+| Crafting | Working | Forge + Alchemy; missing mats shown; inventory integration |
+| Blacksmith | Working | Forge crafting + optional gold upgrades from forge UI |
+| Merchant / shops | Working | Buy/sell; traveling merchant via world events |
+| Alchemist / Healer | Working | Potions craft / full heal |
 
-### UI (Control nodes)
+### Audio
 
-| Screen | Status | Notes |
+| System | Status | Notes |
 |---|---|---|
-| Player HUD | Working | HP, XP, level, gold, hotbar, interact, toasts |
-| Pause menu | Working | Resume / Save / Quit to menu |
-| Inventory | Working | Shared panel frame |
-| Quest Journal (`J`) | Working | List + detail + objectives display |
-| Dialogue / Shop / Chest / Boss bar | Working | Wired in graybox |
-| Shared UI kit | Done | `ui/common/` — panel_frame, item_slot, stat_bar, gold_counter, hotbar, UiStyle |
+| AudioCatalog + AudioManager | Working | Path-based registry; easy WAV swap |
+| Player / enemy / UI / boss cues | Working | Placeholders in `audio/` |
+| Dual ambient beds | Working | Region primary + wind/river secondary |
+
+### Save / load
+
+| System | Status | Notes |
+|---|---|---|
+| JSON save | Working | Position, stats, inventory, equipment, quests, lore, fragments, bosses, chests, playtime |
+| Continue / Pause Save | Working | Slot `user://save_slot_1.json` |
+
+### UI
+
+| Screen | Status |
+|---|---|
+| HUD, Pause, Inventory, Hotbar | Working |
+| Quest Journal + Codex | Working |
+| Dialogue, Shop, Crafting, Chest, Boss bar | Working |
+| Ending screen | Working |
+| Shared panel kit (`ui/common/`) | Done |
 
 ---
 
@@ -122,79 +114,65 @@ Sandbox arena `scenes/main/combat_arena.tscn` still exists but is **not** the Ne
 
 | System | Reality |
 |---|---|
-| **Quests** | Accept + journal work. `QuestManager.report_progress()` is **never called** from combat/exploration. Objective targets still point at late-game IDs. Quest completion rewards not auto-granted. |
-| **Boss combat depth** | Melee + charge only (no AOE / projectiles / telegraphs beyond color flash). |
-| **Area gates** | Unlock signals exist; graybox does not gate Forest/Dungeon/Boss. |
-| **Doors** | `door.tscn` exists; unused in open graybox layout. |
-| **Blacksmith polish** | Functional, less styled than shop. |
-| **Enemy identity** | Capsules + tints; guardian has custom graybox model only. |
-| **Save world fidelity** | Player + managers restore; live world pickups / enemy lives are not fully snapshotted (bosses/chests are). |
+| **Art identity** | Open-world regions + NPCs/enemies/chests/sword dressed with Kenney + KayKit meshes (see `ART_PASS_REPORT.md`). Hit-flash still tints hidden capsules; slime/wolf remain cute stand-ins |
+
+| **Boss combat depth** | Melee + charge patterns; telegraphs are color flashes; Demon King has stronger multi-phase messaging |
+| **Patrol AI** | Still largely inert (`patrol()` stub) |
+| **World event density** | Functional but placeholder presentation (beacons + toast) |
+| **Save world fidelity** | Managers + player restore; live pickups / trash enemies not fully snapshotted |
+| **Graybox scene** | Legacy; superseded by open world for New Game |
+| **AreaData travel graph** | Soft unlocks + fragment gate; authored area metas underused for pathing |
 
 ---
 
-## Not started / stubbed
+## Not started / later polish
 
-- Kenney asset packs (folders empty `.gitkeep`)
-- Audio content — `AudioManager` API only; no music/SFX callers or packs
-- Cave / Ruins / Corrupted Lands / Demon Castle playable content
-- Bosses: Spider Queen, Ancient Knight, Demon General, Demon King
-- Side quests, secrets, lore books
-- Player death **retry/respawn** (GAME_OVER → Esc to menu only)
-- Automated tests
-- Full Demon Castle gate using 4 key fragments (fragment count increments on boss defeat; no castle yet)
+- Full Kenney mesh replacement for village / forest / interiors  
+- Unique boss models / VFX / camera juice  
+- AOE / projectile boss attacks  
+- Automated tests  
+- Localization  
+- Multiple save slots / settings menu (volumes wired in AudioManager API)
 
 ---
 
 ## Bugs & Known Issues
 
-### High
-1. **Quest progress never advances from gameplay** — journal shows objectives, but kills/boss wins do not call `report_progress`.
-2. **No in-run respawn** — death ends the run until main menu.
-
 ### Medium
-3. **Patrol AI inert** — enemies never patrol.
-4. **GDD control mismatch** — design doc may say Space = Dodge; build uses Space = Jump, Shift = Dodge.
-5. **Main quest objectives misaligned** with current graybox (Forest Guardian vs Demon King target).
-6. **Graybox unlocks all areas** — hides real gating until authored levels return.
+1. **Patrol AI inert** — enemies do not patrol between points.  
+2. **GDD control mismatch** — Space = Jump, Shift = Dodge (design doc may differ).  
+3. **Presentation** — Kenney/KayKit art pass applied; audio still placeholder-tier.
 
 ### Low / tech debt
-7. Thin level stub scenes unused by New Game.  
-8. Combat arena redundant as entry wrapper.  
-9. Minimal VFX / hit juice / level-up celebration.  
-10. No unit or integration tests.
+4. Thin authored level stub scenes unused by New Game.  
+5. Combat arena leftover, not the entry path.  
+6. Minimal hit VFX / polish juice.  
+7. Large Kenney packs inflate repo size.
 
 ---
 
-## Milestone status (revised)
+## Milestone status
 
 | Milestone | Goal | Status |
 |---|---|---|
-| **M1 — Combat prototype** | FPS fight loop | ✅ Done (also absorbed into graybox) |
-| **M2 — Gameplay loop** | Kill → loot → buy → equip | ✅ Largely playable in graybox |
-| **M3 — Vertical slice** | Village ↔ Forest ↔ Guardian with art | 🔄 Systems + graybox done; **art/authored maps missing** |
-| **M4 — Full game** | Cave → Demon King | ❌ Not started |
+| **M1 — Combat prototype** | FPS fight loop | ✅ Done |
+| **M2 — Gameplay loop** | Kill → loot → buy → equip → craft | ✅ Done |
+| **M3 — Vertical slice** | Village ↔ Forest ↔ Guardian + systems | ✅ Systems done; art polish remaining |
+| **M4 — Full campaign** | Cave → Demon King + seals | ✅ Playable campaign loop in open world |
+| **M5 — Content ship** | Art pass, audio finals, balance, QA | 🟡 Art pass done; audio/balance/QA remain |
 
-### Milestone 3 remaining (to call vertical slice “content complete”)
-1. Import Kenney Fantasy Town + Forest kits  
-2. Replace graybox shells with authored Village / Forest / arena  
-3. Wire quest progress to Forest Guardian + fragment + rewards  
-4. Death/retry at village  
-5. Light audio pass  
-
-### Milestone 4 (later)
-Cave (Spider Queen), Ruins (Ancient Knight), Corrupted Lands (Demon General), Demon Castle + Demon King, side content, secrets.
 
 ---
 
 ## Recommended next steps
 
-1. **Quest wiring** — `report_progress` on enemy/boss death; fix objective IDs; grant rewards  
-2. **Death/retry** — reload graybox or respawn in village with soft penalty  
-3. **Kenney import** — replace primitives for M3 presentation  
-4. **Audio hooks** — combat + UI + boss sting via AudioManager  
-5. **Only then** expand to Cave / next bosses  
+1. **Audio finals / balance / QA** — art pass complete (`ART_PASS_REPORT.md`)
+2. **Audio finals** — swap placeholder WAVs listed in `audio/AUDIO_ASSETS.txt`  
+3. **Boss identity** — unique meshes / clearer telegraphs per guardian  
+4. **Balance pass** — chapter pacing, drop rates, event frequency  
+5. **Polish** — patrol AI, VFX, settings UI, save slots  
 
-Philosophy: finish the systems already running in graybox before widening scope.
+Philosophy: campaign systems are in; ship readiness is mostly presentation and tuning.
 
 ---
 
@@ -210,7 +188,7 @@ Philosophy: finish the systems already running in graybox before widening scope.
 | Shift | Dodge |
 | E | Interact / talk / open chest |
 | I | Inventory |
-| J | Quest Journal |
+| J | Quest Journal / Codex |
 | 1–8 | Hotbar use |
 | Esc | Pause (save / quit) · leave menus |
 
@@ -221,9 +199,12 @@ Philosophy: finish the systems already running in graybox before widening scope.
 | Area | Path |
 |---|---|
 | Entry | `ui/menus/main_menu.tscn`, `scripts/autoload/game_manager.gd` |
-| Graybox | `scenes/levels/graybox/graybox_world.tscn`, `scripts/world/graybox_*.gd` |
-| Player | `scripts/player/player_controller.gd`, `scripts/combat/sword_weapon.gd` |
-| Boss | `scripts/bosses/boss_base.gd`, `forest_guardian.gd`, `data/enemies/forest_guardian.tres` |
+| Open world | `scenes/levels/open_world/open_world.tscn`, `scripts/world/open_world*.gd` |
+| Main story | `scripts/story/main_story_catalog.gd`, `scripts/story/lore_catalog.gd` |
+| Bosses | `scripts/bosses/`, `data/enemies/*`, `scenes/bosses/` |
+| Crafting | `scripts/autoload/crafting_manager.gd`, `data/recipes/`, `ui/crafting/` |
+| Side quests | `scripts/quests/side_quest_catalog.gd` |
+| World events | `scripts/autoload/world_event_manager.gd`, `scripts/events/` |
+| Audio | `scripts/audio/audio_catalog.gd`, `scripts/autoload/audio_manager.gd`, `audio/` |
 | Save | `scripts/autoload/save_manager.gd`, `scripts/save/save_data.gd` |
-| UI kit | `ui/common/`, `ui/hud/`, `ui/inventory/`, `ui/shops/`, `ui/chest/`, `ui/quests/`, `ui/boss/` |
 | Design source | `GAME_DESIGN_DOCUMENT.md` |

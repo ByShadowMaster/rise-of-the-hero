@@ -1,9 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://chest_001"]
+[gd_scene load_steps=7 format=3 uid="uid://chest_001"]
 
 [ext_resource type="Script" path="res://scripts/interactables/chest.gd" id="1_chest"]
 [ext_resource type="Script" path="res://scripts/components/interactable_component.gd" id="2_interact"]
 [ext_resource type="Script" path="res://scripts/components/loot_drop_component.gd" id="3_loot"]
 [ext_resource type="PackedScene" path="res://scenes/items/item_pickup.tscn" id="4_pickup"]
+[ext_resource type="Script" path="res://scripts/art/chest_visual.gd" id="5_art"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_interact"]
 size = Vector3(2.2, 2.2, 2.2)
@@ -51,3 +52,6 @@ shape = SubResource("BoxShape3D_interact")
 [node name="LootDropComponent" type="Node" parent="."]
 script = ExtResource("3_loot")
 pickup_scene = ExtResource("4_pickup")
+
+[node name="ChestVisual" type="Node" parent="."]
+script = ExtResource("5_art")

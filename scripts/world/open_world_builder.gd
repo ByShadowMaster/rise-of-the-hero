@@ -3,11 +3,14 @@ extends Node3D
 ## Builds a finite, hand-authored seamless open world (terrain + landmarks).
 ## Heights come from authored keys + road/river sculpting — not noise generation.
 
-const TOWN := "res://assets/kenney_fantasy-town-kit_2.0/Models/GLB format/"
-const FOREST := "res://assets/kenney_mini-forest_1.0/Models/GLB format/"
-const DUNGEON := "res://assets/kenney_modular-dungeon-kit_1.0/Models/GLB format/"
-const CAVE := "res://assets/kenney_modular-cave-kit_1.0/Models/GLB format/"
-const GRAVE := "res://assets/kenney_graveyard-kit_5.0/Models/GLB format/"
+const TOWN := "res://assets/kenney_fantasy-town-kit/Models/GLB format/"
+const FOREST := "res://assets/kenney_mini-forest/Models/GLB format/"
+const DUNGEON := "res://assets/kenney_modular-dungeon-kit/Models/GLB format/"
+const CAVE := "res://assets/kenney_modular-cave-kit/Models/GLB format/"
+const GRAVE := "res://assets/kenney_graveyard-kit/Models/GLB format/"
+const NATURE := "res://assets/kenney_nature-kit/Models/GLTF format/"
+const CASTLE := "res://assets/kenney_castle-kit/Models/GLB format/"
+const MINI_DUNGEON := "res://assets/kenney_mini-dungeon/Models/GLB format/"
 
 var _scene_cache: Dictionary = {}
 var _heights: PackedFloat32Array = PackedFloat32Array()
@@ -311,16 +314,38 @@ func _build_village() -> void:
 	_collider_box(root, Vector3(-14, y + 1.5, 52), Vector3(5, 3, 5))
 	_place_house(root, Vector3(14, y, 52), 5.0, false, false)
 	_collider_box(root, Vector3(14, y + 1.5, 52), Vector3(5, 3, 5))
+	_place_house(root, Vector3(-22, y, 44), 4.5, true, true)
+	_collider_box(root, Vector3(-22, y + 1.4, 44), Vector3(4.5, 2.8, 4.5))
+	_place_house(root, Vector3(22, y, 44), 4.5, false, false)
+	_collider_box(root, Vector3(22, y + 1.4, 44), Vector3(4.5, 2.8, 4.5))
 	_model(root, TOWN + "fountain-round.glb", Vector3(0, y, 42), 0.0, Vector3(2.4, 2.4, 2.4))
 	_model(root, TOWN + "stall-red.glb", Vector3(6, y, 46), -25.0, Vector3(2, 2, 2))
 	_model(root, TOWN + "stall-green.glb", Vector3(-6, y, 46), 25.0, Vector3(2, 2, 2))
+	_model(root, TOWN + "stall-bench.glb", Vector3(0, y, 48), 0.0, Vector3(2, 2, 2))
 	_model(root, TOWN + "cart.glb", Vector3(8, y, 38), 90.0, Vector3(2, 2, 2))
+	_model(root, TOWN + "blade.glb", Vector3(10, y + 0.4, 36), 40.0, Vector3(1.5, 1.5, 1.5))
+	_model(root, MINI_DUNGEON + "weapon-sword.glb", Vector3(11, y + 0.35, 37), -20.0, Vector3(1.4, 1.4, 1.4))
+	_model(root, MINI_DUNGEON + "barrel.glb", Vector3(-8, y, 40), 15.0, Vector3(1.8, 1.8, 1.8))
+	_model(root, MINI_DUNGEON + "barrel.glb", Vector3(-9.2, y, 41), -10.0, Vector3(1.6, 1.6, 1.6))
 	_model(root, TOWN + "lantern.glb", Vector3(-4, y, 38), 0.0, Vector3(2, 2, 2))
 	_model(root, TOWN + "lantern.glb", Vector3(4, y, 38), 0.0, Vector3(2, 2, 2))
+	_model(root, TOWN + "lantern.glb", Vector3(-10, y, 50), 0.0, Vector3(1.8, 1.8, 1.8))
+	_model(root, TOWN + "lantern.glb", Vector3(10, y, 50), 0.0, Vector3(1.8, 1.8, 1.8))
 	_model(root, TOWN + "wall-arch.glb", Vector3(0, y, 18), 0.0, Vector3(3.0, 2.4, 2.4))
 	_model(root, TOWN + "hedge-gate.glb", Vector3(0, y, 19), 0.0, Vector3(2.4, 2.4, 2.4))
 	_model(root, TOWN + "fence.glb", Vector3(-18, y, 30), 90.0, Vector3(2, 2, 2))
 	_model(root, TOWN + "fence.glb", Vector3(18, y, 30), 90.0, Vector3(2, 2, 2))
+	_model(root, TOWN + "hedge.glb", Vector3(-12, y, 28), 0.0, Vector3(2, 2, 2))
+	_model(root, TOWN + "hedge.glb", Vector3(12, y, 28), 0.0, Vector3(2, 2, 2))
+	_model(root, TOWN + "tree.glb", Vector3(-20, y, 56), 20.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, TOWN + "tree-high.glb", Vector3(20, y, 56), -15.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, NATURE + "flower_yellowA.glb", Vector3(-2, y, 40), 0.0, Vector3(2.5, 2.5, 2.5))
+	_model(root, NATURE + "flower_redA.glb", Vector3(2.5, y, 41), 30.0, Vector3(2.5, 2.5, 2.5))
+	_model(root, NATURE + "flower_purpleA.glb", Vector3(-3, y, 44), -20.0, Vector3(2.5, 2.5, 2.5))
+	_model(root, NATURE + "pot_large.glb", Vector3(5, y, 50), 0.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, NATURE + "pot_small.glb", Vector3(-5, y, 50), 0.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, GRAVE + "bench.glb", Vector3(-3, y, 44), 90.0, Vector3(2, 2, 2))
+	_model(root, GRAVE + "bench.glb", Vector3(3, y, 44), -90.0, Vector3(2, 2, 2))
 
 
 func _build_forest_props() -> void:
@@ -339,15 +364,31 @@ func _build_forest_props() -> void:
 				continue
 			var y := sample_height(p.x, p.y)
 			var tree := FOREST + ("tree-high.glb" if (n + i) % 2 == 0 else "tree.glb")
+			if (n + i) % 5 == 0:
+				tree = NATURE + ("tree_detailed.glb" if (n % 2 == 0) else "tree_default_dark.glb")
 			_model(root, tree, Vector3(p.x, y, p.y), float(n * 40), Vector3(2.3, 2.3, 2.3))
 			if n % 3 == 0:
 				_model(root, FOREST + "plant.glb", Vector3(p.x + 1.2, y, p.y + 0.8), float(n * 15), Vector3(2, 2, 2))
+			if n % 4 == 0:
+				_model(root, NATURE + "mushroom_red.glb", Vector3(p.x - 0.8, y, p.y + 1.0), float(n * 10), Vector3(2.2, 2.2, 2.2))
+			if n % 5 == 0:
+				_model(root, NATURE + "plant_bushDetailed.glb", Vector3(p.x + 1.5, y, p.y - 1.0), float(n * 25), Vector3(2.0, 2.0, 2.0))
+			if n % 6 == 0:
+				_model(root, FOREST + "rocks-low.glb", Vector3(p.x - 1.5, y, p.y - 0.6), float(n * 12), Vector3(2.2, 2.2, 2.2))
 		i += 1
 	# Dense treeline walls (occlusion → larger feel).
 	for z in [-25.0, -50.0, -80.0, -110.0, -140.0]:
 		for x in [-70.0, -60.0, 60.0, 70.0]:
 			var y := sample_height(x, z)
 			_model(root, FOREST + "tree-high.glb", Vector3(x, y, z), z * 3.0, Vector3(2.6, 2.8, 2.6))
+	# Camp clearing accents
+	var camp := Vector2(-18, -70)
+	var cy := sample_height(camp.x, camp.y)
+	_model(root, FOREST + "tent.glb", Vector3(camp.x, cy, camp.y), 25.0, Vector3(2.4, 2.4, 2.4))
+	_model(root, FOREST + "flag.glb", Vector3(camp.x + 4.0, cy, camp.y - 2.0), -15.0, Vector3(2, 2, 2))
+	_model(root, NATURE + "campfire_stones.glb", Vector3(camp.x + 1.5, cy, camp.y + 2.0), 0.0, Vector3(2.5, 2.5, 2.5))
+	_model(root, NATURE + "log.glb", Vector3(camp.x - 2.0, cy, camp.y + 1.5), 40.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, FOREST + "weapon-bow.glb", Vector3(camp.x + 3.0, cy + 0.2, camp.y + 1.0), 90.0, Vector3(1.8, 1.8, 1.8))
 
 
 func _build_cave_region() -> void:
@@ -357,9 +398,20 @@ func _build_cave_region() -> void:
 	_model(root, CAVE + "gate-rock.glb", Vector3(mouth.x, y, mouth.y), -90.0, Vector3(3.5, 3.2, 3.2))
 	_model(root, CAVE + "corridor.glb", Vector3(mouth.x + 8.0, y, mouth.y), -90.0, Vector3(2.6, 2.4, 2.6))
 	_model(root, CAVE + "room-small.glb", Vector3(mouth.x + 18.0, y, mouth.y - 6.0), 0.0, Vector3(2.4, 2.2, 2.4))
+	_model(root, CAVE + "room-large.glb", Vector3(mouth.x + 28.0, y, mouth.y + 4.0), 90.0, Vector3(2.2, 2.0, 2.2))
 	_model(root, DUNGEON + "corridor-wide.glb", Vector3(mouth.x + 10.0, y, mouth.y + 10.0), 0.0, Vector3(2.2, 2.0, 2.2))
+	_model(root, DUNGEON + "room-small.glb", Vector3(mouth.x + 16.0, y, mouth.y + 16.0), 0.0, Vector3(2.0, 1.9, 2.0))
+	_model(root, MINI_DUNGEON + "column.glb", Vector3(mouth.x + 6.0, y, mouth.y + 8.0), 0.0, Vector3(2.2, 2.4, 2.2))
+	_model(root, MINI_DUNGEON + "column.glb", Vector3(mouth.x + 14.0, y, mouth.y + 8.0), 0.0, Vector3(2.2, 2.4, 2.2))
+	_model(root, MINI_DUNGEON + "barrel.glb", Vector3(mouth.x + 12.0, y, mouth.y + 2.0), 20.0, Vector3(1.8, 1.8, 1.8))
+	_model(root, MINI_DUNGEON + "chest.glb", Vector3(mouth.x + 20.0, y, mouth.y - 4.0), -30.0, Vector3(1.6, 1.6, 1.6))
 	_model(root, GRAVE + "lantern-candle.glb", Vector3(mouth.x + 6.0, y, mouth.y + 4.0), 0.0, Vector3(2, 2, 2))
+	_model(root, GRAVE + "lantern-candle.glb", Vector3(mouth.x + 12.0, y, mouth.y - 2.0), 0.0, Vector3(2, 2, 2))
 	_model(root, FOREST + "rocks-low.glb", Vector3(mouth.x - 6.0, y, mouth.y + 8.0), 20.0, Vector3(2.5, 2.5, 2.5))
+	_model(root, FOREST + "rocks-high.glb", Vector3(mouth.x - 4.0, y, mouth.y - 6.0), -15.0, Vector3(2.6, 2.6, 2.6))
+	_model(root, NATURE + "cliff_cave_rock.glb", Vector3(mouth.x - 10.0, y, mouth.y), 90.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, NATURE + "stone_largeA.glb", Vector3(mouth.x + 2.0, y, mouth.y + 12.0), 10.0, Vector3(2.4, 2.4, 2.4))
+	_model(root, NATURE + "stone_largeB.glb", Vector3(mouth.x + 4.0, y, mouth.y - 10.0), -25.0, Vector3(2.2, 2.2, 2.2))
 
 
 func _build_ruins() -> void:
@@ -367,7 +419,8 @@ func _build_ruins() -> void:
 	var c := Vector2(0, -225)
 	var y := sample_height(c.x, c.y)
 	var ruin_offsets: Array[Vector2] = [
-		Vector2(-12, -8), Vector2(12, -6), Vector2(-8, 10), Vector2(10, 12), Vector2(0, -16)
+		Vector2(-12, -8), Vector2(12, -6), Vector2(-8, 10), Vector2(10, 12), Vector2(0, -16),
+		Vector2(-20, 4), Vector2(18, -14), Vector2(6, 18)
 	]
 	for offset in ruin_offsets:
 		var p: Vector2 = c + offset
@@ -375,20 +428,40 @@ func _build_ruins() -> void:
 		_model(root, GRAVE + "column-large.glb", Vector3(p.x, hy, p.y), offset.x * 5.0, Vector3(2.2, 2.4, 2.2))
 	_model(root, DUNGEON + "gate.glb", Vector3(0, y, -205), 0.0, Vector3(3.0, 2.6, 2.6))
 	_model(root, GRAVE + "crypt.glb", Vector3(-18, sample_height(-18, -235), -235), 15.0, Vector3(2.5, 2.5, 2.5))
+	_model(root, GRAVE + "crypt.glb", Vector3(16, sample_height(16, -240), -240), -20.0, Vector3(2.3, 2.3, 2.3))
 	_model(root, TOWN + "wall.glb", Vector3(16, sample_height(16, -218), -218), 90.0, Vector3(2.5, 2.2, 2.5))
+	_model(root, TOWN + "wall.glb", Vector3(-16, sample_height(-16, -218), -218), 90.0, Vector3(2.5, 2.2, 2.5))
+	_model(root, CASTLE + "wall-corner.glb", Vector3(-24, sample_height(-24, -230), -230), 0.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, CASTLE + "wall.glb", Vector3(0, sample_height(0, -248), -248), 0.0, Vector3(2.4, 2.0, 2.4))
+	_model(root, CASTLE + "tower-square-base.glb", Vector3(22, sample_height(22, -232), -232), 15.0, Vector3(2.0, 2.2, 2.0))
+	_model(root, CASTLE + "stairs-stone.glb", Vector3(-6, sample_height(-6, -215), -215), 0.0, Vector3(2.2, 2.0, 2.2))
+	_model(root, MINI_DUNGEON + "banner.glb", Vector3(-4, sample_height(-4, -210), -210), 0.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, MINI_DUNGEON + "banner.glb", Vector3(4, sample_height(4, -210), -210), 0.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, GRAVE + "gravestone-bevel.glb", Vector3(-10, sample_height(-10, -228), -228), 10.0, Vector3(2, 2, 2))
+	_model(root, GRAVE + "gravestone-bevel.glb", Vector3(8, sample_height(8, -232), -232), -15.0, Vector3(2, 2, 2))
+	_model(root, GRAVE + "coffin-old.glb", Vector3(12, sample_height(12, -222), -222), 45.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, GRAVE + "fire-basket.glb", Vector3(-5, sample_height(-5, -220), -220), 0.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, GRAVE + "fire-basket.glb", Vector3(5, sample_height(5, -220), -220), 0.0, Vector3(2.0, 2.0, 2.0))
 
 
 func _build_swamp() -> void:
 	var root := _chunk_content(&"swamp")
 	var c := Vector2(-150, -200)
-	for i in 8:
-		var angle := float(i) * 0.9
-		var p := c + Vector2(cos(angle), sin(angle)) * (10.0 + float(i) * 3.0)
+	for i in 12:
+		var angle := float(i) * 0.7
+		var p := c + Vector2(cos(angle), sin(angle)) * (8.0 + float(i) * 2.8)
 		var y := sample_height(p.x, p.y)
-		_model(root, FOREST + "tree.glb", Vector3(p.x, y, p.y), angle * 40.0, Vector3(1.8, 1.6, 1.8))
+		var tree_path := NATURE + ("tree_thin_dark.glb" if i % 2 == 0 else "tree_cone_dark.glb")
+		if not ResourceLoader.exists(tree_path):
+			tree_path = FOREST + "tree.glb"
+		_model(root, tree_path, Vector3(p.x, y, p.y), angle * 40.0, Vector3(1.8, 1.6, 1.8))
 		_model(root, FOREST + "plant.glb", Vector3(p.x + 1.5, y, p.y), angle * 20.0, Vector3(2.2, 1.8, 2.2))
+		if i % 2 == 0:
+			_model(root, NATURE + "mushroom_tanGroup.glb", Vector3(p.x - 1.0, y, p.y + 0.8), angle * 15.0, Vector3(2.0, 2.0, 2.0))
+		if i % 3 == 0:
+			_model(root, NATURE + "plant_bushLarge.glb", Vector3(p.x + 2.0, y, p.y - 1.2), angle * 10.0, Vector3(2.2, 1.8, 2.2))
 	# Shallow marsh discs
-	var marsh_offsets: Array[Vector2] = [Vector2(0, 0), Vector2(-12, 8), Vector2(10, -10)]
+	var marsh_offsets: Array[Vector2] = [Vector2(0, 0), Vector2(-12, 8), Vector2(10, -10), Vector2(-8, -14), Vector2(14, 6)]
 	for offset in marsh_offsets:
 		var p: Vector2 = c + offset
 		var y := sample_height(p.x, p.y) - 0.15
@@ -404,13 +477,17 @@ func _build_swamp() -> void:
 		puddle.material_override = mat
 		puddle.position = Vector3(p.x, y, p.y)
 		root.add_child(puddle)
+	_model(root, NATURE + "log_stack.glb", Vector3(c.x + 6, sample_height(c.x + 6, c.y + 4), c.y + 4), 25.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, NATURE + "stone_largeC.glb", Vector3(c.x - 10, sample_height(c.x - 10, c.y - 6), c.y - 6), -10.0, Vector3(2.4, 2.0, 2.4))
+	_model(root, GRAVE + "lantern-candle.glb", Vector3(c.x, sample_height(c.x, c.y + 2), c.y + 2), 0.0, Vector3(2, 2, 2))
 
 
 func _build_corrupted() -> void:
 	var root := _chunk_content(&"corrupted")
 	var c := Vector2(10, -335)
 	var corrupt_offsets: Array[Vector2] = [
-		Vector2(-20, -10), Vector2(18, 8), Vector2(-8, 20), Vector2(22, -18), Vector2(0, 0)
+		Vector2(-20, -10), Vector2(18, 8), Vector2(-8, 20), Vector2(22, -18), Vector2(0, 0),
+		Vector2(-14, 12), Vector2(12, -22), Vector2(-24, 6)
 	]
 	for offset in corrupt_offsets:
 		var p: Vector2 = c + offset
@@ -418,7 +495,16 @@ func _build_corrupted() -> void:
 		_model(root, GRAVE + "gravestone-bevel.glb", Vector3(p.x, y, p.y), offset.x * 3.0, Vector3(2.2, 2.2, 2.2))
 	_model(root, GRAVE + "fire-basket.glb", Vector3(c.x - 8, sample_height(c.x - 8, c.y), c.y), 0.0, Vector3(2.2, 2.2, 2.2))
 	_model(root, GRAVE + "fire-basket.glb", Vector3(c.x + 8, sample_height(c.x + 8, c.y), c.y), 0.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, GRAVE + "coffin.glb", Vector3(c.x - 4, sample_height(c.x - 4, c.y + 10), c.y + 10), 20.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, GRAVE + "coffin-old.glb", Vector3(c.x + 6, sample_height(c.x + 6, c.y - 8), c.y - 8), -35.0, Vector3(2.0, 2.0, 2.0))
+	_model(root, GRAVE + "column-large.glb", Vector3(c.x - 16, sample_height(c.x - 16, c.y - 5), c.y - 5), 0.0, Vector3(2.4, 2.8, 2.4))
+	_model(root, GRAVE + "column-large.glb", Vector3(c.x + 16, sample_height(c.x + 16, c.y - 5), c.y - 5), 0.0, Vector3(2.4, 2.8, 2.4))
 	_model(root, CAVE + "template-wall.glb", Vector3(c.x, sample_height(c.x, c.y - 25), c.y - 25), 0.0, Vector3(3.0, 2.8, 3.0))
+	_model(root, DUNGEON + "gate.glb", Vector3(c.x, sample_height(c.x, c.y - 18), c.y - 18), 0.0, Vector3(2.8, 2.5, 2.5))
+	_model(root, NATURE + "tree_simple_dark.glb", Vector3(c.x - 12, sample_height(c.x - 12, c.y + 8), c.y + 8), 15.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, NATURE + "tree_default_dark.glb", Vector3(c.x + 14, sample_height(c.x + 14, c.y + 4), c.y + 4), -20.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, MINI_DUNGEON + "banner.glb", Vector3(c.x - 3, sample_height(c.x - 3, c.y - 12), c.y - 12), 0.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, MINI_DUNGEON + "banner.glb", Vector3(c.x + 3, sample_height(c.x + 3, c.y - 12), c.y - 12), 0.0, Vector3(2.2, 2.2, 2.2))
 
 
 func _build_demon_castle() -> void:
@@ -427,11 +513,32 @@ func _build_demon_castle() -> void:
 	var y := sample_height(gate.x, gate.y)
 	_model(root, CAVE + "gate-rock.glb", Vector3(0, y, -430), 180.0, Vector3(4.2, 3.6, 3.4))
 	_model(root, DUNGEON + "gate.glb", Vector3(0, y + 0.2, -438), 0.0, Vector3(3.4, 3.0, 3.0))
+	_model(root, CASTLE + "gate.glb", Vector3(0, y + 0.1, -434), 0.0, Vector3(2.8, 2.6, 2.6))
+	_model(root, CASTLE + "metal-gate.glb", Vector3(0, y + 0.15, -436), 0.0, Vector3(2.6, 2.4, 2.4))
+	# Twin towers
+	_model(root, CASTLE + "tower-square-base.glb", Vector3(-16, sample_height(-16, -445), -445), 0.0, Vector3(2.4, 2.6, 2.4))
+	_model(root, CASTLE + "tower-square-mid.glb", Vector3(-16, sample_height(-16, -445) + 4.5, -445), 0.0, Vector3(2.4, 2.6, 2.4))
+	_model(root, CASTLE + "tower-square-roof.glb", Vector3(-16, sample_height(-16, -445) + 9.0, -445), 0.0, Vector3(2.4, 2.6, 2.4))
+	_model(root, CASTLE + "tower-square-base.glb", Vector3(16, sample_height(16, -445), -445), 0.0, Vector3(2.4, 2.6, 2.4))
+	_model(root, CASTLE + "tower-square-mid.glb", Vector3(16, sample_height(16, -445) + 4.5, -445), 0.0, Vector3(2.4, 2.6, 2.4))
+	_model(root, CASTLE + "tower-square-roof.glb", Vector3(16, sample_height(16, -445) + 9.0, -445), 0.0, Vector3(2.4, 2.6, 2.4))
+	# Walls
+	_model(root, CASTLE + "wall.glb", Vector3(-8, sample_height(-8, -448), -448), 0.0, Vector3(2.5, 2.4, 2.5))
+	_model(root, CASTLE + "wall.glb", Vector3(8, sample_height(8, -448), -448), 0.0, Vector3(2.5, 2.4, 2.5))
+	_model(root, CASTLE + "wall-corner.glb", Vector3(-22, sample_height(-22, -455), -455), 0.0, Vector3(2.3, 2.3, 2.3))
+	_model(root, CASTLE + "wall-corner.glb", Vector3(22, sample_height(22, -455), -455), 90.0, Vector3(2.3, 2.3, 2.3))
+	_model(root, CASTLE + "flag.glb", Vector3(-10, sample_height(-10, -442) + 6.0, -442), 0.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, CASTLE + "flag.glb", Vector3(10, sample_height(10, -442) + 6.0, -442), 0.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, CASTLE + "stairs-stone.glb", Vector3(0, sample_height(0, -442), -442), 0.0, Vector3(2.4, 2.2, 2.4))
 	_model(root, GRAVE + "column-large.glb", Vector3(-14, sample_height(-14, -445), -445), 0.0, Vector3(2.6, 3.0, 2.6))
 	_model(root, GRAVE + "column-large.glb", Vector3(14, sample_height(14, -445), -445), 0.0, Vector3(2.6, 3.0, 2.6))
 	_model(root, CAVE + "template-floor.glb", Vector3(0, sample_height(0, -450), -450), 0.0, Vector3(4.0, 2.0, 4.0))
+	_model(root, DUNGEON + "template-floor-big.glb", Vector3(0, sample_height(0, -458), -458), 0.0, Vector3(3.2, 2.0, 3.2))
 	_model(root, GRAVE + "fire-basket.glb", Vector3(-8, sample_height(-8, -425), -425), 0.0, Vector3(2.2, 2.2, 2.2))
 	_model(root, GRAVE + "fire-basket.glb", Vector3(8, sample_height(8, -425), -425), 0.0, Vector3(2.2, 2.2, 2.2))
+	_model(root, MINI_DUNGEON + "banner.glb", Vector3(-5, sample_height(-5, -440), -440), 0.0, Vector3(2.4, 2.4, 2.4))
+	_model(root, MINI_DUNGEON + "banner.glb", Vector3(5, sample_height(5, -440), -440), 0.0, Vector3(2.4, 2.4, 2.4))
+	_model(root, CASTLE + "siege-ram.glb", Vector3(-28, sample_height(-28, -435), -435), 90.0, Vector3(2.0, 2.0, 2.0))
 
 
 func _build_landmarks() -> void:
@@ -442,16 +549,19 @@ func _build_landmarks() -> void:
 		var parent := _chunk_content(OpenWorldLayout.region_at(p).get("id", &"forest"))
 		match kind:
 			"tower":
-				_model(parent, TOWN + "pillar-stone.glb", Vector3(p.x, y, p.y), 0.0, Vector3(2.8, 4.0, 2.8))
-				_model(parent, TOWN + "lantern.glb", Vector3(p.x, y + 6.0, p.y), 0.0, Vector3(2, 2, 2))
+				_model(parent, CASTLE + "tower-square-base.glb", Vector3(p.x, y, p.y), 0.0, Vector3(2.2, 2.4, 2.2))
+				_model(parent, CASTLE + "tower-square-mid.glb", Vector3(p.x, y + 4.2, p.y), 0.0, Vector3(2.2, 2.4, 2.2))
+				_model(parent, TOWN + "lantern.glb", Vector3(p.x, y + 8.0, p.y), 0.0, Vector3(2, 2, 2))
 			"oak":
-				_model(parent, FOREST + "tree-high.glb", Vector3(p.x, y, p.y), 25.0, Vector3(3.5, 3.8, 3.5))
+				_model(parent, NATURE + "tree_oak.glb", Vector3(p.x, y, p.y), 25.0, Vector3(3.2, 3.4, 3.2))
 			"idol":
 				_model(parent, GRAVE + "column-large.glb", Vector3(p.x, y, p.y), 0.0, Vector3(2.0, 2.8, 2.0))
+				_model(parent, GRAVE + "detail-chalice.glb", Vector3(p.x, y + 4.5, p.y), 0.0, Vector3(2.0, 2.0, 2.0))
 			"obelisk":
 				_model(parent, GRAVE + "column-large.glb", Vector3(p.x, y, p.y), 45.0, Vector3(2.4, 3.4, 2.4))
 			"spire":
-				_model(parent, DUNGEON + "template-detail.glb", Vector3(p.x, y, p.y), 0.0, Vector3(3.0, 3.2, 3.0))
+				_model(parent, CASTLE + "tower-hexagon-base.glb", Vector3(p.x, y, p.y), 0.0, Vector3(2.4, 2.8, 2.4))
+				_model(parent, CASTLE + "tower-hexagon-roof.glb", Vector3(p.x, y + 5.0, p.y), 0.0, Vector3(2.4, 2.8, 2.4))
 			_:
 				pass
 

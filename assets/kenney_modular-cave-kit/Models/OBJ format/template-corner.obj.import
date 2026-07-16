@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bq587e6y26j7a"
+path="res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh"]
+
+source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/template-corner.obj"
+dest_files=["res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh", "res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

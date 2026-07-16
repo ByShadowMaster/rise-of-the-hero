@@ -3,11 +3,11 @@ extends Node3D
 ## Builds authored Kenney visuals over the same collision volumes as the graybox layout.
 ## Gameplay footprints (floors, walls, gates) stay identical.
 
-const TOWN := "res://assets/kenney_fantasy-town-kit_2.0/Models/GLB format/"
-const FOREST := "res://assets/kenney_mini-forest_1.0/Models/GLB format/"
-const DUNGEON := "res://assets/kenney_modular-dungeon-kit_1.0/Models/GLB format/"
-const CAVE := "res://assets/kenney_modular-cave-kit_1.0/Models/GLB format/"
-const GRAVE := "res://assets/kenney_graveyard-kit_5.0/Models/GLB format/"
+const TOWN := "res://assets/kenney_fantasy-town-kit/Models/GLB format/"
+const FOREST := "res://assets/kenney_mini-forest/Models/GLB format/"
+const DUNGEON := "res://assets/kenney_modular-dungeon-kit/Models/GLB format/"
+const CAVE := "res://assets/kenney_modular-cave-kit/Models/GLB format/"
+const GRAVE := "res://assets/kenney_graveyard-kit/Models/GLB format/"
 
 var _scene_cache: Dictionary = {}
 

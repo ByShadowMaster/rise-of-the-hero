@@ -11,12 +11,12 @@
 
 | Pack | Path | GLB models | Role for this game |
 |---|---|---|---|
-| Fantasy Town Kit 2.0 | `assets/kenney_fantasy-town-kit_2.0/` | 167 | Village buildings, plazas, roads, stalls, props |
-| Mini Forest 1.0 | `assets/kenney_mini-forest_1.0/` | 22 | Forest trees, rocks, camps, bridge |
-| Modular Dungeon Kit 1.0 | `assets/kenney_modular-dungeon-kit_1.0/` | 39 | Dungeon corridors, rooms, gates, stairs |
-| Modular Cave Kit 1.0 | `assets/kenney_modular-cave-kit_1.0/` | 40 | Boss arena / cave-like stone interiors |
-| Graveyard Kit 5.0 | `assets/kenney_graveyard-kit_5.0/` | 91 | Atmosphere props, NPCs stand-ins, crypt/doors, lanterns |
-| Cube Pets 1.0 | `assets/kenney_cube-pets_1.0/` | 24 | Temporary stylized creature meshes |
+| Fantasy Town Kit 2.0 | `assets/kenney_fantasy-town-kit/` | 167 | Village buildings, plazas, roads, stalls, props |
+| Mini Forest 1.0 | `assets/kenney_mini-forest/` | 22 | Forest trees, rocks, camps, bridge |
+| Modular Dungeon Kit 1.0 | `assets/kenney_modular-dungeon-kit/` | 39 | Dungeon corridors, rooms, gates, stairs |
+| Modular Cave Kit 1.0 | `assets/kenney_modular-cave-kit/` | 40 | Boss arena / cave-like stone interiors |
+| Graveyard Kit 5.0 | `assets/kenney_graveyard-kit/` | 91 | Atmosphere props, NPCs stand-ins, crypt/doors, lanterns |
+| Cube Pets 1.0 | `assets/kenney_cube-pets/` | 24 | Temporary stylized creature meshes |
 
 Empty reserved folders (no Kenney content yet): `assets/environment/`, `assets/models/`, `assets/textures/`, `assets/kenney/`.
 
@@ -43,7 +43,7 @@ Paths below are relative to the project root. Always use the GLB under `Models/G
 
 | Placeholder (current) | Scene / source | Replace with | Notes |
 |---|---|---|---|
-| Village ground slab `48×1×40` | Urban box floor | `assets/kenney_fantasy-town-kit_2.0/Models/GLB format/road.glb` tiled | Use road + `road-curb.glb` edges |
+| Village ground slab `48×1×40` | Urban box floor | `assets/kenney_fantasy-town-kit/Models/GLB format/road.glb` tiled | Use road + `road-curb.glb` edges |
 | House A `(-12,1.5,-6)` cube | Box house | Compose: `wall-wood.glb` ×4 + `roof-gable.glb` + `wall-wood-doorway-square.glb` | Or simpler single footprint: walls + `roof.glb` |
 | House B `(12,1.5,-6)` cube | Box house | Same kit: `wall.glb` + `roof-high-gable.glb` + `wall-doorway-square.glb` | Stone look contrast vs wood house |
 | House C `(-12,1.5,8)` cube | Box house | `wall-wood.glb` + `roof-point.glb` + `chimney.glb` | Smaller cottage |
@@ -56,18 +56,18 @@ Paths below are relative to the project root. Always use the GLB under `Models/G
 
 | Placeholder | Replace with | Notes |
 |---|---|---|
-| Path slab `(0,-0.5,-32)` `10×1×24` | `assets/kenney_fantasy-town-kit_2.0/Models/GLB format/road.glb` (tiles along −Z) | Edge with `road-edge.glb` / `road-curb.glb` |
+| Path slab `(0,-0.5,-32)` `10×1×24` | `assets/kenney_fantasy-town-kit/Models/GLB format/road.glb` (tiles along −Z) | Edge with `road-edge.glb` / `road-curb.glb` |
 | Optional border props | `fence.glb`, `lantern.glb` | Spacing every ~6–8 units |
 
 ### 3.3 Forest geometry (`_build_forest`)
 
 | Placeholder | Replace with | Notes |
 |---|---|---|
-| Forest ground `56×1×52` @ z≈−70 | `assets/kenney_mini-forest_1.0/Models/GLB format/patch-grass.glb` tiled | Dirt trail: `patch-dirt.glb` |
+| Forest ground `56×1×52` @ z≈−70 | `assets/kenney_mini-forest/Models/GLB format/patch-grass.glb` tiled | Dirt trail: `patch-dirt.glb` |
 | Tree cylinders (9 spots) | `tree.glb` / `tree-high.glb` alternating | From Mini Forest (primary). Alt: Fantasy Town `tree-high-crooked.glb` |
 | Forest flora accents | `plant.glb`, `stones.glb`, `rocks-low.glb` | Scatter near tree roots |
 | Clearing toward dungeon `(0,0.05,-92)` | `patch-dirt.glb` + `platform.glb` | Approach pad |
-| Dungeon mouth pillars/lintel @ z≈−96 | Cave kit: `gate-rock.glb` or `gate.glb` | From `kenney_modular-cave-kit_1.0` |
+| Dungeon mouth pillars/lintel @ z≈−96 | Cave kit: `gate-rock.glb` or `gate.glb` | From `kenney_modular-cave-kit` |
 | Optional camp prop | Mini Forest `tent.glb`, `flag.glb` | Flavor only |
 
 ### 3.4 Dungeon geometry (`_build_dungeon`)
@@ -109,8 +109,8 @@ Paths below are relative to the project root. Always use the GLB under `Models/G
 | Placeholder | Current mesh | Replace with | Fit quality |
 |---|---|---|---|
 | Player body | Invisible FPS (camera only) | **No body mesh required** for FPS; keep as-is | N/A |
-| Player sword (`player.tscn` Blade/Guard/Hilt boxes) | BoxMesh sword | `assets/kenney_fantasy-town-kit_2.0/Models/GLB format/blade.glb` | Good (weapon-like); may need re-pivot for FP view |
-| Elder NPC | Green capsule (`graybox_npc.tscn`) | `assets/kenney_graveyard-kit_5.0/Models/GLB format/character-keeper.glb` | Good elder/warden read |
+| Player sword (`player.tscn` Blade/Guard/Hilt boxes) | BoxMesh sword | `assets/kenney_fantasy-town-kit/Models/GLB format/blade.glb` | Good (weapon-like); may need re-pivot for FP view |
+| Elder NPC | Green capsule (`graybox_npc.tscn`) | `assets/kenney_graveyard-kit/Models/GLB format/character-keeper.glb` | Good elder/warden read |
 | Merchant NPC | Capsule (tint) | Graveyard `character-vampire.glb` **or** Town stall pairing + `character-keeper.glb` recolored later | Fair — no dedicated merchant mesh |
 | Blacksmith NPC | Capsule | Same `character-keeper.glb` with darker materials / beside `stall.glb` + `blade.glb` prop | Fair stand-in |
 | Healer NPC | Capsule | Graveyard `character-ghost.glb` (soft look) **or** reuse keeper | Weak–fair |
@@ -162,13 +162,13 @@ These are not separate placeholders today, but should be placed near existing NP
 ## 4. Zone kit assignment (summary)
 
 ```
-Village  ...... kenney_fantasy-town-kit_2.0
-Path .......... kenney_fantasy-town-kit_2.0 (roads) + lanterns/fence
-Forest ........ kenney_mini-forest_1.0 (+ town trees optional)
-Dungeon ....... kenney_modular-dungeon-kit_1.0
-Boss Arena .... kenney_modular-cave-kit_1.0 (+ graveyard rim props)
-NPCs .......... kenney_graveyard-kit_5.0 characters
-Creatures ..... kenney_cube-pets_1.0 (temporary)
+Village  ...... kenney_fantasy-town-kit
+Path .......... kenney_fantasy-town-kit (roads) + lanterns/fence
+Forest ........ kenney_mini-forest (+ town trees optional)
+Dungeon ....... kenney_modular-dungeon-kit
+Boss Arena .... kenney_modular-cave-kit (+ graveyard rim props)
+NPCs .......... kenney_graveyard-kit characters
+Creatures ..... kenney_cube-pets (temporary)
 Weapons ....... fantasy-town blade.glb + mini-forest bow (future archery)
 ```
 
@@ -209,22 +209,22 @@ Suggested future Kenney packs (not imported yet): **Nature Kit** (chests/crates)
 
 | Use | GLB path |
 |---|---|
-| Village road | `assets/kenney_fantasy-town-kit_2.0/Models/GLB format/road.glb` |
+| Village road | `assets/kenney_fantasy-town-kit/Models/GLB format/road.glb` |
 | Village house wall | `.../wall-wood.glb` |
 | Village roof | `.../roof-gable.glb` |
 | Village fountain | `.../fountain-round.glb` |
-| Forest tree | `assets/kenney_mini-forest_1.0/Models/GLB format/tree-high.glb` |
+| Forest tree | `assets/kenney_mini-forest/Models/GLB format/tree-high.glb` |
 | Forest ground | `.../patch-grass.glb` |
-| Dungeon corridor | `assets/kenney_modular-dungeon-kit_1.0/Models/GLB format/corridor-wide.glb` |
+| Dungeon corridor | `assets/kenney_modular-dungeon-kit/Models/GLB format/corridor-wide.glb` |
 | Dungeon room | `.../room-small.glb` |
 | Dungeon gate | `.../gate-door.glb` |
-| Boss floor | `assets/kenney_modular-cave-kit_1.0/Models/GLB format/template-floor-big.glb` |
+| Boss floor | `assets/kenney_modular-cave-kit/Models/GLB format/template-floor-big.glb` |
 | Boss raised pad | `.../template-floor-layer-raised.glb` |
-| NPC elder | `assets/kenney_graveyard-kit_5.0/Models/GLB format/character-keeper.glb` |
-| Slime temp | `assets/kenney_cube-pets_1.0/Models/GLB format/animal-caterpillar.glb` |
-| Wolf temp | `assets/kenney_cube-pets_1.0/Models/GLB format/animal-fox.glb` |
-| Sword | `assets/kenney_fantasy-town-kit_2.0/Models/GLB format/blade.glb` |
-| Chest temp | `assets/kenney_graveyard-kit_5.0/Models/GLB format/coffin-old.glb` |
+| NPC elder | `assets/kenney_graveyard-kit/Models/GLB format/character-keeper.glb` |
+| Slime temp | `assets/kenney_cube-pets/Models/GLB format/animal-caterpillar.glb` |
+| Wolf temp | `assets/kenney_cube-pets/Models/GLB format/animal-fox.glb` |
+| Sword | `assets/kenney_fantasy-town-kit/Models/GLB format/blade.glb` |
+| Chest temp | `assets/kenney_graveyard-kit/Models/GLB format/coffin-old.glb` |
 
 ---
 

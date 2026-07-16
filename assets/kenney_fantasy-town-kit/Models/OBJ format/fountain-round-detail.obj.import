@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dai54r08aybx8"
+path="res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh"]
+
+source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/fountain-round-detail.obj"
+dest_files=["res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh", "res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

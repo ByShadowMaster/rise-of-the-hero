@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c3m0luj1x8w4s"
-path="res://.godot/imported/road-corner-inner.obj-7b230d530ed27733aa852808873589c0.mesh"
+path="res://.godot/imported/road-corner-inner.obj-46e531068333cc55279b5ab5db46c79e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-corner-inner.obj-7b230d530ed27733aa852808873589c0.mesh"]
+files=["res://.godot/imported/road-corner-inner.obj-46e531068333cc55279b5ab5db46c79e.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/road-corner-inner.obj"
-dest_files=["res://.godot/imported/road-corner-inner.obj-7b230d530ed27733aa852808873589c0.mesh", "res://.godot/imported/road-corner-inner.obj-7b230d530ed27733aa852808873589c0.mesh"]
+dest_files=["res://.godot/imported/road-corner-inner.obj-46e531068333cc55279b5ab5db46c79e.mesh", "res://.godot/imported/road-corner-inner.obj-46e531068333cc55279b5ab5db46c79e.mesh"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bws80g1t2yxtq"
-path="res://.godot/imported/fence-damaged.png-333288a43d65d37b0f1dc4e7d6025b13.ctex"
+path="res://.godot/imported/fence-damaged.png-60db3bea3b0d97d5f1fa862b34dca7b0.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/fence-damaged.png"
-dest_files=["res://.godot/imported/fence-damaged.png-333288a43d65d37b0f1dc4e7d6025b13.ctex"]
+dest_files=["res://.godot/imported/fence-damaged.png-60db3bea3b0d97d5f1fa862b34dca7b0.ctex"]
 
 [params]
 

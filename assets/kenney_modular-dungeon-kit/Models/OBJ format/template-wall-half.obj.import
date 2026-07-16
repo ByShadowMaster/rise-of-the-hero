@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cl8r5rlpj3oxq"
-path="res://.godot/imported/template-wall-half.obj-a4fadce85922410295b33c308b9bde3c.mesh"
+path="res://.godot/imported/template-wall-half.obj-e5c21a05f37bc9d2847c93d2f67ff6bf.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-wall-half.obj-a4fadce85922410295b33c308b9bde3c.mesh"]
+files=["res://.godot/imported/template-wall-half.obj-e5c21a05f37bc9d2847c93d2f67ff6bf.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/template-wall-half.obj"
-dest_files=["res://.godot/imported/template-wall-half.obj-a4fadce85922410295b33c308b9bde3c.mesh", "res://.godot/imported/template-wall-half.obj-a4fadce85922410295b33c308b9bde3c.mesh"]
+dest_files=["res://.godot/imported/template-wall-half.obj-e5c21a05f37bc9d2847c93d2f67ff6bf.mesh", "res://.godot/imported/template-wall-half.obj-e5c21a05f37bc9d2847c93d2f67ff6bf.mesh"]
 
 [params]
 

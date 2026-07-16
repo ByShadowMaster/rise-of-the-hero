@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://2admfiljpba0"
-path="res://.godot/imported/room-large.obj-ca9964b9f9f7b711c64f4b0c1a816cf5.mesh"
+path="res://.godot/imported/room-large.obj-acfc3e53cea380ef1fe6cfd7ad076d0c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/room-large.obj-ca9964b9f9f7b711c64f4b0c1a816cf5.mesh"]
+files=["res://.godot/imported/room-large.obj-acfc3e53cea380ef1fe6cfd7ad076d0c.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/room-large.obj"
-dest_files=["res://.godot/imported/room-large.obj-ca9964b9f9f7b711c64f4b0c1a816cf5.mesh", "res://.godot/imported/room-large.obj-ca9964b9f9f7b711c64f4b0c1a816cf5.mesh"]
+dest_files=["res://.godot/imported/room-large.obj-acfc3e53cea380ef1fe6cfd7ad076d0c.mesh", "res://.godot/imported/room-large.obj-acfc3e53cea380ef1fe6cfd7ad076d0c.mesh"]
 
 [params]
 

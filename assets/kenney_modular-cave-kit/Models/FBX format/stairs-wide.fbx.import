@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://h4hpal8u3enw"
-path="res://.godot/imported/stairs-wide.fbx-3601e98bb1eaea901fa3b9c55259cbe9.scn"
+path="res://.godot/imported/stairs-wide.fbx-b98f4b004ba4c8bcaffb7265c2889f4a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/stairs-wide.fbx"
-dest_files=["res://.godot/imported/stairs-wide.fbx-3601e98bb1eaea901fa3b9c55259cbe9.scn"]
+dest_files=["res://.godot/imported/stairs-wide.fbx-b98f4b004ba4c8bcaffb7265c2889f4a.scn"]
 
 [params]
 

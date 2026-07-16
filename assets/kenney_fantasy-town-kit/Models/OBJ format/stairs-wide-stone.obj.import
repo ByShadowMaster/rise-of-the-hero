@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dfp4ymmek36y0"
-path="res://.godot/imported/stairs-wide-stone.obj-04246b1067182a48089412de39067339.mesh"
+path="res://.godot/imported/stairs-wide-stone.obj-ccb2a60e2c26dc6f540046b771904ab4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs-wide-stone.obj-04246b1067182a48089412de39067339.mesh"]
+files=["res://.godot/imported/stairs-wide-stone.obj-ccb2a60e2c26dc6f540046b771904ab4.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stairs-wide-stone.obj"
-dest_files=["res://.godot/imported/stairs-wide-stone.obj-04246b1067182a48089412de39067339.mesh", "res://.godot/imported/stairs-wide-stone.obj-04246b1067182a48089412de39067339.mesh"]
+dest_files=["res://.godot/imported/stairs-wide-stone.obj-ccb2a60e2c26dc6f540046b771904ab4.mesh", "res://.godot/imported/stairs-wide-stone.obj-ccb2a60e2c26dc6f540046b771904ab4.mesh"]
 
 [params]
 

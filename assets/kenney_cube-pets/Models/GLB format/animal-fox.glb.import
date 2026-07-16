@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b25kekkqal20m"
-path="res://.godot/imported/animal-fox.glb-365e73249384b01274ae8a657d357407.scn"
+path="res://.godot/imported/animal-fox.glb-5c4c5e3396ae33ab2b768af1b47df29f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-fox.glb"
-dest_files=["res://.godot/imported/animal-fox.glb-365e73249384b01274ae8a657d357407.scn"]
+dest_files=["res://.godot/imported/animal-fox.glb-5c4c5e3396ae33ab2b768af1b47df29f.scn"]
 
 [params]
 

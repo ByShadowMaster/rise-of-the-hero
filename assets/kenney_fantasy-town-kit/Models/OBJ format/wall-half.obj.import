@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b0dc6j5cusmtk"
-path="res://.godot/imported/wall-half.obj-6dca4a4550071db6ed73d54396713091.mesh"
+path="res://.godot/imported/wall-half.obj-296b2b4301f8d947154c82bec94ac88e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-half.obj-6dca4a4550071db6ed73d54396713091.mesh"]
+files=["res://.godot/imported/wall-half.obj-296b2b4301f8d947154c82bec94ac88e.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-half.obj"
-dest_files=["res://.godot/imported/wall-half.obj-6dca4a4550071db6ed73d54396713091.mesh", "res://.godot/imported/wall-half.obj-6dca4a4550071db6ed73d54396713091.mesh"]
+dest_files=["res://.godot/imported/wall-half.obj-296b2b4301f8d947154c82bec94ac88e.mesh", "res://.godot/imported/wall-half.obj-296b2b4301f8d947154c82bec94ac88e.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bjsq56drdocbr"
-path="res://.godot/imported/fence-gate.fbx-56e9406b228aec756e102a62b78fdab6.scn"
+path="res://.godot/imported/fence-gate.fbx-66e3d9b8f319d78d4abbe580854a8ed7.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/fence-gate.fbx"
-dest_files=["res://.godot/imported/fence-gate.fbx-56e9406b228aec756e102a62b78fdab6.scn"]
+dest_files=["res://.godot/imported/fence-gate.fbx-66e3d9b8f319d78d4abbe580854a8ed7.scn"]
 
 [params]
 

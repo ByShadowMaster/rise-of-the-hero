@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://qk6dnrnfek70"
-path="res://.godot/imported/gate-rock.obj-6f0b447825db6f4ba582cc6329af2b24.mesh"
+path="res://.godot/imported/gate-rock.obj-e5d09b1fe9a05cede095d0616ebdd971.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gate-rock.obj-6f0b447825db6f4ba582cc6329af2b24.mesh"]
+files=["res://.godot/imported/gate-rock.obj-e5d09b1fe9a05cede095d0616ebdd971.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/gate-rock.obj"
-dest_files=["res://.godot/imported/gate-rock.obj-6f0b447825db6f4ba582cc6329af2b24.mesh", "res://.godot/imported/gate-rock.obj-6f0b447825db6f4ba582cc6329af2b24.mesh"]
+dest_files=["res://.godot/imported/gate-rock.obj-e5d09b1fe9a05cede095d0616ebdd971.mesh", "res://.godot/imported/gate-rock.obj-e5d09b1fe9a05cede095d0616ebdd971.mesh"]
 
 [params]
 

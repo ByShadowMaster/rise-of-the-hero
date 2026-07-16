@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c66msq7m8eu2c"
-path="res://.godot/imported/stairs-full-corner-inner.glb-61b68405a2a0468a26861a8b78c65c8a.scn"
+path="res://.godot/imported/stairs-full-corner-inner.glb-c9bff7223ec6ad625ac3e7479df365cd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/stairs-full-corner-inner.glb"
-dest_files=["res://.godot/imported/stairs-full-corner-inner.glb-61b68405a2a0468a26861a8b78c65c8a.scn"]
+dest_files=["res://.godot/imported/stairs-full-corner-inner.glb-c9bff7223ec6ad625ac3e7479df365cd.scn"]
 
 [params]
 

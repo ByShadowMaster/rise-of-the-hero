@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=7 format=3]
+[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=8 format=3]
 
 [ext_resource type="Script" path="res://scripts/resources/crafting_recipe_data.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/resources/crafting_ingredient_data.gd" id="2"]
@@ -7,24 +7,25 @@
 [sub_resource type="Resource" id="Ing_ore"]
 script = ExtResource("2")
 item_id = &"iron_ore"
-quantity = 6
+quantity = 8
 
 [sub_resource type="Resource" id="Ing_bone"]
 script = ExtResource("2")
 item_id = &"ancient_bone"
-quantity = 3
+quantity = 4
 
-[sub_resource type="Resource" id="Ing_stone"]
+[sub_resource type="Resource" id="Ing_essence"]
 script = ExtResource("2")
-item_id = &"stone"
-quantity = 3
+item_id = &"forest_essence"
+quantity = 1
 
 [resource]
 script = ExtResource("1")
 id = &"craft_knight_sword"
 display_name = "Knight Sword"
-description = "A noble blade reinforced with ancient bone."
+description = "A noble blade reinforced with ancient bone and forest essence."
 station = 0
-ingredients = Array[ExtResource("2")]([SubResource("Ing_ore"), SubResource("Ing_bone"), SubResource("Ing_stone")])
+ingredients = Array[ExtResource("2")]([SubResource("Ing_ore"), SubResource("Ing_bone"), SubResource("Ing_essence")])
 result_item = ExtResource("3_result")
 result_quantity = 1
+gold_cost = 120

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c0movih0lyg8q"
-path="res://.godot/imported/animal-chick.fbx-893c421c56c36da16998d5aa90c53791.scn"
+path="res://.godot/imported/animal-chick.fbx-2099f041ab5b584d09384125644313e6.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-chick.fbx"
-dest_files=["res://.godot/imported/animal-chick.fbx-893c421c56c36da16998d5aa90c53791.scn"]
+dest_files=["res://.godot/imported/animal-chick.fbx-2099f041ab5b584d09384125644313e6.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://djnas4lh6xlv7"
-path="res://.godot/imported/animal-crab.obj-f004d7dc70e628b29d63237e913c0648.mesh"
+path="res://.godot/imported/animal-crab.obj-cea07cd94303944dd63bc25ab2c033c6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-crab.obj-f004d7dc70e628b29d63237e913c0648.mesh"]
+files=["res://.godot/imported/animal-crab.obj-cea07cd94303944dd63bc25ab2c033c6.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-crab.obj"
-dest_files=["res://.godot/imported/animal-crab.obj-f004d7dc70e628b29d63237e913c0648.mesh", "res://.godot/imported/animal-crab.obj-f004d7dc70e628b29d63237e913c0648.mesh"]
+dest_files=["res://.godot/imported/animal-crab.obj-cea07cd94303944dd63bc25ab2c033c6.mesh", "res://.godot/imported/animal-crab.obj-cea07cd94303944dd63bc25ab2c033c6.mesh"]
 
 [params]
 

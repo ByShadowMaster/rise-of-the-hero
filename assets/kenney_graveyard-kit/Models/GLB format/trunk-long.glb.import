@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c8uetw8a64ty6"
-path="res://.godot/imported/trunk-long.glb-2e0249fe42921a1aa8c21d3c1b9f662e.scn"
+path="res://.godot/imported/trunk-long.glb-b8b0d9a93517b6f992e09c8a69ffc4de.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/trunk-long.glb"
-dest_files=["res://.godot/imported/trunk-long.glb-2e0249fe42921a1aa8c21d3c1b9f662e.scn"]
+dest_files=["res://.godot/imported/trunk-long.glb-b8b0d9a93517b6f992e09c8a69ffc4de.scn"]
 
 [params]
 

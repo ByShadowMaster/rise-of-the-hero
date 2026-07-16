@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c66sktt6yqrux"
-path="res://.godot/imported/template-wall-half.png-3bcf7a0a189aa4f41640afaaa80a2bca.ctex"
+path="res://.godot/imported/template-wall-half.png-e96164869b63afabf61c8ea1de72c6a2.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Previews/template-wall-half.png"
-dest_files=["res://.godot/imported/template-wall-half.png-3bcf7a0a189aa4f41640afaaa80a2bca.ctex"]
+dest_files=["res://.godot/imported/template-wall-half.png-e96164869b63afabf61c8ea1de72c6a2.ctex"]
 
 [params]
 

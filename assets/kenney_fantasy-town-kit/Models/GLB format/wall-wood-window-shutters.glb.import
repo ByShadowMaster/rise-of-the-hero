@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://1mgxmyvt1b5n"
-path="res://.godot/imported/wall-wood-window-shutters.glb-8aff63319603391f26fdcc9a5ed297d7.scn"
+path="res://.godot/imported/wall-wood-window-shutters.glb-855c5e852dd838f72ea3a83bcd068432.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-window-shutters.glb"
-dest_files=["res://.godot/imported/wall-wood-window-shutters.glb-8aff63319603391f26fdcc9a5ed297d7.scn"]
+dest_files=["res://.godot/imported/wall-wood-window-shutters.glb-855c5e852dd838f72ea3a83bcd068432.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bl586uvyoma6m"
-path="res://.godot/imported/coffin.png-2a124f7165cb4e7cfd350d444020a765.ctex"
+path="res://.godot/imported/coffin.png-2bb9b1182a500c3b8c3aff96bd565c58.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/coffin.png"
-dest_files=["res://.godot/imported/coffin.png-2a124f7165cb4e7cfd350d444020a765.ctex"]
+dest_files=["res://.godot/imported/coffin.png-2bb9b1182a500c3b8c3aff96bd565c58.ctex"]
 
 [params]
 

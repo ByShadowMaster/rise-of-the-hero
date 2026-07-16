@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b3ftuig86krqs"
-path="res://.godot/imported/fence-broken.fbx-2201ded0c785689f103988202670bd69.scn"
+path="res://.godot/imported/fence-broken.fbx-0f934249acede53cd681ddbc7d4d2274.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/fence-broken.fbx"
-dest_files=["res://.godot/imported/fence-broken.fbx-2201ded0c785689f103988202670bd69.scn"]
+dest_files=["res://.godot/imported/fence-broken.fbx-0f934249acede53cd681ddbc7d4d2274.scn"]
 
 [params]
 

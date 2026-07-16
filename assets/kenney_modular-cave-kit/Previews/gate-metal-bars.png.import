@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bi5gsvpax6mi6"
-path="res://.godot/imported/gate-metal-bars.png-f4448d987bb8d7651289d11d872ede21.ctex"
+path="res://.godot/imported/gate-metal-bars.png-5ccea6ce110a6e078c7b6db850310468.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Previews/gate-metal-bars.png"
-dest_files=["res://.godot/imported/gate-metal-bars.png-f4448d987bb8d7651289d11d872ede21.ctex"]
+dest_files=["res://.godot/imported/gate-metal-bars.png-5ccea6ce110a6e078c7b6db850310468.ctex"]
 
 [params]
 

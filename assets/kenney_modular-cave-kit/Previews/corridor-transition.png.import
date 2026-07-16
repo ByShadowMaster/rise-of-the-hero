@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfnbdbhcq64vq"
-path="res://.godot/imported/corridor-transition.png-a0ceadd3783e4e19d407585c77e30fc9.ctex"
+path="res://.godot/imported/corridor-transition.png-db7a01c679b768cffe9528ad58179c2c.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Previews/corridor-transition.png"
-dest_files=["res://.godot/imported/corridor-transition.png-a0ceadd3783e4e19d407585c77e30fc9.ctex"]
+dest_files=["res://.godot/imported/corridor-transition.png-db7a01c679b768cffe9528ad58179c2c.ctex"]
 
 [params]
 

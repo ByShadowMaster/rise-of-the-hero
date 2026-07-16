@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d2vfidixm7kar"
-path="res://.godot/imported/iron-fence-curve.obj-00cbf25267cd5368bd9f168f5f353d7b.mesh"
+path="res://.godot/imported/iron-fence-curve.obj-a97e8699920abf18bc0eba43579f4854.mesh"
 
 [deps]
 
-files=["res://.godot/imported/iron-fence-curve.obj-00cbf25267cd5368bd9f168f5f353d7b.mesh"]
+files=["res://.godot/imported/iron-fence-curve.obj-a97e8699920abf18bc0eba43579f4854.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/iron-fence-curve.obj"
-dest_files=["res://.godot/imported/iron-fence-curve.obj-00cbf25267cd5368bd9f168f5f353d7b.mesh", "res://.godot/imported/iron-fence-curve.obj-00cbf25267cd5368bd9f168f5f353d7b.mesh"]
+dest_files=["res://.godot/imported/iron-fence-curve.obj-a97e8699920abf18bc0eba43579f4854.mesh", "res://.godot/imported/iron-fence-curve.obj-a97e8699920abf18bc0eba43579f4854.mesh"]
 
 [params]
 

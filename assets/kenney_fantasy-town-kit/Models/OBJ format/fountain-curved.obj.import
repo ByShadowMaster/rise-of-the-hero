@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c1sqlaaitxmj4"
-path="res://.godot/imported/fountain-curved.obj-f6c7238398c9a3c6cc793583f2625804.mesh"
+path="res://.godot/imported/fountain-curved.obj-fb1fb9e67060cc3920c59e40df09bbbc.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fountain-curved.obj-f6c7238398c9a3c6cc793583f2625804.mesh"]
+files=["res://.godot/imported/fountain-curved.obj-fb1fb9e67060cc3920c59e40df09bbbc.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/fountain-curved.obj"
-dest_files=["res://.godot/imported/fountain-curved.obj-f6c7238398c9a3c6cc793583f2625804.mesh", "res://.godot/imported/fountain-curved.obj-f6c7238398c9a3c6cc793583f2625804.mesh"]
+dest_files=["res://.godot/imported/fountain-curved.obj-fb1fb9e67060cc3920c59e40df09bbbc.mesh", "res://.godot/imported/fountain-curved.obj-fb1fb9e67060cc3920c59e40df09bbbc.mesh"]
 
 [params]
 

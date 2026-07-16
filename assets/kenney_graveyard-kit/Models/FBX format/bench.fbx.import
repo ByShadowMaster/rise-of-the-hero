@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dgv24kvs7ymrc"
-path="res://.godot/imported/bench.fbx-b96d47911ce33facde6cb9c57e1cad69.scn"
+path="res://.godot/imported/bench.fbx-67c0835121c86e7b9547958acf8fe875.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/bench.fbx"
-dest_files=["res://.godot/imported/bench.fbx-b96d47911ce33facde6cb9c57e1cad69.scn"]
+dest_files=["res://.godot/imported/bench.fbx-67c0835121c86e7b9547958acf8fe875.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bgvi014tas67v"
-path="res://.godot/imported/iron-fence-bar.obj-a08cdcbc5820f1694c07fa3288657089.mesh"
+path="res://.godot/imported/iron-fence-bar.obj-b836bbbe35d1f249b7c23955867e3b24.mesh"
 
 [deps]
 
-files=["res://.godot/imported/iron-fence-bar.obj-a08cdcbc5820f1694c07fa3288657089.mesh"]
+files=["res://.godot/imported/iron-fence-bar.obj-b836bbbe35d1f249b7c23955867e3b24.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/iron-fence-bar.obj"
-dest_files=["res://.godot/imported/iron-fence-bar.obj-a08cdcbc5820f1694c07fa3288657089.mesh", "res://.godot/imported/iron-fence-bar.obj-a08cdcbc5820f1694c07fa3288657089.mesh"]
+dest_files=["res://.godot/imported/iron-fence-bar.obj-b836bbbe35d1f249b7c23955867e3b24.mesh", "res://.godot/imported/iron-fence-bar.obj-b836bbbe35d1f249b7c23955867e3b24.mesh"]
 
 [params]
 

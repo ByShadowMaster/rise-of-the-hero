@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dakn0irv70ui1"
-path.s3tc="res://.godot/imported/colormap.png-54bdf27a4a67dce31973cadf1e1f5446.s3tc.ctex"
+uid="uid://dfc2ad81fwdb0"
+path.s3tc="res://.godot/imported/colormap.png-40cef7cafdcc3e8c354bfb00f37d41a8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,7 +12,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-54bdf27a4a67dce31973cadf1e1f5446.s3tc.ctex"]
+dest_files=["res://.godot/imported/colormap.png-40cef7cafdcc3e8c354bfb00f37d41a8.s3tc.ctex"]
 
 [params]
 

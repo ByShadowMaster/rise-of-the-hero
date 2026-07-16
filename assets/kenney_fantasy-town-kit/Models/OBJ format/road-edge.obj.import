@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://co2gusrmxq7c"
-path="res://.godot/imported/road-edge.obj-e1b20d524f6926b69ee092d501f366ff.mesh"
+path="res://.godot/imported/road-edge.obj-8c07fc360d158d52b380efb0f8695b59.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-edge.obj-e1b20d524f6926b69ee092d501f366ff.mesh"]
+files=["res://.godot/imported/road-edge.obj-8c07fc360d158d52b380efb0f8695b59.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/road-edge.obj"
-dest_files=["res://.godot/imported/road-edge.obj-e1b20d524f6926b69ee092d501f366ff.mesh", "res://.godot/imported/road-edge.obj-e1b20d524f6926b69ee092d501f366ff.mesh"]
+dest_files=["res://.godot/imported/road-edge.obj-8c07fc360d158d52b380efb0f8695b59.mesh", "res://.godot/imported/road-edge.obj-8c07fc360d158d52b380efb0f8695b59.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bi3trx1x70ef"
-path="res://.godot/imported/column-large.glb-be17d98140917a4f9653ddd699160fa0.scn"
+path="res://.godot/imported/column-large.glb-1bcd2284ef936aab218928384300bc86.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/column-large.glb"
-dest_files=["res://.godot/imported/column-large.glb-be17d98140917a4f9653ddd699160fa0.scn"]
+dest_files=["res://.godot/imported/column-large.glb-1bcd2284ef936aab218928384300bc86.scn"]
 
 [params]
 

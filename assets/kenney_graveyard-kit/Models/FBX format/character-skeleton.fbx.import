@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://mf4d4wpbmbde"
-path="res://.godot/imported/character-skeleton.fbx-7fa628088e9245fdc128ab57e95c0edc.scn"
+path="res://.godot/imported/character-skeleton.fbx-3a5b13c261260ee59d8d745dee020681.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/character-skeleton.fbx"
-dest_files=["res://.godot/imported/character-skeleton.fbx-7fa628088e9245fdc128ab57e95c0edc.scn"]
+dest_files=["res://.godot/imported/character-skeleton.fbx-3a5b13c261260ee59d8d745dee020681.scn"]
 
 [params]
 

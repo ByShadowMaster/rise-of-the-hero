@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://duc1vh5c5ixy0"
-path="res://.godot/imported/poles-horizontal.fbx-f217cc8d8cbe559e3ee37dc855866bae.scn"
+path="res://.godot/imported/poles-horizontal.fbx-96bee7af09faaf469eb55a9e39f48f8f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/poles-horizontal.fbx"
-dest_files=["res://.godot/imported/poles-horizontal.fbx-f217cc8d8cbe559e3ee37dc855866bae.scn"]
+dest_files=["res://.godot/imported/poles-horizontal.fbx-96bee7af09faaf469eb55a9e39f48f8f.scn"]
 
 [params]
 

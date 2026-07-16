@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d2ga7h6scv0p4"
-path="res://.godot/imported/wall-wood-corner-edge.obj-683824e99d37179189b9703fb15017ce.mesh"
+path="res://.godot/imported/wall-wood-corner-edge.obj-d621c75714a4f84db6a2e15e74ad8cdc.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-corner-edge.obj-683824e99d37179189b9703fb15017ce.mesh"]
+files=["res://.godot/imported/wall-wood-corner-edge.obj-d621c75714a4f84db6a2e15e74ad8cdc.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-corner-edge.obj"
-dest_files=["res://.godot/imported/wall-wood-corner-edge.obj-683824e99d37179189b9703fb15017ce.mesh", "res://.godot/imported/wall-wood-corner-edge.obj-683824e99d37179189b9703fb15017ce.mesh"]
+dest_files=["res://.godot/imported/wall-wood-corner-edge.obj-d621c75714a4f84db6a2e15e74ad8cdc.mesh", "res://.godot/imported/wall-wood-corner-edge.obj-d621c75714a4f84db6a2e15e74ad8cdc.mesh"]
 
 [params]
 

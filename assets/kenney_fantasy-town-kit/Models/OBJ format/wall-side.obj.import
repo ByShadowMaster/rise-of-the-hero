@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cwp7f0mtmmtd5"
-path="res://.godot/imported/wall-side.obj-4c1b9ac80760e50fe6efa6df04020ec3.mesh"
+path="res://.godot/imported/wall-side.obj-a31ca0ebb79dab243f624dc1ee51c544.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-side.obj-4c1b9ac80760e50fe6efa6df04020ec3.mesh"]
+files=["res://.godot/imported/wall-side.obj-a31ca0ebb79dab243f624dc1ee51c544.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-side.obj"
-dest_files=["res://.godot/imported/wall-side.obj-4c1b9ac80760e50fe6efa6df04020ec3.mesh", "res://.godot/imported/wall-side.obj-4c1b9ac80760e50fe6efa6df04020ec3.mesh"]
+dest_files=["res://.godot/imported/wall-side.obj-a31ca0ebb79dab243f624dc1ee51c544.mesh", "res://.godot/imported/wall-side.obj-a31ca0ebb79dab243f624dc1ee51c544.mesh"]
 
 [params]
 

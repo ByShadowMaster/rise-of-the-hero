@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://crh67lmy77pg8"
-path="res://.godot/imported/stairs-wide-wood.obj-74643f5dad3c89d21adca534e593ea26.mesh"
+path="res://.godot/imported/stairs-wide-wood.obj-3fa8fb8938c257e0ec911cf051041aef.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs-wide-wood.obj-74643f5dad3c89d21adca534e593ea26.mesh"]
+files=["res://.godot/imported/stairs-wide-wood.obj-3fa8fb8938c257e0ec911cf051041aef.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stairs-wide-wood.obj"
-dest_files=["res://.godot/imported/stairs-wide-wood.obj-74643f5dad3c89d21adca534e593ea26.mesh", "res://.godot/imported/stairs-wide-wood.obj-74643f5dad3c89d21adca534e593ea26.mesh"]
+dest_files=["res://.godot/imported/stairs-wide-wood.obj-3fa8fb8938c257e0ec911cf051041aef.mesh", "res://.godot/imported/stairs-wide-wood.obj-3fa8fb8938c257e0ec911cf051041aef.mesh"]
 
 [params]
 

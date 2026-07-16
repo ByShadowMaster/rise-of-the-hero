@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0qkmwvn7pcd4"
-path="res://.godot/imported/lantern-candle.png-7a3c1d2e44c32ac03a65dfd9667db417.ctex"
+path="res://.godot/imported/lantern-candle.png-2f7f5b75272f5e8ea71b3afe9b5c270b.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/lantern-candle.png"
-dest_files=["res://.godot/imported/lantern-candle.png-7a3c1d2e44c32ac03a65dfd9667db417.ctex"]
+dest_files=["res://.godot/imported/lantern-candle.png-2f7f5b75272f5e8ea71b3afe9b5c270b.ctex"]
 
 [params]
 

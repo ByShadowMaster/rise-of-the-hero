@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://1y7iypqji8y0"
-path="res://.godot/imported/room-corner.glb-722716681418a99f097197f0ae5982eb.scn"
+path="res://.godot/imported/room-corner.glb-32c7908b82a644079e069601bd535bd7.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/room-corner.glb"
-dest_files=["res://.godot/imported/room-corner.glb-722716681418a99f097197f0ae5982eb.scn"]
+dest_files=["res://.godot/imported/room-corner.glb-32c7908b82a644079e069601bd535bd7.scn"]
 
 [params]
 

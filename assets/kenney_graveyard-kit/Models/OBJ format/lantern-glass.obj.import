@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://jggjghosd5jw"
-path="res://.godot/imported/lantern-glass.obj-12450e47fe71e490844095abba0898ec.mesh"
+path="res://.godot/imported/lantern-glass.obj-6f33c48c314f39905fd6c660f47cdf74.mesh"
 
 [deps]
 
-files=["res://.godot/imported/lantern-glass.obj-12450e47fe71e490844095abba0898ec.mesh"]
+files=["res://.godot/imported/lantern-glass.obj-6f33c48c314f39905fd6c660f47cdf74.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/lantern-glass.obj"
-dest_files=["res://.godot/imported/lantern-glass.obj-12450e47fe71e490844095abba0898ec.mesh", "res://.godot/imported/lantern-glass.obj-12450e47fe71e490844095abba0898ec.mesh"]
+dest_files=["res://.godot/imported/lantern-glass.obj-6f33c48c314f39905fd6c660f47cdf74.mesh", "res://.godot/imported/lantern-glass.obj-6f33c48c314f39905fd6c660f47cdf74.mesh"]
 
 [params]
 

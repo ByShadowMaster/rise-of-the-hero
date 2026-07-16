@@ -112,6 +112,8 @@ func _refresh_details() -> void:
 			preview_lines.append("Damage: %d" % (result as WeaponData).get_weapon_damage())
 		elif result is PotionData:
 			preview_lines.append("Heals: %d HP" % (result as PotionData).effect_value)
+	if recipe.gold_cost > 0:
+		preview_lines.append("Gold cost: %dg" % recipe.gold_cost)
 	if not recipe.description.is_empty():
 		preview_lines.append(recipe.description)
 	preview_label.text = "\n".join(preview_lines)
@@ -133,7 +135,11 @@ func _refresh_details() -> void:
 		if not satisfied:
 			missing_names.append("%s x%d" % [name_text, int(row.get("missing", 1))])
 
-	if missing_names.is_empty():
+	var gold_ok: bool = recipe.gold_cost <= 0 or InventoryManager.gold >= recipe.gold_cost
+	if recipe.gold_cost > 0 and not gold_ok:
+		missing_names.append("%dg" % recipe.gold_cost)
+
+	if missing_names.is_empty() and gold_ok:
 		missing_label.text = "Materials ready."
 		missing_label.add_theme_color_override("font_color", Color(0.45, 0.8, 0.45))
 		craft_button.disabled = false

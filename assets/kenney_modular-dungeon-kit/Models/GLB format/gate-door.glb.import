@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cfswrd358utal"
-path="res://.godot/imported/gate-door.glb-38d6c6648e153d2ec302f78d9bb046c1.scn"
+path="res://.godot/imported/gate-door.glb-95a82ccd1e3080a972c4b131592a4785.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/gate-door.glb"
-dest_files=["res://.godot/imported/gate-door.glb-38d6c6648e153d2ec302f78d9bb046c1.scn"]
+dest_files=["res://.godot/imported/gate-door.glb-95a82ccd1e3080a972c4b131592a4785.scn"]
 
 [params]
 

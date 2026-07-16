@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ba81r337t0in3"
-path="res://.godot/imported/blade.obj-e65b587a3894d04731dac3c9b534d3e0.mesh"
+path="res://.godot/imported/blade.obj-81c4a584086c0485b0ef345dc3a335ee.mesh"
 
 [deps]
 
-files=["res://.godot/imported/blade.obj-e65b587a3894d04731dac3c9b534d3e0.mesh"]
+files=["res://.godot/imported/blade.obj-81c4a584086c0485b0ef345dc3a335ee.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/blade.obj"
-dest_files=["res://.godot/imported/blade.obj-e65b587a3894d04731dac3c9b534d3e0.mesh", "res://.godot/imported/blade.obj-e65b587a3894d04731dac3c9b534d3e0.mesh"]
+dest_files=["res://.godot/imported/blade.obj-81c4a584086c0485b0ef345dc3a335ee.mesh", "res://.godot/imported/blade.obj-81c4a584086c0485b0ef345dc3a335ee.mesh"]
 
 [params]
 

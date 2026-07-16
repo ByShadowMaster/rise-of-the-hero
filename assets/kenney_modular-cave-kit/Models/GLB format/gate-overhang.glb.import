@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d05jqans3ivwl"
-path="res://.godot/imported/gate-overhang.glb-95ee01335721ea8dcf43162b490b304e.scn"
+path="res://.godot/imported/gate-overhang.glb-117a31f047a68261b6a5f6efcd7b6b69.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/gate-overhang.glb"
-dest_files=["res://.godot/imported/gate-overhang.glb-95ee01335721ea8dcf43162b490b304e.scn"]
+dest_files=["res://.godot/imported/gate-overhang.glb-117a31f047a68261b6a5f6efcd7b6b69.scn"]
 
 [params]
 

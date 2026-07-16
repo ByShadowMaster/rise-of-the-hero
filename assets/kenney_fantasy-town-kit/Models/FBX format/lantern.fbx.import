@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://hb0kyaqmexfd"
-path="res://.godot/imported/lantern.fbx-3fc20041cf46813097d4686ab8208377.scn"
+path="res://.godot/imported/lantern.fbx-51413755119b0483be28c08ecb739a76.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/lantern.fbx"
-dest_files=["res://.godot/imported/lantern.fbx-3fc20041cf46813097d4686ab8208377.scn"]
+dest_files=["res://.godot/imported/lantern.fbx-51413755119b0483be28c08ecb739a76.scn"]
 
 [params]
 

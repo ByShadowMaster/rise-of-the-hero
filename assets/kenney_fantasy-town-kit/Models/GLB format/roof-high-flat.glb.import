@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cf1b7ay0j5u0c"
-path="res://.godot/imported/roof-high-flat.glb-2da60bbe8793c31de9c04b0320fa798e.scn"
+path="res://.godot/imported/roof-high-flat.glb-a9670c871ef382232e0f1a560148181c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/roof-high-flat.glb"
-dest_files=["res://.godot/imported/roof-high-flat.glb-2da60bbe8793c31de9c04b0320fa798e.scn"]
+dest_files=["res://.godot/imported/roof-high-flat.glb-a9670c871ef382232e0f1a560148181c.scn"]
 
 [params]
 

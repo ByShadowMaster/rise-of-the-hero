@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://hvruc2rdyhgp"
-path="res://.godot/imported/tree-high.glb-b7c43162ce7a6afa83c30196370a77ec.scn"
+path="res://.godot/imported/tree-high.glb-f724291cc228597aadd29564b7847b49.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/tree-high.glb"
-dest_files=["res://.godot/imported/tree-high.glb-b7c43162ce7a6afa83c30196370a77ec.scn"]
+dest_files=["res://.godot/imported/tree-high.glb-f724291cc228597aadd29564b7847b49.scn"]
 
 [params]
 

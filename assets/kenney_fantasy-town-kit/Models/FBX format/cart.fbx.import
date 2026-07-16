@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://behqo34d3qjmt"
-path="res://.godot/imported/cart.fbx-5098824bd223248f2b1de8b53c848770.scn"
+path="res://.godot/imported/cart.fbx-4a2cc638c334609ce845d9025a3ecb15.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/cart.fbx"
-dest_files=["res://.godot/imported/cart.fbx-5098824bd223248f2b1de8b53c848770.scn"]
+dest_files=["res://.godot/imported/cart.fbx-4a2cc638c334609ce845d9025a3ecb15.scn"]
 
 [params]
 

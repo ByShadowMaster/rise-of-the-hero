@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bp13ju4od8eyl"
-path="res://.godot/imported/template-wall-corner.glb-8514ef7d96bf56647d87f12959e44ac1.scn"
+path="res://.godot/imported/template-wall-corner.glb-abc49db70881c37e4af4bf7db2dc21b8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/template-wall-corner.glb"
-dest_files=["res://.godot/imported/template-wall-corner.glb-8514ef7d96bf56647d87f12959e44ac1.scn"]
+dest_files=["res://.godot/imported/template-wall-corner.glb-abc49db70881c37e4af4bf7db2dc21b8.scn"]
 
 [params]
 

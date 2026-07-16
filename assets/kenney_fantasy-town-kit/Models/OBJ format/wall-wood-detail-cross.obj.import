@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://nihh73yjbtwo"
-path="res://.godot/imported/wall-wood-detail-cross.obj-8256fd2b2f3932d5be822e067f7c262c.mesh"
+path="res://.godot/imported/wall-wood-detail-cross.obj-dfb3a120f8298a4c6ca17a94d3d13cf7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-detail-cross.obj-8256fd2b2f3932d5be822e067f7c262c.mesh"]
+files=["res://.godot/imported/wall-wood-detail-cross.obj-dfb3a120f8298a4c6ca17a94d3d13cf7.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-detail-cross.obj"
-dest_files=["res://.godot/imported/wall-wood-detail-cross.obj-8256fd2b2f3932d5be822e067f7c262c.mesh", "res://.godot/imported/wall-wood-detail-cross.obj-8256fd2b2f3932d5be822e067f7c262c.mesh"]
+dest_files=["res://.godot/imported/wall-wood-detail-cross.obj-dfb3a120f8298a4c6ca17a94d3d13cf7.mesh", "res://.godot/imported/wall-wood-detail-cross.obj-dfb3a120f8298a4c6ca17a94d3d13cf7.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://scvorambdjpu"
-path="res://.godot/imported/wall-wood-window-shutters.obj-a1b1fc49e5afb7d2df8cdde257e799cc.mesh"
+path="res://.godot/imported/wall-wood-window-shutters.obj-fb09a6d31c747ba0bafcc924c963170c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-window-shutters.obj-a1b1fc49e5afb7d2df8cdde257e799cc.mesh"]
+files=["res://.godot/imported/wall-wood-window-shutters.obj-fb09a6d31c747ba0bafcc924c963170c.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-window-shutters.obj"
-dest_files=["res://.godot/imported/wall-wood-window-shutters.obj-a1b1fc49e5afb7d2df8cdde257e799cc.mesh", "res://.godot/imported/wall-wood-window-shutters.obj-a1b1fc49e5afb7d2df8cdde257e799cc.mesh"]
+dest_files=["res://.godot/imported/wall-wood-window-shutters.obj-fb09a6d31c747ba0bafcc924c963170c.mesh", "res://.godot/imported/wall-wood-window-shutters.obj-fb09a6d31c747ba0bafcc924c963170c.mesh"]
 
 [params]
 

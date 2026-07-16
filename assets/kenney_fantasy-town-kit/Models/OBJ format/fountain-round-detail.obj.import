@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dai54r08aybx8"
-path="res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh"
+path="res://.godot/imported/fountain-round-detail.obj-933571f9742d689b28f38f72fa05693d.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh"]
+files=["res://.godot/imported/fountain-round-detail.obj-933571f9742d689b28f38f72fa05693d.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/fountain-round-detail.obj"
-dest_files=["res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh", "res://.godot/imported/fountain-round-detail.obj-8c06d45496ff0dc3b897beb7ec8083ba.mesh"]
+dest_files=["res://.godot/imported/fountain-round-detail.obj-933571f9742d689b28f38f72fa05693d.mesh", "res://.godot/imported/fountain-round-detail.obj-933571f9742d689b28f38f72fa05693d.mesh"]
 
 [params]
 

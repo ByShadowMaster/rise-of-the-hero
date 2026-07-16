@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0nodixgf2jma"
-path.s3tc="res://.godot/imported/colormap.png-989eee3fd65b9263230a96e27947f1f1.s3tc.ctex"
+uid="uid://dmb6amp1hley"
+path.s3tc="res://.godot/imported/colormap.png-37dd5b81ffce6bf8210791f56a9548d0.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,7 +12,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-989eee3fd65b9263230a96e27947f1f1.s3tc.ctex"]
+dest_files=["res://.godot/imported/colormap.png-37dd5b81ffce6bf8210791f56a9548d0.s3tc.ctex"]
 
 [params]
 

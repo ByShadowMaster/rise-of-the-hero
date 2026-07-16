@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dqnul3ejisp6u"
-path="res://.godot/imported/shovel-dirt.fbx-e3c38a36b4bed47e0a4cb02c34f64340.scn"
+path="res://.godot/imported/shovel-dirt.fbx-a4bafe19b2cb7d1cc5b5b92dce59d016.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/shovel-dirt.fbx"
-dest_files=["res://.godot/imported/shovel-dirt.fbx-e3c38a36b4bed47e0a4cb02c34f64340.scn"]
+dest_files=["res://.godot/imported/shovel-dirt.fbx-a4bafe19b2cb7d1cc5b5b92dce59d016.scn"]
 
 [params]
 

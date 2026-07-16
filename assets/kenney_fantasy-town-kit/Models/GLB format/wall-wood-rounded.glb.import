@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://divkc7kuissw5"
-path="res://.godot/imported/wall-wood-rounded.glb-0bca52d9353ee4e9e90697a302e65567.scn"
+path="res://.godot/imported/wall-wood-rounded.glb-4d66ac8c6d51ae4ef578e7125ce95a1d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-rounded.glb"
-dest_files=["res://.godot/imported/wall-wood-rounded.glb-0bca52d9353ee4e9e90697a302e65567.scn"]
+dest_files=["res://.godot/imported/wall-wood-rounded.glb-4d66ac8c6d51ae4ef578e7125ce95a1d.scn"]
 
 [params]
 

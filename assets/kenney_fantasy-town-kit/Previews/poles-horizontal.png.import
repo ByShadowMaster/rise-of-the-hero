@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fkjnbttasg76"
-path="res://.godot/imported/poles-horizontal.png-5602fabbd424d1aed3e3d4bb806f5cd2.ctex"
+path="res://.godot/imported/poles-horizontal.png-32fece419ed66b16070a2b8d10f3af31.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/poles-horizontal.png"
-dest_files=["res://.godot/imported/poles-horizontal.png-5602fabbd424d1aed3e3d4bb806f5cd2.ctex"]
+dest_files=["res://.godot/imported/poles-horizontal.png-32fece419ed66b16070a2b8d10f3af31.ctex"]
 
 [params]
 

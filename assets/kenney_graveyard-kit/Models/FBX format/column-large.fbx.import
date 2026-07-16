@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cr1wekio1056x"
-path="res://.godot/imported/column-large.fbx-9280c0edb3adade231e9cf6055080161.scn"
+path="res://.godot/imported/column-large.fbx-7b7315a8f4632a895cbf1a84cc8c895c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/column-large.fbx"
-dest_files=["res://.godot/imported/column-large.fbx-9280c0edb3adade231e9cf6055080161.scn"]
+dest_files=["res://.godot/imported/column-large.fbx-7b7315a8f4632a895cbf1a84cc8c895c.scn"]
 
 [params]
 

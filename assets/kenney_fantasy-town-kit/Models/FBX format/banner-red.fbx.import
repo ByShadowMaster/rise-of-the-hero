@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dyohvigrqwhwu"
-path="res://.godot/imported/banner-red.fbx-97b50f475b36ef1531df83d330f9d20d.scn"
+path="res://.godot/imported/banner-red.fbx-d6842341f009cf24daec74ce8be0d6dc.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/banner-red.fbx"
-dest_files=["res://.godot/imported/banner-red.fbx-97b50f475b36ef1531df83d330f9d20d.scn"]
+dest_files=["res://.godot/imported/banner-red.fbx-d6842341f009cf24daec74ce8be0d6dc.scn"]
 
 [params]
 

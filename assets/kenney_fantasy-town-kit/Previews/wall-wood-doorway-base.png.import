@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djjclsjg471ia"
-path="res://.godot/imported/wall-wood-doorway-base.png-bfa93a3dc24d58750d6a05d7542b0f2b.ctex"
+path="res://.godot/imported/wall-wood-doorway-base.png-1db5bca077bf81886ef353dc2d8be385.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-wood-doorway-base.png"
-dest_files=["res://.godot/imported/wall-wood-doorway-base.png-bfa93a3dc24d58750d6a05d7542b0f2b.ctex"]
+dest_files=["res://.godot/imported/wall-wood-doorway-base.png-1db5bca077bf81886ef353dc2d8be385.ctex"]
 
 [params]
 

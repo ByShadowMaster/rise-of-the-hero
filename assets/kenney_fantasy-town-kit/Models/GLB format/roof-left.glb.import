@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bubwp2fr7eyjb"
-path="res://.godot/imported/roof-left.glb-b39292d182904877d885258ee58fa524.scn"
+path="res://.godot/imported/roof-left.glb-662af48b37b1db34eb41b161976b2fda.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/roof-left.glb"
-dest_files=["res://.godot/imported/roof-left.glb-b39292d182904877d885258ee58fa524.scn"]
+dest_files=["res://.godot/imported/roof-left.glb-662af48b37b1db34eb41b161976b2fda.scn"]
 
 [params]
 

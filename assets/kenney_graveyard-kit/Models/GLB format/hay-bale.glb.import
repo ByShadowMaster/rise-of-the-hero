@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dskn8h23egsfv"
-path="res://.godot/imported/hay-bale.glb-d3f81075a0be78132bc82f8debe481dc.scn"
+path="res://.godot/imported/hay-bale.glb-ff643fa6cb9b3038957ec42c75f5d2fd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/hay-bale.glb"
-dest_files=["res://.godot/imported/hay-bale.glb-d3f81075a0be78132bc82f8debe481dc.scn"]
+dest_files=["res://.godot/imported/hay-bale.glb-ff643fa6cb9b3038957ec42c75f5d2fd.scn"]
 
 [params]
 

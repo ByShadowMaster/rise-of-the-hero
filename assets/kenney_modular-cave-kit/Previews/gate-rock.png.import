@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://f2wcdb00lxgf"
-path="res://.godot/imported/gate-rock.png-4031ab2efc73e3ee5f7fe31b0223868a.ctex"
+path="res://.godot/imported/gate-rock.png-319ed48e83cd8a6f829c06028095c655.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Previews/gate-rock.png"
-dest_files=["res://.godot/imported/gate-rock.png-4031ab2efc73e3ee5f7fe31b0223868a.ctex"]
+dest_files=["res://.godot/imported/gate-rock.png-319ed48e83cd8a6f829c06028095c655.ctex"]
 
 [params]
 

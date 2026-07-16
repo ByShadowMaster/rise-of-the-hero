@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cgue4o8flbu5j"
-path="res://.godot/imported/patch-dirt.obj-265e268742aee14585950fd23ee48f7a.mesh"
+path="res://.godot/imported/patch-dirt.obj-506cfb344394b71dc44809ecf4c20478.mesh"
 
 [deps]
 
-files=["res://.godot/imported/patch-dirt.obj-265e268742aee14585950fd23ee48f7a.mesh"]
+files=["res://.godot/imported/patch-dirt.obj-506cfb344394b71dc44809ecf4c20478.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/patch-dirt.obj"
-dest_files=["res://.godot/imported/patch-dirt.obj-265e268742aee14585950fd23ee48f7a.mesh", "res://.godot/imported/patch-dirt.obj-265e268742aee14585950fd23ee48f7a.mesh"]
+dest_files=["res://.godot/imported/patch-dirt.obj-506cfb344394b71dc44809ecf4c20478.mesh", "res://.godot/imported/patch-dirt.obj-506cfb344394b71dc44809ecf4c20478.mesh"]
 
 [params]
 

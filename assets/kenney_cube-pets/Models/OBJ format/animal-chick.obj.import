@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://uwac0fyxowwh"
-path="res://.godot/imported/animal-chick.obj-fbdce482cbcd3ca19aa76bdefd0669c8.mesh"
+path="res://.godot/imported/animal-chick.obj-53d482936b8fa4d300ce1103cb92c0d6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-chick.obj-fbdce482cbcd3ca19aa76bdefd0669c8.mesh"]
+files=["res://.godot/imported/animal-chick.obj-53d482936b8fa4d300ce1103cb92c0d6.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-chick.obj"
-dest_files=["res://.godot/imported/animal-chick.obj-fbdce482cbcd3ca19aa76bdefd0669c8.mesh", "res://.godot/imported/animal-chick.obj-fbdce482cbcd3ca19aa76bdefd0669c8.mesh"]
+dest_files=["res://.godot/imported/animal-chick.obj-53d482936b8fa4d300ce1103cb92c0d6.mesh", "res://.godot/imported/animal-chick.obj-53d482936b8fa4d300ce1103cb92c0d6.mesh"]
 
 [params]
 

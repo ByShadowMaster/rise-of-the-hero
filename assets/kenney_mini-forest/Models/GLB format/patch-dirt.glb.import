@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://brmftjqnijegh"
-path="res://.godot/imported/patch-dirt.glb-710d84f39810dd521bc977e3af8df859.scn"
+path="res://.godot/imported/patch-dirt.glb-c4263ea32449792d7c05e97d5c555033.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/patch-dirt.glb"
-dest_files=["res://.godot/imported/patch-dirt.glb-710d84f39810dd521bc977e3af8df859.scn"]
+dest_files=["res://.godot/imported/patch-dirt.glb-c4263ea32449792d7c05e97d5c555033.scn"]
 
 [params]
 

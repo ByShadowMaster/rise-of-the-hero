@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://lfvysfy1ejnw"
-path="res://.godot/imported/wall-wood-diagonal.obj-983ded151bce0f22ef10d34c270d18aa.mesh"
+path="res://.godot/imported/wall-wood-diagonal.obj-9c611d2491212eb27ebed7f6e44f3747.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-diagonal.obj-983ded151bce0f22ef10d34c270d18aa.mesh"]
+files=["res://.godot/imported/wall-wood-diagonal.obj-9c611d2491212eb27ebed7f6e44f3747.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-diagonal.obj"
-dest_files=["res://.godot/imported/wall-wood-diagonal.obj-983ded151bce0f22ef10d34c270d18aa.mesh", "res://.godot/imported/wall-wood-diagonal.obj-983ded151bce0f22ef10d34c270d18aa.mesh"]
+dest_files=["res://.godot/imported/wall-wood-diagonal.obj-9c611d2491212eb27ebed7f6e44f3747.mesh", "res://.godot/imported/wall-wood-diagonal.obj-9c611d2491212eb27ebed7f6e44f3747.mesh"]
 
 [params]
 

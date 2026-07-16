@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dw4t7uux7ji16"
-path="res://.godot/imported/poles-horizontal.glb-0e46cb8c72c927f7c733ed2a110a9b2d.scn"
+path="res://.godot/imported/poles-horizontal.glb-2c6c12d4ea56378983596b5df9248b0d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/poles-horizontal.glb"
-dest_files=["res://.godot/imported/poles-horizontal.glb-0e46cb8c72c927f7c733ed2a110a9b2d.scn"]
+dest_files=["res://.godot/imported/poles-horizontal.glb-2c6c12d4ea56378983596b5df9248b0d.scn"]
 
 [params]
 

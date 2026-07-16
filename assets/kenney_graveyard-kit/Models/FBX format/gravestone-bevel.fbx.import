@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dgddfbgkf6c6b"
-path="res://.godot/imported/gravestone-bevel.fbx-1c4ec207c3318302a7dec6c168757c81.scn"
+path="res://.godot/imported/gravestone-bevel.fbx-ae938fec5b593981992458871a89ea83.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/gravestone-bevel.fbx"
-dest_files=["res://.godot/imported/gravestone-bevel.fbx-1c4ec207c3318302a7dec6c168757c81.scn"]
+dest_files=["res://.godot/imported/gravestone-bevel.fbx-ae938fec5b593981992458871a89ea83.scn"]
 
 [params]
 

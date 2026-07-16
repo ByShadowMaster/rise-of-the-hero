@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b1fgsedoiwxqv"
-path="res://.godot/imported/trunk-long.fbx-c053fb9b6b6e781a7e3489afb078c50e.scn"
+path="res://.godot/imported/trunk-long.fbx-8671a9ce01689a791f71b59510dca362.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/trunk-long.fbx"
-dest_files=["res://.godot/imported/trunk-long.fbx-c053fb9b6b6e781a7e3489afb078c50e.scn"]
+dest_files=["res://.godot/imported/trunk-long.fbx-8671a9ce01689a791f71b59510dca362.scn"]
 
 [params]
 

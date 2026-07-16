@@ -18,7 +18,7 @@ signal close_requested
 
 func _ready() -> void:
 	UiStyle.apply_panel(panel)
-	UiStyle.apply_button(close_button)
+	UiStyle.apply_square_button(close_button)
 	title_label.add_theme_color_override("font_color", UiStyle.title_color())
 	close_button.pressed.connect(func() -> void: close_requested.emit())
 	set_title(title)

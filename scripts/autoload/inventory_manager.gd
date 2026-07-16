@@ -247,6 +247,54 @@ func compare_with_equipped(item: EquipmentData) -> Dictionary:
 	}
 
 
+func swap_bag_slots(from_index: int, to_index: int) -> bool:
+	return inventory.move_or_merge(from_index, to_index)
+
+
+func try_equip_to_slot(bag_index: int, target_slot: EquipmentData.EquipmentSlot) -> bool:
+	var slot := get_slot(bag_index)
+	if slot == null or slot.is_empty() or not (slot.item is EquipmentData):
+		return false
+	var gear := slot.item as EquipmentData
+	if gear.equipment_slot != target_slot:
+		return false
+	return equip_from_slot(bag_index)
+
+
+func try_unequip_to_bag_index(equip_slot: EquipmentData.EquipmentSlot, bag_index: int) -> bool:
+	var item: EquipmentData = get_equipped(equip_slot)
+	if item == null:
+		return false
+	var bag_slot := get_slot(bag_index)
+	if bag_slot == null:
+		return false
+	if bag_slot.is_empty():
+		equipped.erase(int(equip_slot))
+		if equip_slot == EquipmentData.EquipmentSlot.WEAPON:
+			equipped_weapon = null
+		bag_slot.item = item
+		bag_slot.quantity = 1
+		inventory.changed.emit()
+		_notify_equipment_changed()
+		return true
+	# Occupied: if target is matching gear, swap; else fail and use normal unequip into free space.
+	if bag_slot.item is EquipmentData:
+		var other := bag_slot.item as EquipmentData
+		if other.equipment_slot == equip_slot:
+			equipped[int(equip_slot)] = other
+			if other is WeaponData:
+				equipped_weapon = other as WeaponData
+			else:
+				if equip_slot == EquipmentData.EquipmentSlot.WEAPON:
+					equipped_weapon = null
+			bag_slot.item = item
+			bag_slot.quantity = 1
+			inventory.changed.emit()
+			_notify_equipment_changed()
+			return true
+	return unequip_slot(equip_slot)
+
+
 func _ensure_hotbar() -> void:
 	while hotbar_item_ids.size() < HOTBAR_SIZE:
 		hotbar_item_ids.append(&"")

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b61cq6gekg6cj"
-path="res://.godot/imported/altar-stone.obj-ac4ae014e5d6fdda0cfc03262a62a1de.mesh"
+path="res://.godot/imported/altar-stone.obj-2c9a0d0cad2948593152038d75630208.mesh"
 
 [deps]
 
-files=["res://.godot/imported/altar-stone.obj-ac4ae014e5d6fdda0cfc03262a62a1de.mesh"]
+files=["res://.godot/imported/altar-stone.obj-2c9a0d0cad2948593152038d75630208.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/altar-stone.obj"
-dest_files=["res://.godot/imported/altar-stone.obj-ac4ae014e5d6fdda0cfc03262a62a1de.mesh", "res://.godot/imported/altar-stone.obj-ac4ae014e5d6fdda0cfc03262a62a1de.mesh"]
+dest_files=["res://.godot/imported/altar-stone.obj-2c9a0d0cad2948593152038d75630208.mesh", "res://.godot/imported/altar-stone.obj-2c9a0d0cad2948593152038d75630208.mesh"]
 
 [params]
 

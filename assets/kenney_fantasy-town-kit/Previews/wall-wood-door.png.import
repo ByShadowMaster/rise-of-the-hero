@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://iovk1otja382"
-path="res://.godot/imported/wall-wood-door.png-cb04a016b21c17c38a32902fbc7dc517.ctex"
+path="res://.godot/imported/wall-wood-door.png-943f5a43cc9dfe51f6d72a608ea1468a.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-wood-door.png"
-dest_files=["res://.godot/imported/wall-wood-door.png-cb04a016b21c17c38a32902fbc7dc517.ctex"]
+dest_files=["res://.godot/imported/wall-wood-door.png-943f5a43cc9dfe51f6d72a608ea1468a.ctex"]
 
 [params]
 

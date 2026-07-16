@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cbsteveipqpnj"
-path="res://.godot/imported/stone-wall-curve.glb-cfd65cf69d4bcc0975d0301bb32fbacb.scn"
+path="res://.godot/imported/stone-wall-curve.glb-91added1e7e906b2acc28c0b20c4ae11.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/stone-wall-curve.glb"
-dest_files=["res://.godot/imported/stone-wall-curve.glb-cfd65cf69d4bcc0975d0301bb32fbacb.scn"]
+dest_files=["res://.godot/imported/stone-wall-curve.glb-91added1e7e906b2acc28c0b20c4ae11.scn"]
 
 [params]
 

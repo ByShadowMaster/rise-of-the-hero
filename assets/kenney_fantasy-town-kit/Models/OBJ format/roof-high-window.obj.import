@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cpbf3iub1hqnf"
-path="res://.godot/imported/roof-high-window.obj-1fa58b570fb516b4da11f51927db5f54.mesh"
+path="res://.godot/imported/roof-high-window.obj-43d373dabb09ee47ec1c5cf1d3da27f3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/roof-high-window.obj-1fa58b570fb516b4da11f51927db5f54.mesh"]
+files=["res://.godot/imported/roof-high-window.obj-43d373dabb09ee47ec1c5cf1d3da27f3.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/roof-high-window.obj"
-dest_files=["res://.godot/imported/roof-high-window.obj-1fa58b570fb516b4da11f51927db5f54.mesh", "res://.godot/imported/roof-high-window.obj-1fa58b570fb516b4da11f51927db5f54.mesh"]
+dest_files=["res://.godot/imported/roof-high-window.obj-43d373dabb09ee47ec1c5cf1d3da27f3.mesh", "res://.godot/imported/roof-high-window.obj-43d373dabb09ee47ec1c5cf1d3da27f3.mesh"]
 
 [params]
 

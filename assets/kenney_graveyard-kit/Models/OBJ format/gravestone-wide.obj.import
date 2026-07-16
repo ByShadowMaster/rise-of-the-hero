@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ctk082difwxsc"
-path="res://.godot/imported/gravestone-wide.obj-bf6a969b9f105f2ff4f005495ef48605.mesh"
+path="res://.godot/imported/gravestone-wide.obj-f68bf90dde66bcf01405cf8930ac7d02.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gravestone-wide.obj-bf6a969b9f105f2ff4f005495ef48605.mesh"]
+files=["res://.godot/imported/gravestone-wide.obj-f68bf90dde66bcf01405cf8930ac7d02.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/gravestone-wide.obj"
-dest_files=["res://.godot/imported/gravestone-wide.obj-bf6a969b9f105f2ff4f005495ef48605.mesh", "res://.godot/imported/gravestone-wide.obj-bf6a969b9f105f2ff4f005495ef48605.mesh"]
+dest_files=["res://.godot/imported/gravestone-wide.obj-f68bf90dde66bcf01405cf8930ac7d02.mesh", "res://.godot/imported/gravestone-wide.obj-f68bf90dde66bcf01405cf8930ac7d02.mesh"]
 
 [params]
 

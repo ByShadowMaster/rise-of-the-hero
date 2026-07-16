@@ -38,6 +38,9 @@ func _unhandled_input(event: InputEvent) -> void:
 func _on_chest_opened(_chest_id: StringName, items: Array, gold: int) -> void:
 	_gold = gold
 	_entries = items.duplicate(true)
+	if SettingsManager != null and SettingsManager.auto_loot:
+		_auto_loot_now()
+		return
 	_is_open = true
 	frame.set_gold(InventoryManager.gold)
 	frame.set_frame_visible(true)
@@ -53,6 +56,42 @@ func _on_chest_opened(_chest_id: StringName, items: Array, gold: int) -> void:
 		status_label.text = "The chest is empty."
 	else:
 		status_label.text = "Take loot or close to drop leftovers."
+
+
+func _auto_loot_now() -> void:
+	if _gold > 0:
+		InventoryManager.add_gold(_gold)
+		EventBus.notice.emit("Took %dg" % _gold)
+		_gold = 0
+	var remaining: Array = []
+	for entry in _entries:
+		if typeof(entry) != TYPE_DICTIONARY:
+			continue
+		var item: ItemData = entry.get("item") as ItemData
+		var quantity: int = int(entry.get("quantity", 1))
+		if item == null or quantity <= 0:
+			continue
+		var leftover: int = InventoryManager.add_item(item, quantity)
+		var taken: int = quantity - leftover
+		if taken > 0:
+			_emit_loot_notice(item, taken)
+		if leftover > 0:
+			entry["quantity"] = leftover
+			remaining.append(entry)
+	_entries = remaining
+	if not remaining.is_empty() or _gold > 0:
+		# Fall back to normal UI if inventory could not take everything.
+		_is_open = true
+		frame.set_gold(InventoryManager.gold)
+		frame.set_frame_visible(true)
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+		if GameManager.current_state == GameManager.GameState.PLAYING:
+			GameManager.current_state = GameManager.GameState.DIALOGUE
+		_rebuild_slots()
+		status_label.text = "Inventory full — leftover remains."
+		return
+	_gold = 0
+	_entries.clear()
 
 
 func _rebuild_slots() -> void:

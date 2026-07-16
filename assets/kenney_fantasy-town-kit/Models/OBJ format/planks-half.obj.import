@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bxk5yi006p5iw"
-path="res://.godot/imported/planks-half.obj-351c593d2180105485eb1ae70d40c5c8.mesh"
+path="res://.godot/imported/planks-half.obj-0ffdbae7e08b5548a6af948a3f091ec8.mesh"
 
 [deps]
 
-files=["res://.godot/imported/planks-half.obj-351c593d2180105485eb1ae70d40c5c8.mesh"]
+files=["res://.godot/imported/planks-half.obj-0ffdbae7e08b5548a6af948a3f091ec8.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/planks-half.obj"
-dest_files=["res://.godot/imported/planks-half.obj-351c593d2180105485eb1ae70d40c5c8.mesh", "res://.godot/imported/planks-half.obj-351c593d2180105485eb1ae70d40c5c8.mesh"]
+dest_files=["res://.godot/imported/planks-half.obj-0ffdbae7e08b5548a6af948a3f091ec8.mesh", "res://.godot/imported/planks-half.obj-0ffdbae7e08b5548a6af948a3f091ec8.mesh"]
 
 [params]
 

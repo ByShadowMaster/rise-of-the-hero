@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chrhs85s7hhgg"
-path="res://.godot/imported/fire-basket.png-657a89d323dc1a63c32a84623e06aa97.ctex"
+path="res://.godot/imported/fire-basket.png-1359ba1bd49cc2a1f6b9784e9a4f2eed.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/fire-basket.png"
-dest_files=["res://.godot/imported/fire-basket.png-657a89d323dc1a63c32a84623e06aa97.ctex"]
+dest_files=["res://.godot/imported/fire-basket.png-1359ba1bd49cc2a1f6b9784e9a4f2eed.ctex"]
 
 [params]
 

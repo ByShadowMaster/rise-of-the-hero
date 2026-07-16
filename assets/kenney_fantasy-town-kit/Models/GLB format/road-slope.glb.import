@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cpas2f2yfc4j8"
-path="res://.godot/imported/road-slope.glb-0e4d74e82ebd670ad3f86466a7e3ffab.scn"
+path="res://.godot/imported/road-slope.glb-4199a7b84611bf608b42d894f515a8bf.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/road-slope.glb"
-dest_files=["res://.godot/imported/road-slope.glb-0e4d74e82ebd670ad3f86466a7e3ffab.scn"]
+dest_files=["res://.godot/imported/road-slope.glb-4199a7b84611bf608b42d894f515a8bf.scn"]
 
 [params]
 

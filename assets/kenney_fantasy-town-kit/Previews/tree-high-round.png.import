@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4x5gkqixh6rs"
-path="res://.godot/imported/tree-high-round.png-87ef2c79654e24a602511c3dbd79e0ae.ctex"
+path="res://.godot/imported/tree-high-round.png-f74062cad088f930c8269378b34113d7.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/tree-high-round.png"
-dest_files=["res://.godot/imported/tree-high-round.png-87ef2c79654e24a602511c3dbd79e0ae.ctex"]
+dest_files=["res://.godot/imported/tree-high-round.png-f74062cad088f930c8269378b34113d7.ctex"]
 
 [params]
 

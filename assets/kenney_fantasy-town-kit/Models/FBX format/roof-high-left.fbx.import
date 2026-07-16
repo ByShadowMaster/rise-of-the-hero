@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://crsuy16gp2ubk"
-path="res://.godot/imported/roof-high-left.fbx-7dd7a2b31ade86facdea18c7f183a663.scn"
+path="res://.godot/imported/roof-high-left.fbx-5f129bcaeef34e096787eca1c00e1fb7.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/roof-high-left.fbx"
-dest_files=["res://.godot/imported/roof-high-left.fbx-7dd7a2b31ade86facdea18c7f183a663.scn"]
+dest_files=["res://.godot/imported/roof-high-left.fbx-5f129bcaeef34e096787eca1c00e1fb7.scn"]
 
 [params]
 

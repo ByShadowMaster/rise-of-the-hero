@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bl8akm2bssn0b"
-path="res://.godot/imported/fence.fbx-857d490172e44ab90dad4f2860a236ba.scn"
+path="res://.godot/imported/fence.fbx-c965ca1006bb8dc1a4b3356bd79cd896.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/fence.fbx"
-dest_files=["res://.godot/imported/fence.fbx-857d490172e44ab90dad4f2860a236ba.scn"]
+dest_files=["res://.godot/imported/fence.fbx-c965ca1006bb8dc1a4b3356bd79cd896.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bo8regpuvkxxe"
-path="res://.godot/imported/wall-wood-corner-diagonal-half.glb-f49cadc8dce7fda02ff914b09d8d176e.scn"
+path="res://.godot/imported/wall-wood-corner-diagonal-half.glb-0b80970474ee3c598d77d921d5d15657.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-corner-diagonal-half.glb"
-dest_files=["res://.godot/imported/wall-wood-corner-diagonal-half.glb-f49cadc8dce7fda02ff914b09d8d176e.scn"]
+dest_files=["res://.godot/imported/wall-wood-corner-diagonal-half.glb-0b80970474ee3c598d77d921d5d15657.scn"]
 
 [params]
 

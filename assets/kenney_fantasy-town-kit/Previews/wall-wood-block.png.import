@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b340ac80d46c1"
-path="res://.godot/imported/wall-wood-block.png-2d501c226f3f6ada87e8767c937d35c3.ctex"
+path="res://.godot/imported/wall-wood-block.png-f804e40a46ca4ccf5cb59e3c739c2e93.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-wood-block.png"
-dest_files=["res://.godot/imported/wall-wood-block.png-2d501c226f3f6ada87e8767c937d35c3.ctex"]
+dest_files=["res://.godot/imported/wall-wood-block.png-f804e40a46ca4ccf5cb59e3c739c2e93.ctex"]
 
 [params]
 

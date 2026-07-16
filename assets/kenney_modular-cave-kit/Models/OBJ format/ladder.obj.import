@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b0083lfgofcqf"
-path="res://.godot/imported/ladder.obj-240dd593886782bd999ca926a3c7e9ec.mesh"
+path="res://.godot/imported/ladder.obj-ac9312ec197f7187f64bedf82de4b4bb.mesh"
 
 [deps]
 
-files=["res://.godot/imported/ladder.obj-240dd593886782bd999ca926a3c7e9ec.mesh"]
+files=["res://.godot/imported/ladder.obj-ac9312ec197f7187f64bedf82de4b4bb.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/ladder.obj"
-dest_files=["res://.godot/imported/ladder.obj-240dd593886782bd999ca926a3c7e9ec.mesh", "res://.godot/imported/ladder.obj-240dd593886782bd999ca926a3c7e9ec.mesh"]
+dest_files=["res://.godot/imported/ladder.obj-ac9312ec197f7187f64bedf82de4b4bb.mesh", "res://.godot/imported/ladder.obj-ac9312ec197f7187f64bedf82de4b4bb.mesh"]
 
 [params]
 

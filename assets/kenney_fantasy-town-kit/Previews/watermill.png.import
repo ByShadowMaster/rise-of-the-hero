@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://g1dw53y51wps"
-path="res://.godot/imported/watermill.png-d33bd10b96c85af2d1969328359927dd.ctex"
+path="res://.godot/imported/watermill.png-5b13e80da2fc1316e549d249aacdc7cc.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/watermill.png"
-dest_files=["res://.godot/imported/watermill.png-d33bd10b96c85af2d1969328359927dd.ctex"]
+dest_files=["res://.godot/imported/watermill.png-5b13e80da2fc1316e549d249aacdc7cc.ctex"]
 
 [params]
 

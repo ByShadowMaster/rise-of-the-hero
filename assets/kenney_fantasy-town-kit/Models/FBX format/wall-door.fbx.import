@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bc084xdcvbwgb"
-path="res://.godot/imported/wall-door.fbx-f03934d2c63914acc6246e3e079aed1d.scn"
+path="res://.godot/imported/wall-door.fbx-05f08736d5f15a8935eba097cb92c353.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-door.fbx"
-dest_files=["res://.godot/imported/wall-door.fbx-f03934d2c63914acc6246e3e079aed1d.scn"]
+dest_files=["res://.godot/imported/wall-door.fbx-05f08736d5f15a8935eba097cb92c353.scn"]
 
 [params]
 

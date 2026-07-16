@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://owkwjxub3sys"
-path="res://.godot/imported/wall-curved.obj-11afe78141701ffeacebf11698e46d1e.mesh"
+path="res://.godot/imported/wall-curved.obj-13dfb87397091a5d3450f9dae636d927.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-curved.obj-11afe78141701ffeacebf11698e46d1e.mesh"]
+files=["res://.godot/imported/wall-curved.obj-13dfb87397091a5d3450f9dae636d927.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-curved.obj"
-dest_files=["res://.godot/imported/wall-curved.obj-11afe78141701ffeacebf11698e46d1e.mesh", "res://.godot/imported/wall-curved.obj-11afe78141701ffeacebf11698e46d1e.mesh"]
+dest_files=["res://.godot/imported/wall-curved.obj-13dfb87397091a5d3450f9dae636d927.mesh", "res://.godot/imported/wall-curved.obj-13dfb87397091a5d3450f9dae636d927.mesh"]
 
 [params]
 

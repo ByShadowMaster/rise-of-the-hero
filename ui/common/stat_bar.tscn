@@ -3,29 +3,32 @@
 [ext_resource type="Script" path="res://ui/common/stat_bar.gd" id="1_bar"]
 
 [node name="StatBar" type="VBoxContainer"]
+size_flags_horizontal = 3
 theme_override_constants/separation = 2
 script = ExtResource("1_bar")
 
 [node name="Header" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
 layout_mode = 2
 
 [node name="TitleLabel" type="Label" parent="Header"]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 13
+theme_override_font_sizes/font_size = 11
 text = "HP"
 
 [node name="ValueLabel" type="Label" parent="Header"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 12
+theme_override_font_sizes/font_size = 11
 text = "100 / 100"
 horizontal_alignment = 2
 
 [node name="Bar" type="ProgressBar" parent="."]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(260, 18)
+custom_minimum_size = Vector2(0, 14)
 layout_mode = 2
+size_flags_horizontal = 3
 show_percentage = false
 value = 100.0

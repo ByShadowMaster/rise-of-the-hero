@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dieqhwd3g0s2b"
-path="res://.godot/imported/animal-parrot.fbx-dae793b7b3af0a75ec809104794a063f.scn"
+path="res://.godot/imported/animal-parrot.fbx-4a40f3e7da824a48e53d65548378d967.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-parrot.fbx"
-dest_files=["res://.godot/imported/animal-parrot.fbx-dae793b7b3af0a75ec809104794a063f.scn"]
+dest_files=["res://.godot/imported/animal-parrot.fbx-4a40f3e7da824a48e53d65548378d967.scn"]
 
 [params]
 

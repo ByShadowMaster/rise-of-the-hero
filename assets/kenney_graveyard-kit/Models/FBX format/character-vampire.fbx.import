@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b6dlh8wnraiex"
-path="res://.godot/imported/character-vampire.fbx-85ccdd59d4d06f5dc8fee185bfcf9180.scn"
+path="res://.godot/imported/character-vampire.fbx-e0029076ba02283f49f0ec8e702e8096.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/character-vampire.fbx"
-dest_files=["res://.godot/imported/character-vampire.fbx-85ccdd59d4d06f5dc8fee185bfcf9180.scn"]
+dest_files=["res://.godot/imported/character-vampire.fbx-e0029076ba02283f49f0ec8e702e8096.scn"]
 
 [params]
 

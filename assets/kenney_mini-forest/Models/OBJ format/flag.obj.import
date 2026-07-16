@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ikn8el4s4gxn"
-path="res://.godot/imported/flag.obj-fa3c7c9035c7d7cd89b3140cee03a14c.mesh"
+path="res://.godot/imported/flag.obj-4dd9ac6d16f0594bad664bd8e31f6b89.mesh"
 
 [deps]
 
-files=["res://.godot/imported/flag.obj-fa3c7c9035c7d7cd89b3140cee03a14c.mesh"]
+files=["res://.godot/imported/flag.obj-4dd9ac6d16f0594bad664bd8e31f6b89.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/flag.obj"
-dest_files=["res://.godot/imported/flag.obj-fa3c7c9035c7d7cd89b3140cee03a14c.mesh", "res://.godot/imported/flag.obj-fa3c7c9035c7d7cd89b3140cee03a14c.mesh"]
+dest_files=["res://.godot/imported/flag.obj-4dd9ac6d16f0594bad664bd8e31f6b89.mesh", "res://.godot/imported/flag.obj-4dd9ac6d16f0594bad664bd8e31f6b89.mesh"]
 
 [params]
 

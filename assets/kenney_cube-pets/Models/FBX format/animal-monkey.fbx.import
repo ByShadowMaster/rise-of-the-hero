@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d4ikq8gkp242m"
-path="res://.godot/imported/animal-monkey.fbx-aff4d8971564f3a5c874c0d6d030dac3.scn"
+path="res://.godot/imported/animal-monkey.fbx-5cf625ecde243dfbf37b17d797de1e4f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-monkey.fbx"
-dest_files=["res://.godot/imported/animal-monkey.fbx-aff4d8971564f3a5c874c0d6d030dac3.scn"]
+dest_files=["res://.godot/imported/animal-monkey.fbx-5cf625ecde243dfbf37b17d797de1e4f.scn"]
 
 [params]
 

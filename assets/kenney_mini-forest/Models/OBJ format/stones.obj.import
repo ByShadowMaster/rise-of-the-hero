@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dfi52i76d4ip4"
-path="res://.godot/imported/stones.obj-fcc77370fa435750b0439bbcc9f88778.mesh"
+path="res://.godot/imported/stones.obj-64df180f3bc5afdc2c88188d42f8e4f3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stones.obj-fcc77370fa435750b0439bbcc9f88778.mesh"]
+files=["res://.godot/imported/stones.obj-64df180f3bc5afdc2c88188d42f8e4f3.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/stones.obj"
-dest_files=["res://.godot/imported/stones.obj-fcc77370fa435750b0439bbcc9f88778.mesh", "res://.godot/imported/stones.obj-fcc77370fa435750b0439bbcc9f88778.mesh"]
+dest_files=["res://.godot/imported/stones.obj-64df180f3bc5afdc2c88188d42f8e4f3.mesh", "res://.godot/imported/stones.obj-64df180f3bc5afdc2c88188d42f8e4f3.mesh"]
 
 [params]
 

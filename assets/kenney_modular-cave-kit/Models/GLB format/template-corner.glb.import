@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dknp4gon1d4ng"
-path="res://.godot/imported/template-corner.glb-c4db2d249b8c6df2e0570e062a2ba735.scn"
+path="res://.godot/imported/template-corner.glb-fa34d2690200f37477b1b295675e185d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/template-corner.glb"
-dest_files=["res://.godot/imported/template-corner.glb-c4db2d249b8c6df2e0570e062a2ba735.scn"]
+dest_files=["res://.godot/imported/template-corner.glb-fa34d2690200f37477b1b295675e185d.scn"]
 
 [params]
 

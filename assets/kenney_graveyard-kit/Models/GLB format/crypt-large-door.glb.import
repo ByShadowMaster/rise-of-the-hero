@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://u4bbylhoiqk"
-path="res://.godot/imported/crypt-large-door.glb-a06410d74484f0f4da0bdd5a675b94f1.scn"
+path="res://.godot/imported/crypt-large-door.glb-6db84984c17ef998ffba344afbcc6e96.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/crypt-large-door.glb"
-dest_files=["res://.godot/imported/crypt-large-door.glb-a06410d74484f0f4da0bdd5a675b94f1.scn"]
+dest_files=["res://.godot/imported/crypt-large-door.glb-6db84984c17ef998ffba344afbcc6e96.scn"]
 
 [params]
 

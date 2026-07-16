@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dr1bd2bhi3vpj"
-path="res://.godot/imported/roof-point.glb-558e9a8b69bb66f44efdb49f7b2ff431.scn"
+path="res://.godot/imported/roof-point.glb-98b693d67f481927906eed691f7d937d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/roof-point.glb"
-dest_files=["res://.godot/imported/roof-point.glb-558e9a8b69bb66f44efdb49f7b2ff431.scn"]
+dest_files=["res://.godot/imported/roof-point.glb-98b693d67f481927906eed691f7d937d.scn"]
 
 [params]
 

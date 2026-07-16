@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b7ivhugndjcw"
-path="res://.godot/imported/overhang.glb-fac4c6e446e6e342afec0eac7d22442f.scn"
+path="res://.godot/imported/overhang.glb-b39df5ec4b6fa4312d9f0a51a864d174.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/overhang.glb"
-dest_files=["res://.godot/imported/overhang.glb-fac4c6e446e6e342afec0eac7d22442f.scn"]
+dest_files=["res://.godot/imported/overhang.glb-b39df5ec4b6fa4312d9f0a51a864d174.scn"]
 
 [params]
 

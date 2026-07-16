@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7cihemfqjaiy"
-path="res://.godot/imported/road-edge.png-a0f8ba24123cf1f35039c6870baa41ff.ctex"
+path="res://.godot/imported/road-edge.png-8ad67ac8ba0cb02bb5afea87c5e6b80b.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/road-edge.png"
-dest_files=["res://.godot/imported/road-edge.png-a0f8ba24123cf1f35039c6870baa41ff.ctex"]
+dest_files=["res://.godot/imported/road-edge.png-8ad67ac8ba0cb02bb5afea87c5e6b80b.ctex"]
 
 [params]
 

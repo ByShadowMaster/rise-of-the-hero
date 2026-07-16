@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bn6pbrkv5c7l2"
-path="res://.godot/imported/template-floor-layer-hole.fbx-b1fad84ea8b5154defda7fb63773e693.scn"
+path="res://.godot/imported/template-floor-layer-hole.fbx-b2896fc59b172c38929fbb15d8b1e6b3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/template-floor-layer-hole.fbx"
-dest_files=["res://.godot/imported/template-floor-layer-hole.fbx-b1fad84ea8b5154defda7fb63773e693.scn"]
+dest_files=["res://.godot/imported/template-floor-layer-hole.fbx-b2896fc59b172c38929fbb15d8b1e6b3.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://btxwxekleciuy"
-path="res://.godot/imported/crypt-small.obj-2cd7801bb6232c9d50eb1b6b1a315276.mesh"
+path="res://.godot/imported/crypt-small.obj-9f10476f0465b84c1ef290df0eb35004.mesh"
 
 [deps]
 
-files=["res://.godot/imported/crypt-small.obj-2cd7801bb6232c9d50eb1b6b1a315276.mesh"]
+files=["res://.godot/imported/crypt-small.obj-9f10476f0465b84c1ef290df0eb35004.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/crypt-small.obj"
-dest_files=["res://.godot/imported/crypt-small.obj-2cd7801bb6232c9d50eb1b6b1a315276.mesh", "res://.godot/imported/crypt-small.obj-2cd7801bb6232c9d50eb1b6b1a315276.mesh"]
+dest_files=["res://.godot/imported/crypt-small.obj-9f10476f0465b84c1ef290df0eb35004.mesh", "res://.godot/imported/crypt-small.obj-9f10476f0465b84c1ef290df0eb35004.mesh"]
 
 [params]
 

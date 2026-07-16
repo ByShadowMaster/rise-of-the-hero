@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ci7bw6w1u3to2"
-path="res://.godot/imported/debris.png-d298a68b5cddf6c4bb6302a2973f9f58.ctex"
+path="res://.godot/imported/debris.png-dbeb5a99cebcacf9398486cfbeaa0119.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/debris.png"
-dest_files=["res://.godot/imported/debris.png-d298a68b5cddf6c4bb6302a2973f9f58.ctex"]
+dest_files=["res://.godot/imported/debris.png-dbeb5a99cebcacf9398486cfbeaa0119.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://us2587hy28mc"
-path="res://.godot/imported/animal-lion.fbx-a98ec9dc3788b2a04ea9ab19552ac99d.scn"
+path="res://.godot/imported/animal-lion.fbx-be1ba5c70319f100974d870df8104452.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-lion.fbx"
-dest_files=["res://.godot/imported/animal-lion.fbx-a98ec9dc3788b2a04ea9ab19552ac99d.scn"]
+dest_files=["res://.godot/imported/animal-lion.fbx-be1ba5c70319f100974d870df8104452.scn"]
 
 [params]
 

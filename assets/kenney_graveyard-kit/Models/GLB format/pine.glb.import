@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c7wvm26mpilsm"
-path="res://.godot/imported/pine.glb-fb27fba60ebb4d4b44b53e4c010deb32.scn"
+path="res://.godot/imported/pine.glb-597106e6b5b5563c4a5fedd6b8d65ac2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/pine.glb"
-dest_files=["res://.godot/imported/pine.glb-fb27fba60ebb4d4b44b53e4c010deb32.scn"]
+dest_files=["res://.godot/imported/pine.glb-597106e6b5b5563c4a5fedd6b8d65ac2.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d4gsachjdhh5h"
-path="res://.godot/imported/detail-chalice.obj-aab336fe2e9b4bf652e0622a4889a075.mesh"
+path="res://.godot/imported/detail-chalice.obj-c8bc649ff82525650bbaf6a9ea4f400b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/detail-chalice.obj-aab336fe2e9b4bf652e0622a4889a075.mesh"]
+files=["res://.godot/imported/detail-chalice.obj-c8bc649ff82525650bbaf6a9ea4f400b.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/detail-chalice.obj"
-dest_files=["res://.godot/imported/detail-chalice.obj-aab336fe2e9b4bf652e0622a4889a075.mesh", "res://.godot/imported/detail-chalice.obj-aab336fe2e9b4bf652e0622a4889a075.mesh"]
+dest_files=["res://.godot/imported/detail-chalice.obj-c8bc649ff82525650bbaf6a9ea4f400b.mesh", "res://.godot/imported/detail-chalice.obj-c8bc649ff82525650bbaf6a9ea4f400b.mesh"]
 
 [params]
 

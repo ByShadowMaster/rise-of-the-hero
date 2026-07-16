@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://rhsmemkn3gb4"
-path="res://.godot/imported/wall-wood-curved.glb-a9e4900e6df98f2d3a2ad36d5a8dd42e.scn"
+path="res://.godot/imported/wall-wood-curved.glb-10d62b609dbf4159e2271a8487d67f49.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-curved.glb"
-dest_files=["res://.godot/imported/wall-wood-curved.glb-a9e4900e6df98f2d3a2ad36d5a8dd42e.scn"]
+dest_files=["res://.godot/imported/wall-wood-curved.glb-10d62b609dbf4159e2271a8487d67f49.scn"]
 
 [params]
 

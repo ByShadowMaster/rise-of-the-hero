@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dx25270oqga6r"
-path="res://.godot/imported/gravestone-cross-large.obj-e862c2a516394d2c26de6e203f1b662c.mesh"
+path="res://.godot/imported/gravestone-cross-large.obj-77e541c8d5b7162ca92b67ef5b299c03.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gravestone-cross-large.obj-e862c2a516394d2c26de6e203f1b662c.mesh"]
+files=["res://.godot/imported/gravestone-cross-large.obj-77e541c8d5b7162ca92b67ef5b299c03.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/gravestone-cross-large.obj"
-dest_files=["res://.godot/imported/gravestone-cross-large.obj-e862c2a516394d2c26de6e203f1b662c.mesh", "res://.godot/imported/gravestone-cross-large.obj-e862c2a516394d2c26de6e203f1b662c.mesh"]
+dest_files=["res://.godot/imported/gravestone-cross-large.obj-77e541c8d5b7162ca92b67ef5b299c03.mesh", "res://.godot/imported/gravestone-cross-large.obj-77e541c8d5b7162ca92b67ef5b299c03.mesh"]
 
 [params]
 

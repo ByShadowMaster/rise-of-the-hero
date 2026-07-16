@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cdnntlw7jj8rl"
-path="res://.godot/imported/gate-metal-bars.fbx-8c404affc8da5acbc61f001c701cfb34.scn"
+path="res://.godot/imported/gate-metal-bars.fbx-58dc062fe8ee6bd1c7d4fa3f9dd1dc07.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/gate-metal-bars.fbx"
-dest_files=["res://.godot/imported/gate-metal-bars.fbx-8c404affc8da5acbc61f001c701cfb34.scn"]
+dest_files=["res://.godot/imported/gate-metal-bars.fbx-58dc062fe8ee6bd1c7d4fa3f9dd1dc07.scn"]
 
 [params]
 

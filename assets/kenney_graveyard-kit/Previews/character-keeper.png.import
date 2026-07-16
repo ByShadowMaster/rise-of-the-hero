@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cw5wl2ergkp4p"
-path="res://.godot/imported/character-keeper.png-9e64305410eeeefb9367756066ab6fe6.ctex"
+path="res://.godot/imported/character-keeper.png-e2f07677813ba3b873bd7e59fc416a48.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/character-keeper.png"
-dest_files=["res://.godot/imported/character-keeper.png-9e64305410eeeefb9367756066ab6fe6.ctex"]
+dest_files=["res://.godot/imported/character-keeper.png-e2f07677813ba3b873bd7e59fc416a48.ctex"]
 
 [params]
 

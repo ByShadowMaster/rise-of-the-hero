@@ -25,7 +25,7 @@ static func _ch1() -> void:
 			_kill(&"obj_beasts", "Defeat forest beasts (Slimes or Wolves)", &"", 5),
 			_kill(&"obj_boss", "Defeat the Forest Guardian and claim the Verdant Fragment", &"forest_guardian", 1),
 		],
-		200, 300,
+		120, 140,
 		[&"health_potion"], [2],
 		&"cave",
 		[]
@@ -44,8 +44,8 @@ static func _ch2() -> void:
 			_explore(&"obj_cave", "Enter the Ancient Cave", &"cave", 1),
 			_kill(&"obj_boss", "Defeat the Spider Queen and claim the Venom Fragment", &"spider_queen", 1),
 		],
-		280, 450,
-		[&"greater_health_potion", &"spider_venom"], [1, 3],
+		160, 200,
+		[&"greater_health_potion", &"spider_venom"], [1, 2],
 		&"ruins",
 		[&"main_ch1_seal_of_the_forest"]
 	)
@@ -63,7 +63,7 @@ static func _ch3() -> void:
 			_explore(&"obj_ruins", "Reach the Ruined Kingdom", &"ruins", 1),
 			_kill(&"obj_boss", "Defeat the Ancient Knight and claim the Ashen Fragment", &"ancient_knight", 1),
 		],
-		360, 600,
+		220, 280,
 		[&"iron_ore", &"ancient_bone"], [4, 2],
 		&"corrupted",
 		[&"main_ch2_webs_of_the_deep"]
@@ -82,8 +82,8 @@ static func _ch4() -> void:
 			_explore(&"obj_corrupted", "Enter the Corrupted Lands", &"corrupted", 1),
 			_kill(&"obj_boss", "Defeat the Demon General and claim the Abyssal Fragment", &"demon_general", 1),
 		],
-		450, 800,
-		[&"demon_crystal", &"greater_health_potion"], [2, 2],
+		280, 360,
+		[&"demon_crystal", &"greater_health_potion"], [1, 2],
 		&"",
 		[&"main_ch3_ashen_crown"]
 	)
@@ -101,8 +101,8 @@ static func _ch5() -> void:
 			_explore(&"obj_castle", "Enter the Demon Castle", &"demon_castle", 1),
 			_kill(&"obj_boss", "Defeat the Demon King", &"demon_king", 1),
 		],
-		1000, 1500,
-		[&"demon_slayer_sword", &"greater_health_potion"], [1, 3],
+		500, 600,
+		[&"greater_health_potion", &"demon_crystal", &"forest_essence"], [5, 1, 1],
 		&"",
 		[&"main_ch4_general_of_ruin"]
 	)

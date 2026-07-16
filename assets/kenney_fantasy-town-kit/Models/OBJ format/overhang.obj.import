@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bdqvobyeljau"
-path="res://.godot/imported/overhang.obj-75b7f4e01d1fda1e8196092148f59ce6.mesh"
+path="res://.godot/imported/overhang.obj-b0dab56ee6782c7f1d9e9f059e0815a3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/overhang.obj-75b7f4e01d1fda1e8196092148f59ce6.mesh"]
+files=["res://.godot/imported/overhang.obj-b0dab56ee6782c7f1d9e9f059e0815a3.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/overhang.obj"
-dest_files=["res://.godot/imported/overhang.obj-75b7f4e01d1fda1e8196092148f59ce6.mesh", "res://.godot/imported/overhang.obj-75b7f4e01d1fda1e8196092148f59ce6.mesh"]
+dest_files=["res://.godot/imported/overhang.obj-b0dab56ee6782c7f1d9e9f059e0815a3.mesh", "res://.godot/imported/overhang.obj-b0dab56ee6782c7f1d9e9f059e0815a3.mesh"]
 
 [params]
 

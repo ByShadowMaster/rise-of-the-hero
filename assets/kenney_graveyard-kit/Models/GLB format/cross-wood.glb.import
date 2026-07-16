@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://yex1rix5tcgl"
-path="res://.godot/imported/cross-wood.glb-bf7473d63d00b9e4167b6b61bfc769e7.scn"
+path="res://.godot/imported/cross-wood.glb-7cbe647450e2b59fe6c82b93b89ea8e8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/cross-wood.glb"
-dest_files=["res://.godot/imported/cross-wood.glb-bf7473d63d00b9e4167b6b61bfc769e7.scn"]
+dest_files=["res://.godot/imported/cross-wood.glb-7cbe647450e2b59fe6c82b93b89ea8e8.scn"]
 
 [params]
 

@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://muvyh30g8aop"
-path.s3tc="res://.godot/imported/colormap.png-e21fbc65b205c847cfa990650c8ccc3a.s3tc.ctex"
+uid="uid://b4ro04ih841ia"
+path.s3tc="res://.godot/imported/colormap.png-bec1fa6bc34054309643044d1291baa1.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,7 +12,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-e21fbc65b205c847cfa990650c8ccc3a.s3tc.ctex"]
+dest_files=["res://.godot/imported/colormap.png-bec1fa6bc34054309643044d1291baa1.s3tc.ctex"]
 
 [params]
 

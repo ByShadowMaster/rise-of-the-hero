@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dx1k66dyb8o2x"
-path="res://.godot/imported/stall.obj-4ec8f9857cd3701bae1d1df4444526b5.mesh"
+path="res://.godot/imported/stall.obj-2911e9133fe5a4f16c843108db93c24d.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stall.obj-4ec8f9857cd3701bae1d1df4444526b5.mesh"]
+files=["res://.godot/imported/stall.obj-2911e9133fe5a4f16c843108db93c24d.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stall.obj"
-dest_files=["res://.godot/imported/stall.obj-4ec8f9857cd3701bae1d1df4444526b5.mesh", "res://.godot/imported/stall.obj-4ec8f9857cd3701bae1d1df4444526b5.mesh"]
+dest_files=["res://.godot/imported/stall.obj-2911e9133fe5a4f16c843108db93c24d.mesh", "res://.godot/imported/stall.obj-2911e9133fe5a4f16c843108db93c24d.mesh"]
 
 [params]
 

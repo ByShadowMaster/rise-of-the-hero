@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cn07s7f151uwu"
-path="res://.godot/imported/pillar-small.obj-e7d6a3d4808fd9c71eaeac3225c80bde.mesh"
+path="res://.godot/imported/pillar-small.obj-e4556d48e1acf71939f10fe0d6ad48ec.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pillar-small.obj-e7d6a3d4808fd9c71eaeac3225c80bde.mesh"]
+files=["res://.godot/imported/pillar-small.obj-e4556d48e1acf71939f10fe0d6ad48ec.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/pillar-small.obj"
-dest_files=["res://.godot/imported/pillar-small.obj-e7d6a3d4808fd9c71eaeac3225c80bde.mesh", "res://.godot/imported/pillar-small.obj-e7d6a3d4808fd9c71eaeac3225c80bde.mesh"]
+dest_files=["res://.godot/imported/pillar-small.obj-e4556d48e1acf71939f10fe0d6ad48ec.mesh", "res://.godot/imported/pillar-small.obj-e4556d48e1acf71939f10fe0d6ad48ec.mesh"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_scene load_steps=45 format=3 uid="uid://open_world_001"]
+[gd_scene load_steps=54 format=3 uid="uid://open_world_001"]
 
 [ext_resource type="Script" path="res://scripts/world/open_world.gd" id="1_world"]
 [ext_resource type="Script" path="res://scripts/world/open_world_builder.gd" id="2_builder"]
@@ -22,6 +22,9 @@
 [ext_resource type="Script" path="res://scripts/world/spawn_point.gd" id="15_spawn"]
 [ext_resource type="Resource" path="res://data/enemies/slime.tres" id="16_slime"]
 [ext_resource type="Resource" path="res://data/enemies/wolf.tres" id="17_wolf"]
+[ext_resource type="Resource" path="res://data/enemies/spider.tres" id="17b_spider"]
+[ext_resource type="Resource" path="res://data/enemies/skeleton.tres" id="17c_skeleton"]
+[ext_resource type="Resource" path="res://data/enemies/demon.tres" id="17d_demon"]
 [ext_resource type="Resource" path="res://data/enemies/forest_guardian.tres" id="18_boss"]
 [ext_resource type="Resource" path="res://data/enemies/spider_queen.tres" id="18b_queen"]
 [ext_resource type="Resource" path="res://data/enemies/ancient_knight.tres" id="18c_knight"]
@@ -43,6 +46,12 @@
 [ext_resource type="PackedScene" path="res://ui/quests/quest_log_ui.tscn" id="31_quest_ui"]
 [ext_resource type="PackedScene" path="res://ui/chest/chest_ui.tscn" id="32_chest_ui"]
 [ext_resource type="PackedScene" path="res://ui/menus/death_screen.tscn" id="33_death"]
+[ext_resource type="Script" path="res://scripts/vfx/environment_vfx_controller.gd" id="34_env_vfx"]
+[ext_resource type="Script" path="res://scripts/world/day_night/day_night_cycle.gd" id="35_day_night"]
+[ext_resource type="Resource" path="res://data/world/default_day_night.tres" id="36_day_cfg"]
+[ext_resource type="Script" path="res://scripts/world/day_night/weather_system.gd" id="37_weather"]
+[ext_resource type="Resource" path="res://data/world/default_weather.tres" id="38_weather_cfg"]
+[ext_resource type="Script" path="res://scripts/npc/schedule/npc_schedule_setup.gd" id="39_npc_sched"]
 
 [sub_resource type="Environment" id="Env_open"]
 background_mode = 1
@@ -69,8 +78,35 @@ shadow_enabled = true
 light_energy = 1.05
 directional_shadow_max_distance = 220.0
 
+[node name="MoonLight" type="DirectionalLight3D" parent="World"]
+transform = Transform3D(-0.866025, -0.353553, -0.353553, 0, 0.707107, -0.707107, 0.5, -0.612372, -0.612372, -40, 50, 80)
+light_color = Color(0.55, 0.65, 0.95, 1)
+light_energy = 0.0
+shadow_enabled = false
+directional_shadow_max_distance = 180.0
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="World"]
 environment = SubResource("Env_open")
+
+[node name="DayNightCycle" type="Node" parent="World"]
+script = ExtResource("35_day_night")
+config = ExtResource("36_day_cfg")
+sun_light_path = NodePath("../DirectionalLight3D")
+moon_light_path = NodePath("../MoonLight")
+world_environment_path = NodePath("../WorldEnvironment")
+
+[node name="WeatherSystem" type="Node" parent="World"]
+script = ExtResource("37_weather")
+config = ExtResource("38_weather_cfg")
+day_night_path = NodePath("../DayNightCycle")
+enabled = true
+start_weather = 0
+
+[node name="EnvironmentVfx" type="Node" parent="World"]
+script = ExtResource("34_env_vfx")
+world_environment_path = NodePath("../WorldEnvironment")
+chunks_path = NodePath("../Chunks")
+day_night_path = NodePath("../DayNightCycle")
 
 [node name="OpenWorldBuilder" type="Node3D" parent="World"]
 script = ExtResource("2_builder")
@@ -130,6 +166,7 @@ zone_display_name = "Demon Castle"
 zone_size = Vector3(92, 36, 80)
 
 [node name="NPCs" type="Node3D" parent="World"]
+script = ExtResource("39_npc_sched")
 
 [node name="VillageElder" parent="World/NPCs" instance=ExtResource("8_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.2, 40)
@@ -309,6 +346,42 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -320)
 script = ExtResource("15_spawn")
 spawn_id = &"dungeon_slime_3"
 enemy_data = ExtResource("16_slime")
+
+[node name="CaveSpider1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142, 8, -100)
+script = ExtResource("15_spawn")
+spawn_id = &"cave_spider_1"
+enemy_data = ExtResource("17b_spider")
+
+[node name="SwampSpider1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145, 2, -195)
+script = ExtResource("15_spawn")
+spawn_id = &"swamp_spider_1"
+enemy_data = ExtResource("17b_spider")
+
+[node name="RuinsSkeleton1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 4, -228)
+script = ExtResource("15_spawn")
+spawn_id = &"ruins_skeleton_1"
+enemy_data = ExtResource("17c_skeleton")
+
+[node name="RuinsSkeleton2" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 4, -240)
+script = ExtResource("15_spawn")
+spawn_id = &"ruins_skeleton_2"
+enemy_data = ExtResource("17c_skeleton")
+
+[node name="CorruptedDemon1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 3, -345)
+script = ExtResource("15_spawn")
+spawn_id = &"corrupted_demon_1"
+enemy_data = ExtResource("17d_demon")
+
+[node name="CastleDemon1" type="Marker3D" parent="World/EnemySpawns"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 5, -425)
+script = ExtResource("15_spawn")
+spawn_id = &"castle_demon_1"
+enemy_data = ExtResource("17d_demon")
 
 [node name="BossSpawn" type="Marker3D" parent="World/EnemySpawns"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -145)

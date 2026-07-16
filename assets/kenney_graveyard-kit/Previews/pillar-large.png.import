@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bs4osvea1gie7"
-path="res://.godot/imported/pillar-large.png-7b38188bd313b1fd684cd22e43d8c11a.ctex"
+path="res://.godot/imported/pillar-large.png-2fc3e272b0d515d184cdbe9c978505fb.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/pillar-large.png"
-dest_files=["res://.godot/imported/pillar-large.png-7b38188bd313b1fd684cd22e43d8c11a.ctex"]
+dest_files=["res://.godot/imported/pillar-large.png-2fc3e272b0d515d184cdbe9c978505fb.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5fah58jy5io"
-path="res://.godot/imported/gravestone-cross.fbx-5affdb15469d57f9197808af7296f967.scn"
+path="res://.godot/imported/gravestone-cross.fbx-aa836ffe5da72013c30d6e1c3d121718.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/gravestone-cross.fbx"
-dest_files=["res://.godot/imported/gravestone-cross.fbx-5affdb15469d57f9197808af7296f967.scn"]
+dest_files=["res://.godot/imported/gravestone-cross.fbx-aa836ffe5da72013c30d6e1c3d121718.scn"]
 
 [params]
 

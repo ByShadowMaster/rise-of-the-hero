@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsnp52vosmc54"
-path="res://.godot/imported/building-structure.png-4c267aa03676236c21ce37ea92a39f24.ctex"
+path="res://.godot/imported/building-structure.png-75299c02ab747ec6a61e6bbe319d549e.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Previews/building-structure.png"
-dest_files=["res://.godot/imported/building-structure.png-4c267aa03676236c21ce37ea92a39f24.ctex"]
+dest_files=["res://.godot/imported/building-structure.png-75299c02ab747ec6a61e6bbe319d549e.ctex"]
 
 [params]
 

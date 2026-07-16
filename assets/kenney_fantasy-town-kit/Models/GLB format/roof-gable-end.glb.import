@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ccnqy6mjb6h5s"
-path="res://.godot/imported/roof-gable-end.glb-6db91b3ca518ea28c71cbeef33bf8854.scn"
+path="res://.godot/imported/roof-gable-end.glb-a8601e30bdf4c4a206c6219f6c895795.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/roof-gable-end.glb"
-dest_files=["res://.godot/imported/roof-gable-end.glb-6db91b3ca518ea28c71cbeef33bf8854.scn"]
+dest_files=["res://.godot/imported/roof-gable-end.glb-a8601e30bdf4c4a206c6219f6c895795.scn"]
 
 [params]
 

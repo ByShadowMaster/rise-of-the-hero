@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dn4oyh8xuwjpn"
-path="res://.godot/imported/cross.obj-e8e193f583f01fe0889fa1f516ebf939.mesh"
+path="res://.godot/imported/cross.obj-ac8bb792b559106f7428fde4ee8518f3.mesh"
 
 [deps]
 
-files=["res://.godot/imported/cross.obj-e8e193f583f01fe0889fa1f516ebf939.mesh"]
+files=["res://.godot/imported/cross.obj-ac8bb792b559106f7428fde4ee8518f3.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/cross.obj"
-dest_files=["res://.godot/imported/cross.obj-e8e193f583f01fe0889fa1f516ebf939.mesh", "res://.godot/imported/cross.obj-e8e193f583f01fe0889fa1f516ebf939.mesh"]
+dest_files=["res://.godot/imported/cross.obj-ac8bb792b559106f7428fde4ee8518f3.mesh", "res://.godot/imported/cross.obj-ac8bb792b559106f7428fde4ee8518f3.mesh"]
 
 [params]
 

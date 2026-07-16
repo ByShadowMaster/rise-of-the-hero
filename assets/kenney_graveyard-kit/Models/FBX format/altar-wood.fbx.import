@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cmb8ti6w7836o"
-path="res://.godot/imported/altar-wood.fbx-e9a70f785ea5d7809909bae7acdb097d.scn"
+path="res://.godot/imported/altar-wood.fbx-3c8eef2e7f6f9e050c03f460490d47cb.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/altar-wood.fbx"
-dest_files=["res://.godot/imported/altar-wood.fbx-e9a70f785ea5d7809909bae7acdb097d.scn"]
+dest_files=["res://.godot/imported/altar-wood.fbx-3c8eef2e7f6f9e050c03f460490d47cb.scn"]
 
 [params]
 

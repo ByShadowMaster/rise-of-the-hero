@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cg00fb5uyo3rx"
-path="res://.godot/imported/chimney.glb-a190dc5e01e263437fd18cf1e0f990ba.scn"
+path="res://.godot/imported/chimney.glb-36dbea3d4f070d570149971805220719.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/chimney.glb"
-dest_files=["res://.godot/imported/chimney.glb-a190dc5e01e263437fd18cf1e0f990ba.scn"]
+dest_files=["res://.godot/imported/chimney.glb-36dbea3d4f070d570149971805220719.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ldlx4djak6pq"
-path="res://.godot/imported/pillar-stone.fbx-1e928f85119ee94185c78f4ce3266684.scn"
+path="res://.godot/imported/pillar-stone.fbx-1926415c8d04e65120fabeb26ca14750.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/pillar-stone.fbx"
-dest_files=["res://.godot/imported/pillar-stone.fbx-1e928f85119ee94185c78f4ce3266684.scn"]
+dest_files=["res://.godot/imported/pillar-stone.fbx-1926415c8d04e65120fabeb26ca14750.scn"]
 
 [params]
 

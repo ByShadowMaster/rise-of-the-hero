@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bq5ewt5n50c6g"
-path="res://.godot/imported/stone-wall-column.glb-9d43825b6f58a9ccf3eefc353bfaeba2.scn"
+path="res://.godot/imported/stone-wall-column.glb-45d82cdd87c05b51adb1d6cdb078d36d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/stone-wall-column.glb"
-dest_files=["res://.godot/imported/stone-wall-column.glb-9d43825b6f58a9ccf3eefc353bfaeba2.scn"]
+dest_files=["res://.godot/imported/stone-wall-column.glb-45d82cdd87c05b51adb1d6cdb078d36d.scn"]
 
 [params]
 

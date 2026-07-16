@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c74ogwiniasdn"
-path="res://.godot/imported/hay-bale-bundled.obj-e632e61a0f9af11f1a0360bc4127333b.mesh"
+path="res://.godot/imported/hay-bale-bundled.obj-2ec8c1ae42d8c0cbced8d1190d2af427.mesh"
 
 [deps]
 
-files=["res://.godot/imported/hay-bale-bundled.obj-e632e61a0f9af11f1a0360bc4127333b.mesh"]
+files=["res://.godot/imported/hay-bale-bundled.obj-2ec8c1ae42d8c0cbced8d1190d2af427.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/hay-bale-bundled.obj"
-dest_files=["res://.godot/imported/hay-bale-bundled.obj-e632e61a0f9af11f1a0360bc4127333b.mesh", "res://.godot/imported/hay-bale-bundled.obj-e632e61a0f9af11f1a0360bc4127333b.mesh"]
+dest_files=["res://.godot/imported/hay-bale-bundled.obj-2ec8c1ae42d8c0cbced8d1190d2af427.mesh", "res://.godot/imported/hay-bale-bundled.obj-2ec8c1ae42d8c0cbced8d1190d2af427.mesh"]
 
 [params]
 

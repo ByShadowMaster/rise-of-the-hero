@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dumtkspjogp5w"
-path="res://.godot/imported/wall-detail-diagonal.fbx-da9995b0b2742ab5396256860a76e078.scn"
+path="res://.godot/imported/wall-detail-diagonal.fbx-af8f4fdc4f40b831e14568d1a4e920dc.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-detail-diagonal.fbx"
-dest_files=["res://.godot/imported/wall-detail-diagonal.fbx-da9995b0b2742ab5396256860a76e078.scn"]
+dest_files=["res://.godot/imported/wall-detail-diagonal.fbx-af8f4fdc4f40b831e14568d1a4e920dc.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bfx8x66fqngo5"
-path="res://.godot/imported/wall-doorway-square-wide-curved.fbx-b63a7130510bb22a445baef18a045c02.scn"
+path="res://.godot/imported/wall-doorway-square-wide-curved.fbx-3db2fcb20884f5d4d6bfe7824e126214.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-doorway-square-wide-curved.fbx"
-dest_files=["res://.godot/imported/wall-doorway-square-wide-curved.fbx-b63a7130510bb22a445baef18a045c02.scn"]
+dest_files=["res://.godot/imported/wall-doorway-square-wide-curved.fbx-3db2fcb20884f5d4d6bfe7824e126214.scn"]
 
 [params]
 

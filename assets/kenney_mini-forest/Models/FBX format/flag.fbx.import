@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bel8lqunkcm68"
-path="res://.godot/imported/flag.fbx-84fcd6e4575d06b0fbd38dd7061260e2.scn"
+path="res://.godot/imported/flag.fbx-1cf157b4becc5ebda4c07572e300b472.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/flag.fbx"
-dest_files=["res://.godot/imported/flag.fbx-84fcd6e4575d06b0fbd38dd7061260e2.scn"]
+dest_files=["res://.godot/imported/flag.fbx-1cf157b4becc5ebda4c07572e300b472.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bagcw5wrxbask"
-path="res://.godot/imported/bridge.fbx-a341e8179ec79a99da3f7fadd9a36334.scn"
+path="res://.godot/imported/bridge.fbx-830bbe2158da03df280412c58cb7667b.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/bridge.fbx"
-dest_files=["res://.godot/imported/bridge.fbx-a341e8179ec79a99da3f7fadd9a36334.scn"]
+dest_files=["res://.godot/imported/bridge.fbx-830bbe2158da03df280412c58cb7667b.scn"]
 
 [params]
 

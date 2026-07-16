@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b4mgeh2jrj0x2"
-path="res://.godot/imported/lantern.obj-d206c1949e4d239a0fff08866059700f.mesh"
+path="res://.godot/imported/lantern.obj-f5ad70ecdf5d9a39994d7923de789744.mesh"
 
 [deps]
 
-files=["res://.godot/imported/lantern.obj-d206c1949e4d239a0fff08866059700f.mesh"]
+files=["res://.godot/imported/lantern.obj-f5ad70ecdf5d9a39994d7923de789744.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/lantern.obj"
-dest_files=["res://.godot/imported/lantern.obj-d206c1949e4d239a0fff08866059700f.mesh", "res://.godot/imported/lantern.obj-d206c1949e4d239a0fff08866059700f.mesh"]
+dest_files=["res://.godot/imported/lantern.obj-f5ad70ecdf5d9a39994d7923de789744.mesh", "res://.godot/imported/lantern.obj-f5ad70ecdf5d9a39994d7923de789744.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://biwt8ur00x8yo"
-path="res://.godot/imported/patch-dirt.fbx-2a12ef522712a79b54390598c04d7d44.scn"
+path="res://.godot/imported/patch-dirt.fbx-c47f65c9085f13469bdb349cb5f713ab.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/patch-dirt.fbx"
-dest_files=["res://.godot/imported/patch-dirt.fbx-2a12ef522712a79b54390598c04d7d44.scn"]
+dest_files=["res://.godot/imported/patch-dirt.fbx-c47f65c9085f13469bdb349cb5f713ab.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://eotwkowrj0e5"
-path="res://.godot/imported/animal-hog.png-764a5f6dd33b89822ca5f73824c06c18.ctex"
+path="res://.godot/imported/animal-hog.png-ebb26ef6060b50b4e17886ca527d76c9.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Previews/animal-hog.png"
-dest_files=["res://.godot/imported/animal-hog.png-764a5f6dd33b89822ca5f73824c06c18.ctex"]
+dest_files=["res://.godot/imported/animal-hog.png-ebb26ef6060b50b4e17886ca527d76c9.ctex"]
 
 [params]
 

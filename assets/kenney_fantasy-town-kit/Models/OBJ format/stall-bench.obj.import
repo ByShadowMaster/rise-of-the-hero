@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://jlvtt5lbe0qr"
-path="res://.godot/imported/stall-bench.obj-aafa90ed2eafc3c0835ef5d1f77d5e06.mesh"
+path="res://.godot/imported/stall-bench.obj-c873b1eb1c232d8ee68c391a5750173b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stall-bench.obj-aafa90ed2eafc3c0835ef5d1f77d5e06.mesh"]
+files=["res://.godot/imported/stall-bench.obj-c873b1eb1c232d8ee68c391a5750173b.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stall-bench.obj"
-dest_files=["res://.godot/imported/stall-bench.obj-aafa90ed2eafc3c0835ef5d1f77d5e06.mesh", "res://.godot/imported/stall-bench.obj-aafa90ed2eafc3c0835ef5d1f77d5e06.mesh"]
+dest_files=["res://.godot/imported/stall-bench.obj-c873b1eb1c232d8ee68c391a5750173b.mesh", "res://.godot/imported/stall-bench.obj-c873b1eb1c232d8ee68c391a5750173b.mesh"]
 
 [params]
 

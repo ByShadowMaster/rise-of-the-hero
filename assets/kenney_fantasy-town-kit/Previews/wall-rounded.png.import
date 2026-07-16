@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cn3bjqajixud1"
-path="res://.godot/imported/wall-rounded.png-95d46c58b4fd37392ea4fa293d72381f.ctex"
+path="res://.godot/imported/wall-rounded.png-0a04e134148fdb7cb809c331310b23e7.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-rounded.png"
-dest_files=["res://.godot/imported/wall-rounded.png-95d46c58b4fd37392ea4fa293d72381f.ctex"]
+dest_files=["res://.godot/imported/wall-rounded.png-0a04e134148fdb7cb809c331310b23e7.ctex"]
 
 [params]
 

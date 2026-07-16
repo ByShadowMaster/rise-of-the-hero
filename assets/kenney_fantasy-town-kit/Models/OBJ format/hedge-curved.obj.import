@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bx0umsipvwy1w"
-path="res://.godot/imported/hedge-curved.obj-120c8acd78969b57060a356b917887d5.mesh"
+path="res://.godot/imported/hedge-curved.obj-53a29dcabef767495d354722188ef828.mesh"
 
 [deps]
 
-files=["res://.godot/imported/hedge-curved.obj-120c8acd78969b57060a356b917887d5.mesh"]
+files=["res://.godot/imported/hedge-curved.obj-53a29dcabef767495d354722188ef828.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/hedge-curved.obj"
-dest_files=["res://.godot/imported/hedge-curved.obj-120c8acd78969b57060a356b917887d5.mesh", "res://.godot/imported/hedge-curved.obj-120c8acd78969b57060a356b917887d5.mesh"]
+dest_files=["res://.godot/imported/hedge-curved.obj-53a29dcabef767495d354722188ef828.mesh", "res://.godot/imported/hedge-curved.obj-53a29dcabef767495d354722188ef828.mesh"]
 
 [params]
 

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=7 format=3]
+[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=8 format=3]
 
 [ext_resource type="Script" path="res://scripts/resources/crafting_recipe_data.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/resources/crafting_ingredient_data.gd" id="2"]
@@ -7,12 +7,12 @@
 [sub_resource type="Resource" id="Ing_ore"]
 script = ExtResource("2")
 item_id = &"iron_ore"
-quantity = 5
+quantity = 6
 
 [sub_resource type="Resource" id="Ing_fang"]
 script = ExtResource("2")
 item_id = &"wolf_fang"
-quantity = 2
+quantity = 3
 
 [sub_resource type="Resource" id="Ing_wood"]
 script = ExtResource("2")
@@ -28,3 +28,4 @@ station = 0
 ingredients = Array[ExtResource("2")]([SubResource("Ing_ore"), SubResource("Ing_fang"), SubResource("Ing_wood")])
 result_item = ExtResource("3_result")
 result_quantity = 1
+gold_cost = 60

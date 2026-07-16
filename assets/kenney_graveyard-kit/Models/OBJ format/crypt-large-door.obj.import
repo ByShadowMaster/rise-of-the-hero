@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bswx5usv5m1no"
-path="res://.godot/imported/crypt-large-door.obj-851ad6499d211a91d42ff681cf3c1b4a.mesh"
+path="res://.godot/imported/crypt-large-door.obj-194582f23e530c461796720aaad836aa.mesh"
 
 [deps]
 
-files=["res://.godot/imported/crypt-large-door.obj-851ad6499d211a91d42ff681cf3c1b4a.mesh"]
+files=["res://.godot/imported/crypt-large-door.obj-194582f23e530c461796720aaad836aa.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/crypt-large-door.obj"
-dest_files=["res://.godot/imported/crypt-large-door.obj-851ad6499d211a91d42ff681cf3c1b4a.mesh", "res://.godot/imported/crypt-large-door.obj-851ad6499d211a91d42ff681cf3c1b4a.mesh"]
+dest_files=["res://.godot/imported/crypt-large-door.obj-194582f23e530c461796720aaad836aa.mesh", "res://.godot/imported/crypt-large-door.obj-194582f23e530c461796720aaad836aa.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cshm6jv132ls4"
-path="res://.godot/imported/fence-damaged.glb-e7e7af9cc08ea1a3844f67a12fe2d31c.scn"
+path="res://.godot/imported/fence-damaged.glb-cebaf4c19785719db1c729e74be4efed.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/fence-damaged.glb"
-dest_files=["res://.godot/imported/fence-damaged.glb-e7e7af9cc08ea1a3844f67a12fe2d31c.scn"]
+dest_files=["res://.godot/imported/fence-damaged.glb-cebaf4c19785719db1c729e74be4efed.scn"]
 
 [params]
 

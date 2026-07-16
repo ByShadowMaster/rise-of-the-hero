@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cix4t2xrw6d8h"
-path="res://.godot/imported/corridor-transition.glb-bacea01f5ed694a70d3f0d7d72f9f556.scn"
+path="res://.godot/imported/corridor-transition.glb-2e7521fa6cb84142d374c5dd4db911ee.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/corridor-transition.glb"
-dest_files=["res://.godot/imported/corridor-transition.glb-bacea01f5ed694a70d3f0d7d72f9f556.scn"]
+dest_files=["res://.godot/imported/corridor-transition.glb-2e7521fa6cb84142d374c5dd4db911ee.scn"]
 
 [params]
 

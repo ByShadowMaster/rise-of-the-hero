@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://j42shybii03u"
-path="res://.godot/imported/wall-wood-slope.glb-0bc6e2db6db2f6cbc31c01e1e11c15e7.scn"
+path="res://.godot/imported/wall-wood-slope.glb-0cba50f9a55ef85a64b99545f84d5f59.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-slope.glb"
-dest_files=["res://.godot/imported/wall-wood-slope.glb-0bc6e2db6db2f6cbc31c01e1e11c15e7.scn"]
+dest_files=["res://.godot/imported/wall-wood-slope.glb-0cba50f9a55ef85a64b99545f84d5f59.scn"]
 
 [params]
 

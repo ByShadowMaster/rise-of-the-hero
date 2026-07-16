@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dlemwntq88aej"
-path="res://.godot/imported/corridor-intersection.obj-e02f8c72a3a1215c08814022b2d0b57d.mesh"
+path="res://.godot/imported/corridor-intersection.obj-8560574c5d55088985efbd520dc30903.mesh"
 
 [deps]
 
-files=["res://.godot/imported/corridor-intersection.obj-e02f8c72a3a1215c08814022b2d0b57d.mesh"]
+files=["res://.godot/imported/corridor-intersection.obj-8560574c5d55088985efbd520dc30903.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/corridor-intersection.obj"
-dest_files=["res://.godot/imported/corridor-intersection.obj-e02f8c72a3a1215c08814022b2d0b57d.mesh", "res://.godot/imported/corridor-intersection.obj-e02f8c72a3a1215c08814022b2d0b57d.mesh"]
+dest_files=["res://.godot/imported/corridor-intersection.obj-8560574c5d55088985efbd520dc30903.mesh", "res://.godot/imported/corridor-intersection.obj-8560574c5d55088985efbd520dc30903.mesh"]
 
 [params]
 

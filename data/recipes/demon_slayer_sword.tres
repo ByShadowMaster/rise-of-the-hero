@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=7 format=3]
+[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=9 format=3]
 
 [ext_resource type="Script" path="res://scripts/resources/crafting_recipe_data.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/resources/crafting_ingredient_data.gd" id="2"]
@@ -7,7 +7,7 @@
 [sub_resource type="Resource" id="Ing_crystal"]
 script = ExtResource("2")
 item_id = &"demon_crystal"
-quantity = 2
+quantity = 3
 
 [sub_resource type="Resource" id="Ing_fang"]
 script = ExtResource("2")
@@ -17,14 +17,20 @@ quantity = 4
 [sub_resource type="Resource" id="Ing_bone"]
 script = ExtResource("2")
 item_id = &"ancient_bone"
+quantity = 3
+
+[sub_resource type="Resource" id="Ing_essence"]
+script = ExtResource("2")
+item_id = &"forest_essence"
 quantity = 2
 
 [resource]
 script = ExtResource("1")
 id = &"craft_demon_slayer_sword"
 display_name = "Demon Slayer Sword"
-description = "Bind demon crystal into a legendary demon-slaying weapon."
+description = "Bind demon crystal and forest essence into a legendary demon-slaying weapon."
 station = 0
-ingredients = Array[ExtResource("2")]([SubResource("Ing_crystal"), SubResource("Ing_fang"), SubResource("Ing_bone")])
+ingredients = Array[ExtResource("2")]([SubResource("Ing_crystal"), SubResource("Ing_fang"), SubResource("Ing_bone"), SubResource("Ing_essence")])
 result_item = ExtResource("3_result")
 result_quantity = 1
+gold_cost = 200

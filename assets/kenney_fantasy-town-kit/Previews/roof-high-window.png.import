@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1mdb4to05fyf"
-path="res://.godot/imported/roof-high-window.png-2afea319e8808b3f72073196fe1bd687.ctex"
+path="res://.godot/imported/roof-high-window.png-714ef6bda628bd5e318b641305bd650f.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/roof-high-window.png"
-dest_files=["res://.godot/imported/roof-high-window.png-2afea319e8808b3f72073196fe1bd687.ctex"]
+dest_files=["res://.godot/imported/roof-high-window.png-714ef6bda628bd5e318b641305bd650f.ctex"]
 
 [params]
 

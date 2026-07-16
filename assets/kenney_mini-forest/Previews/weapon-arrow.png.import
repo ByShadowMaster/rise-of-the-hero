@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bonuglpaokjly"
-path="res://.godot/imported/weapon-arrow.png-d493d3def03dbadfb2f6cdf3334173c7.ctex"
+path="res://.godot/imported/weapon-arrow.png-c7f085143cbf0887f31d17342bb0abe6.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Previews/weapon-arrow.png"
-dest_files=["res://.godot/imported/weapon-arrow.png-d493d3def03dbadfb2f6cdf3334173c7.ctex"]
+dest_files=["res://.godot/imported/weapon-arrow.png-c7f085143cbf0887f31d17342bb0abe6.ctex"]
 
 [params]
 

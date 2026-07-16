@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d04uq5g8phbuq"
-path="res://.godot/imported/wall-wood-curved.png-ddd7a2873e5c3af7fe158fb767bdaea7.ctex"
+path="res://.godot/imported/wall-wood-curved.png-8d33d012d84553a4b666e479c04ed8ec.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-wood-curved.png"
-dest_files=["res://.godot/imported/wall-wood-curved.png-ddd7a2873e5c3af7fe158fb767bdaea7.ctex"]
+dest_files=["res://.godot/imported/wall-wood-curved.png-8d33d012d84553a4b666e479c04ed8ec.ctex"]
 
 [params]
 

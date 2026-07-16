@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cpsphi3d3d275"
-path="res://.godot/imported/candle.fbx-9ca9df85742b67e806df1eb09c593cc0.scn"
+path="res://.godot/imported/candle.fbx-82d79349ab9df183e3964f73973ceea5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/candle.fbx"
-dest_files=["res://.godot/imported/candle.fbx-9ca9df85742b67e806df1eb09c593cc0.scn"]
+dest_files=["res://.godot/imported/candle.fbx-82d79349ab9df183e3964f73973ceea5.scn"]
 
 [params]
 

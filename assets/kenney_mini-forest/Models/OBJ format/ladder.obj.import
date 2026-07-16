@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c5wdqpeuo07fq"
-path="res://.godot/imported/ladder.obj-ac4ae1e1c392c4508ee3b6ae31c25063.mesh"
+path="res://.godot/imported/ladder.obj-fd0b34ac08e8bdf7cfff59027e1ec978.mesh"
 
 [deps]
 
-files=["res://.godot/imported/ladder.obj-ac4ae1e1c392c4508ee3b6ae31c25063.mesh"]
+files=["res://.godot/imported/ladder.obj-fd0b34ac08e8bdf7cfff59027e1ec978.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/ladder.obj"
-dest_files=["res://.godot/imported/ladder.obj-ac4ae1e1c392c4508ee3b6ae31c25063.mesh", "res://.godot/imported/ladder.obj-ac4ae1e1c392c4508ee3b6ae31c25063.mesh"]
+dest_files=["res://.godot/imported/ladder.obj-fd0b34ac08e8bdf7cfff59027e1ec978.mesh", "res://.godot/imported/ladder.obj-fd0b34ac08e8bdf7cfff59027e1ec978.mesh"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bbm82s50l2fke"
-path="res://.godot/imported/animal-tiger.png-396c363126bb9950db4f75f928bd5016.ctex"
+path="res://.godot/imported/animal-tiger.png-eb15565d757ba37f928e2b3bc240364f.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Previews/animal-tiger.png"
-dest_files=["res://.godot/imported/animal-tiger.png-396c363126bb9950db4f75f928bd5016.ctex"]
+dest_files=["res://.godot/imported/animal-tiger.png-eb15565d757ba37f928e2b3bc240364f.ctex"]
 
 [params]
 

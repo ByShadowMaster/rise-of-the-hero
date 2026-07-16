@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://brdy0c0vmhhds"
-path="res://.godot/imported/corridor-junction.glb-2ed5eb204fb07e4872b7d92d67b3bdc3.scn"
+path="res://.godot/imported/corridor-junction.glb-96eb6bb9c9644758670eaa38e4b7d2a5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/corridor-junction.glb"
-dest_files=["res://.godot/imported/corridor-junction.glb-2ed5eb204fb07e4872b7d92d67b3bdc3.scn"]
+dest_files=["res://.godot/imported/corridor-junction.glb-96eb6bb9c9644758670eaa38e4b7d2a5.scn"]
 
 [params]
 

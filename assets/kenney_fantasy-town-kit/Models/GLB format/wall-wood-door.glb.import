@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bg5n2s6mldnnp"
-path="res://.godot/imported/wall-wood-door.glb-9bd5101dbae4b8876dbc1f364359f4fb.scn"
+path="res://.godot/imported/wall-wood-door.glb-a6f2190ec0eff2ed8a47f7e96e2ee78d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-door.glb"
-dest_files=["res://.godot/imported/wall-wood-door.glb-9bd5101dbae4b8876dbc1f364359f4fb.scn"]
+dest_files=["res://.godot/imported/wall-wood-door.glb-a6f2190ec0eff2ed8a47f7e96e2ee78d.scn"]
 
 [params]
 

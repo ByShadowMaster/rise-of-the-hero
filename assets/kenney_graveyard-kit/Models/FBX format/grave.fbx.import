@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cfymljuk7by5k"
-path="res://.godot/imported/grave.fbx-7aaf67656dd55ab4b31fe9ddda02dea8.scn"
+path="res://.godot/imported/grave.fbx-267ef7e559ffef1ada1e3dca47a914b3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/grave.fbx"
-dest_files=["res://.godot/imported/grave.fbx-7aaf67656dd55ab4b31fe9ddda02dea8.scn"]
+dest_files=["res://.godot/imported/grave.fbx-267ef7e559ffef1ada1e3dca47a914b3.scn"]
 
 [params]
 

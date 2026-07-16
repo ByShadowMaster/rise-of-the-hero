@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c0es7aekqoxbe"
-path="res://.godot/imported/animal-tiger.obj-ee7b70193be5aa3097f311e142b99bf8.mesh"
+path="res://.godot/imported/animal-tiger.obj-033726597387bbe358da5abcc87fc9ff.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-tiger.obj-ee7b70193be5aa3097f311e142b99bf8.mesh"]
+files=["res://.godot/imported/animal-tiger.obj-033726597387bbe358da5abcc87fc9ff.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-tiger.obj"
-dest_files=["res://.godot/imported/animal-tiger.obj-ee7b70193be5aa3097f311e142b99bf8.mesh", "res://.godot/imported/animal-tiger.obj-ee7b70193be5aa3097f311e142b99bf8.mesh"]
+dest_files=["res://.godot/imported/animal-tiger.obj-033726597387bbe358da5abcc87fc9ff.mesh", "res://.godot/imported/animal-tiger.obj-033726597387bbe358da5abcc87fc9ff.mesh"]
 
 [params]
 

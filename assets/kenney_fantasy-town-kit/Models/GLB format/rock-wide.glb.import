@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dp4mhdfc2nj3b"
-path="res://.godot/imported/rock-wide.glb-b22c29d6806936f1091cda5cf6143411.scn"
+path="res://.godot/imported/rock-wide.glb-a35dafe3dee82aad3c2218ca205e5704.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/rock-wide.glb"
-dest_files=["res://.godot/imported/rock-wide.glb-b22c29d6806936f1091cda5cf6143411.scn"]
+dest_files=["res://.godot/imported/rock-wide.glb-a35dafe3dee82aad3c2218ca205e5704.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lnor5dkj82lm"
-path="res://.godot/imported/roof-high-cornerinner.png-374577ab0f5133ff7d63f589a35d5dae.ctex"
+path="res://.godot/imported/roof-high-cornerinner.png-ffa0b35cabec9aa8d9efad000ce77dd6.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/roof-high-cornerinner.png"
-dest_files=["res://.godot/imported/roof-high-cornerinner.png-374577ab0f5133ff7d63f589a35d5dae.ctex"]
+dest_files=["res://.godot/imported/roof-high-cornerinner.png-ffa0b35cabec9aa8d9efad000ce77dd6.ctex"]
 
 [params]
 

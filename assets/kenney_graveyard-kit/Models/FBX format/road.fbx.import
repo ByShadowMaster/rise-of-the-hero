@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cegynwtd16bq4"
-path="res://.godot/imported/road.fbx-50cb7878cf328fe639af6f36aede0b09.scn"
+path="res://.godot/imported/road.fbx-317bca8d7027c418394ffcb41324c3ef.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/road.fbx"
-dest_files=["res://.godot/imported/road.fbx-50cb7878cf328fe639af6f36aede0b09.scn"]
+dest_files=["res://.godot/imported/road.fbx-317bca8d7027c418394ffcb41324c3ef.scn"]
 
 [params]
 

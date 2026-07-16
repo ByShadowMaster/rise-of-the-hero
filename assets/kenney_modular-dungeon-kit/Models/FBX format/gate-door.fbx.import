@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bwkfrhy7nxcah"
-path="res://.godot/imported/gate-door.fbx-49c3e0883e73a934f8b76dc946261771.scn"
+path="res://.godot/imported/gate-door.fbx-bdf51c4988e566e000eac57859cfac12.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/gate-door.fbx"
-dest_files=["res://.godot/imported/gate-door.fbx-49c3e0883e73a934f8b76dc946261771.scn"]
+dest_files=["res://.godot/imported/gate-door.fbx-bdf51c4988e566e000eac57859cfac12.scn"]
 
 [params]
 

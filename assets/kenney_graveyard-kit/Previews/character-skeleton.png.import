@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ce1g6mrssj5jw"
-path="res://.godot/imported/character-skeleton.png-c6cdd8f9c05dfdde8ba9861f8c701166.ctex"
+path="res://.godot/imported/character-skeleton.png-b48ac3689dc4bf3490410f53b7d4cc3e.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/character-skeleton.png"
-dest_files=["res://.godot/imported/character-skeleton.png-c6cdd8f9c05dfdde8ba9861f8c701166.ctex"]
+dest_files=["res://.godot/imported/character-skeleton.png-b48ac3689dc4bf3490410f53b7d4cc3e.ctex"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dl1dnv45y6qr0"
-path="res://.godot/imported/column-large.obj-0efae75a5198f90c8c20d07fda8f8687.mesh"
+path="res://.godot/imported/column-large.obj-f5d10807235811b2312c72c028897282.mesh"
 
 [deps]
 
-files=["res://.godot/imported/column-large.obj-0efae75a5198f90c8c20d07fda8f8687.mesh"]
+files=["res://.godot/imported/column-large.obj-f5d10807235811b2312c72c028897282.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/column-large.obj"
-dest_files=["res://.godot/imported/column-large.obj-0efae75a5198f90c8c20d07fda8f8687.mesh", "res://.godot/imported/column-large.obj-0efae75a5198f90c8c20d07fda8f8687.mesh"]
+dest_files=["res://.godot/imported/column-large.obj-f5d10807235811b2312c72c028897282.mesh", "res://.godot/imported/column-large.obj-f5d10807235811b2312c72c028897282.mesh"]
 
 [params]
 

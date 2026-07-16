@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://butvmwxyfg0q1"
-path="res://.godot/imported/template-detail.fbx-45f2d261f4258876aee0435a48865142.scn"
+path="res://.godot/imported/template-detail.fbx-79e47b6a05e6559495f61dbfb6e4d340.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/template-detail.fbx"
-dest_files=["res://.godot/imported/template-detail.fbx-45f2d261f4258876aee0435a48865142.scn"]
+dest_files=["res://.godot/imported/template-detail.fbx-79e47b6a05e6559495f61dbfb6e4d340.scn"]
 
 [params]
 

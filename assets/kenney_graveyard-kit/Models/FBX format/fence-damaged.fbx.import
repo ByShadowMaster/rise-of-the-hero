@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cpftmwhqyb4h6"
-path="res://.godot/imported/fence-damaged.fbx-9f2e0de003c8ffefaabdd4003f77a65e.scn"
+path="res://.godot/imported/fence-damaged.fbx-ab9fcd4e57596f496c796c81467f05ba.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/fence-damaged.fbx"
-dest_files=["res://.godot/imported/fence-damaged.fbx-9f2e0de003c8ffefaabdd4003f77a65e.scn"]
+dest_files=["res://.godot/imported/fence-damaged.fbx-ab9fcd4e57596f496c796c81467f05ba.scn"]
 
 [params]
 

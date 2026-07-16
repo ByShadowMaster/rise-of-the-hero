@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c0iukqmscgjtn"
-path="res://.godot/imported/rocks-ramp.glb-16792f8ae92d05c1aa633e2f33a0e86d.scn"
+path="res://.godot/imported/rocks-ramp.glb-a688d933418abe051d393c6e8fce9485.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/rocks-ramp.glb"
-dest_files=["res://.godot/imported/rocks-ramp.glb-16792f8ae92d05c1aa633e2f33a0e86d.scn"]
+dest_files=["res://.godot/imported/rocks-ramp.glb-a688d933418abe051d393c6e8fce9485.scn"]
 
 [params]
 

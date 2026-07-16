@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djc4pm1cu7oss"
-path="res://.godot/imported/patch-grass.png-fdc48243379d2db482963817a6bbbea2.ctex"
+path="res://.godot/imported/patch-grass.png-2e72f85f3f7fd81c131e2c25b0f82cb3.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Previews/patch-grass.png"
-dest_files=["res://.godot/imported/patch-grass.png-fdc48243379d2db482963817a6bbbea2.ctex"]
+dest_files=["res://.godot/imported/patch-grass.png-2e72f85f3f7fd81c131e2c25b0f82cb3.ctex"]
 
 [params]
 

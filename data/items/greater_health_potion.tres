@@ -11,6 +11,6 @@ item_type = 1
 rarity = 1
 max_stack = 10
 sell_value = 30
-buy_value = 80
+buy_value = 100
 potion_effect = 0
 effect_value = 80

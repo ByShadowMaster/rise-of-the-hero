@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b8jh8wg7sppip"
-path="res://.godot/imported/hedge-large.glb-d9cd75cf571c0f93cfe03a494972d9a6.scn"
+path="res://.godot/imported/hedge-large.glb-5ab32075c8c712bfe9f7d45ef1b53183.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/hedge-large.glb"
-dest_files=["res://.godot/imported/hedge-large.glb-d9cd75cf571c0f93cfe03a494972d9a6.scn"]
+dest_files=["res://.godot/imported/hedge-large.glb-5ab32075c8c712bfe9f7d45ef1b53183.scn"]
 
 [params]
 

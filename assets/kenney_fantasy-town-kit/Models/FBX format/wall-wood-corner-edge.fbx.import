@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cyvhcohb8hy52"
-path="res://.godot/imported/wall-wood-corner-edge.fbx-4f6c12b7099a3bd0be853082978d0a60.scn"
+path="res://.godot/imported/wall-wood-corner-edge.fbx-06aa9d6aea06e6cb5ecbe993712bc832.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-wood-corner-edge.fbx"
-dest_files=["res://.godot/imported/wall-wood-corner-edge.fbx-4f6c12b7099a3bd0be853082978d0a60.scn"]
+dest_files=["res://.godot/imported/wall-wood-corner-edge.fbx-06aa9d6aea06e6cb5ecbe993712bc832.scn"]
 
 [params]
 

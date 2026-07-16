@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cbpddn3enqb8n"
-path="res://.godot/imported/room-small.fbx-39f7e9e43c047b2a539f66b322cf328f.scn"
+path="res://.godot/imported/room-small.fbx-ee0d81e3211a6fc60651e701c05015c1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/room-small.fbx"
-dest_files=["res://.godot/imported/room-small.fbx-39f7e9e43c047b2a539f66b322cf328f.scn"]
+dest_files=["res://.godot/imported/room-small.fbx-ee0d81e3211a6fc60651e701c05015c1.scn"]
 
 [params]
 

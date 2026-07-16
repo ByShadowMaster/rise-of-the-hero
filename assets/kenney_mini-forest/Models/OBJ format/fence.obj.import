@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bvgwylhg0yhcd"
-path="res://.godot/imported/fence.obj-067f780413c89445dd0fca3c447a5af9.mesh"
+path="res://.godot/imported/fence.obj-0c3025ead5fa024f94a81150dc654d50.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fence.obj-067f780413c89445dd0fca3c447a5af9.mesh"]
+files=["res://.godot/imported/fence.obj-0c3025ead5fa024f94a81150dc654d50.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/fence.obj"
-dest_files=["res://.godot/imported/fence.obj-067f780413c89445dd0fca3c447a5af9.mesh", "res://.godot/imported/fence.obj-067f780413c89445dd0fca3c447a5af9.mesh"]
+dest_files=["res://.godot/imported/fence.obj-0c3025ead5fa024f94a81150dc654d50.mesh", "res://.godot/imported/fence.obj-0c3025ead5fa024f94a81150dc654d50.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d4in2kgnmjqmf"
-path="res://.godot/imported/animal-dog.obj-a86dddd5c5c599d65e0a19b5ca988b01.mesh"
+path="res://.godot/imported/animal-dog.obj-8ff70dcfeaaf8c1a995e9f4c8dbd9dff.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-dog.obj-a86dddd5c5c599d65e0a19b5ca988b01.mesh"]
+files=["res://.godot/imported/animal-dog.obj-8ff70dcfeaaf8c1a995e9f4c8dbd9dff.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-dog.obj"
-dest_files=["res://.godot/imported/animal-dog.obj-a86dddd5c5c599d65e0a19b5ca988b01.mesh", "res://.godot/imported/animal-dog.obj-a86dddd5c5c599d65e0a19b5ca988b01.mesh"]
+dest_files=["res://.godot/imported/animal-dog.obj-8ff70dcfeaaf8c1a995e9f4c8dbd9dff.mesh", "res://.godot/imported/animal-dog.obj-8ff70dcfeaaf8c1a995e9f4c8dbd9dff.mesh"]
 
 [params]
 

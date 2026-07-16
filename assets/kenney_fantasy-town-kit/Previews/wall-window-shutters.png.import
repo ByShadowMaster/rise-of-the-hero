@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://eonyjbtp20h4"
-path="res://.godot/imported/wall-window-shutters.png-316ec304c9a88c78ef49093f3ba6f884.ctex"
+path="res://.godot/imported/wall-window-shutters.png-229455cec18af8225d73e8d93b60e7bb.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-window-shutters.png"
-dest_files=["res://.godot/imported/wall-window-shutters.png-316ec304c9a88c78ef49093f3ba6f884.ctex"]
+dest_files=["res://.godot/imported/wall-window-shutters.png-229455cec18af8225d73e8d93b60e7bb.ctex"]
 
 [params]
 

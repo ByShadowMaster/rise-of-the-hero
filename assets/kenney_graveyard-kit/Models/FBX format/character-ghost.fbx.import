@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://nsjlxfd5tuf2"
-path="res://.godot/imported/character-ghost.fbx-8b0d6b31567267bbe08efac653142fb3.scn"
+path="res://.godot/imported/character-ghost.fbx-c9a242b11db0ba07b94dd59e0e10ccf3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/character-ghost.fbx"
-dest_files=["res://.godot/imported/character-ghost.fbx-8b0d6b31567267bbe08efac653142fb3.scn"]
+dest_files=["res://.godot/imported/character-ghost.fbx-c9a242b11db0ba07b94dd59e0e10ccf3.scn"]
 
 [params]
 

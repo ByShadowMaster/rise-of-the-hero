@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://himmtk35i8bk"
-path="res://.godot/imported/banner-red.glb-e75e0e094a3afd1ae0627af78c0cb080.scn"
+path="res://.godot/imported/banner-red.glb-a1116153878e1e5f72519036d8ff6c77.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/banner-red.glb"
-dest_files=["res://.godot/imported/banner-red.glb-e75e0e094a3afd1ae0627af78c0cb080.scn"]
+dest_files=["res://.godot/imported/banner-red.glb-a1116153878e1e5f72519036d8ff6c77.scn"]
 
 [params]
 

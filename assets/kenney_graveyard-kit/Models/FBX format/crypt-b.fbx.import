@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dns0y6b6fheec"
-path="res://.godot/imported/crypt-b.fbx-a8711798d8c8b7754cb7e90cbdc5ce78.scn"
+path="res://.godot/imported/crypt-b.fbx-a8b1604740024613b88fea2f2b27bd24.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/crypt-b.fbx"
-dest_files=["res://.godot/imported/crypt-b.fbx-a8711798d8c8b7754cb7e90cbdc5ce78.scn"]
+dest_files=["res://.godot/imported/crypt-b.fbx-a8b1604740024613b88fea2f2b27bd24.scn"]
 
 [params]
 

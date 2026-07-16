@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://comglonajvb1o"
-path="res://.godot/imported/crypt-small.glb-4d1bff022d497348cc2dd013e1804896.scn"
+path="res://.godot/imported/crypt-small.glb-38318acef4a488d40fe6b16046894ed1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/crypt-small.glb"
-dest_files=["res://.godot/imported/crypt-small.glb-4d1bff022d497348cc2dd013e1804896.scn"]
+dest_files=["res://.godot/imported/crypt-small.glb-38318acef4a488d40fe6b16046894ed1.scn"]
 
 [params]
 

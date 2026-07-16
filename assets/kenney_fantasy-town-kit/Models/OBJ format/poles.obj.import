@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://1ld2wvaspxm4"
-path="res://.godot/imported/poles.obj-c02e65433b310aa0e23dc3448b74c467.mesh"
+path="res://.godot/imported/poles.obj-2347d3e00e1fb5677e6aa22ed6415b9a.mesh"
 
 [deps]
 
-files=["res://.godot/imported/poles.obj-c02e65433b310aa0e23dc3448b74c467.mesh"]
+files=["res://.godot/imported/poles.obj-2347d3e00e1fb5677e6aa22ed6415b9a.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/poles.obj"
-dest_files=["res://.godot/imported/poles.obj-c02e65433b310aa0e23dc3448b74c467.mesh", "res://.godot/imported/poles.obj-c02e65433b310aa0e23dc3448b74c467.mesh"]
+dest_files=["res://.godot/imported/poles.obj-2347d3e00e1fb5677e6aa22ed6415b9a.mesh", "res://.godot/imported/poles.obj-2347d3e00e1fb5677e6aa22ed6415b9a.mesh"]
 
 [params]
 

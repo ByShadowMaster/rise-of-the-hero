@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d35hp6iv4vyuj"
-path="res://.godot/imported/stall.png-c1bd1fb380332f52f71d19ae2f08f383.ctex"
+path="res://.godot/imported/stall.png-f1f4796ba79ebe9f46a8756adbf31996.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/stall.png"
-dest_files=["res://.godot/imported/stall.png-c1bd1fb380332f52f71d19ae2f08f383.ctex"]
+dest_files=["res://.godot/imported/stall.png-f1f4796ba79ebe9f46a8756adbf31996.ctex"]
 
 [params]
 

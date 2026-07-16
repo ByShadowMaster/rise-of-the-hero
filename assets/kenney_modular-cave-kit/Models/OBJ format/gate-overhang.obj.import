@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ksy4hufhcxqd"
-path="res://.godot/imported/gate-overhang.obj-066b9916aa9ff00e6d11094fc68d5566.mesh"
+path="res://.godot/imported/gate-overhang.obj-1c208d24c2d6c7e1edf4a1b80b040fcf.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gate-overhang.obj-066b9916aa9ff00e6d11094fc68d5566.mesh"]
+files=["res://.godot/imported/gate-overhang.obj-1c208d24c2d6c7e1edf4a1b80b040fcf.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/gate-overhang.obj"
-dest_files=["res://.godot/imported/gate-overhang.obj-066b9916aa9ff00e6d11094fc68d5566.mesh", "res://.godot/imported/gate-overhang.obj-066b9916aa9ff00e6d11094fc68d5566.mesh"]
+dest_files=["res://.godot/imported/gate-overhang.obj-1c208d24c2d6c7e1edf4a1b80b040fcf.mesh", "res://.godot/imported/gate-overhang.obj-1c208d24c2d6c7e1edf4a1b80b040fcf.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dhw56bic2w7u7"
-path="res://.godot/imported/animal-koala.glb-e86139189f4cd9403c717a0a283607bf.scn"
+path="res://.godot/imported/animal-koala.glb-b822a38bea7b345ecff0402bf9f7b777.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-koala.glb"
-dest_files=["res://.godot/imported/animal-koala.glb-e86139189f4cd9403c717a0a283607bf.scn"]
+dest_files=["res://.godot/imported/animal-koala.glb-b822a38bea7b345ecff0402bf9f7b777.scn"]
 
 [params]
 

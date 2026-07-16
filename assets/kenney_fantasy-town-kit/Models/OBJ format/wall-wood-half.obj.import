@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://yhe38g2vlm4g"
-path="res://.godot/imported/wall-wood-half.obj-a4609bf9cf2cab9d7d271cb09c440a4b.mesh"
+path="res://.godot/imported/wall-wood-half.obj-ab4923a63112b1cff413f3daaeaa862f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-half.obj-a4609bf9cf2cab9d7d271cb09c440a4b.mesh"]
+files=["res://.godot/imported/wall-wood-half.obj-ab4923a63112b1cff413f3daaeaa862f.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-half.obj"
-dest_files=["res://.godot/imported/wall-wood-half.obj-a4609bf9cf2cab9d7d271cb09c440a4b.mesh", "res://.godot/imported/wall-wood-half.obj-a4609bf9cf2cab9d7d271cb09c440a4b.mesh"]
+dest_files=["res://.godot/imported/wall-wood-half.obj-ab4923a63112b1cff413f3daaeaa862f.mesh", "res://.godot/imported/wall-wood-half.obj-ab4923a63112b1cff413f3daaeaa862f.mesh"]
 
 [params]
 

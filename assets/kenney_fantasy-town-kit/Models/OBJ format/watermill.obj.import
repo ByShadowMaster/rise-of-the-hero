@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://i7evwrmc8cq6"
-path="res://.godot/imported/watermill.obj-4711e75f1fa985b1ff9449e3a766ee77.mesh"
+path="res://.godot/imported/watermill.obj-278469617b273a9d8db899fbb81294ea.mesh"
 
 [deps]
 
-files=["res://.godot/imported/watermill.obj-4711e75f1fa985b1ff9449e3a766ee77.mesh"]
+files=["res://.godot/imported/watermill.obj-278469617b273a9d8db899fbb81294ea.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/watermill.obj"
-dest_files=["res://.godot/imported/watermill.obj-4711e75f1fa985b1ff9449e3a766ee77.mesh", "res://.godot/imported/watermill.obj-4711e75f1fa985b1ff9449e3a766ee77.mesh"]
+dest_files=["res://.godot/imported/watermill.obj-278469617b273a9d8db899fbb81294ea.mesh", "res://.godot/imported/watermill.obj-278469617b273a9d8db899fbb81294ea.mesh"]
 
 [params]
 

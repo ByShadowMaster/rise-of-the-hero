@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dv20hosa1jofl"
-path="res://.godot/imported/animal-parrot.glb-4c1dfabd83df93ed46e1c07554c34744.scn"
+path="res://.godot/imported/animal-parrot.glb-0debce0b1154d437cdd27f3fd031eb54.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-parrot.glb"
-dest_files=["res://.godot/imported/animal-parrot.glb-4c1dfabd83df93ed46e1c07554c34744.scn"]
+dest_files=["res://.godot/imported/animal-parrot.glb-0debce0b1154d437cdd27f3fd031eb54.scn"]
 
 [params]
 

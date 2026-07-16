@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cm3aqoyr164wr"
-path="res://.godot/imported/fence.glb-480e3b8b26274c7667004fa0459465ec.scn"
+path="res://.godot/imported/fence.glb-8c7db9435100f841a8c77e3a07af771e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/fence.glb"
-dest_files=["res://.godot/imported/fence.glb-480e3b8b26274c7667004fa0459465ec.scn"]
+dest_files=["res://.godot/imported/fence.glb-8c7db9435100f841a8c77e3a07af771e.scn"]
 
 [params]
 

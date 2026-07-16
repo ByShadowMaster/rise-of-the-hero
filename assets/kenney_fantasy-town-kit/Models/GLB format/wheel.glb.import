@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c4mokpyvvyg3h"
-path="res://.godot/imported/wheel.glb-930b15a061c8dcd564f4f19854480eae.scn"
+path="res://.godot/imported/wheel.glb-c06ed44be502fffa392b6caddcff7070.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wheel.glb"
-dest_files=["res://.godot/imported/wheel.glb-930b15a061c8dcd564f4f19854480eae.scn"]
+dest_files=["res://.godot/imported/wheel.glb-c06ed44be502fffa392b6caddcff7070.scn"]
 
 [params]
 

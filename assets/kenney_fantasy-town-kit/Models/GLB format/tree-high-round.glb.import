@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b6ux03flqt5kw"
-path="res://.godot/imported/tree-high-round.glb-8c7486d79e04bce0533bcb68c7077216.scn"
+path="res://.godot/imported/tree-high-round.glb-d8b803d7b22667d5ef8d7a0674ecd1cb.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/tree-high-round.glb"
-dest_files=["res://.godot/imported/tree-high-round.glb-8c7486d79e04bce0533bcb68c7077216.scn"]
+dest_files=["res://.godot/imported/tree-high-round.glb-d8b803d7b22667d5ef8d7a0674ecd1cb.scn"]
 
 [params]
 

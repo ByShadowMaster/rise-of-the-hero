@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://nuo3lmobnw8w"
-path="res://.godot/imported/bench-damaged.obj-54302c64ed22b2aebc84082e50f78dd4.mesh"
+path="res://.godot/imported/bench-damaged.obj-0739eea582b9f7d3748c687a48a1c2ab.mesh"
 
 [deps]
 
-files=["res://.godot/imported/bench-damaged.obj-54302c64ed22b2aebc84082e50f78dd4.mesh"]
+files=["res://.godot/imported/bench-damaged.obj-0739eea582b9f7d3748c687a48a1c2ab.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/bench-damaged.obj"
-dest_files=["res://.godot/imported/bench-damaged.obj-54302c64ed22b2aebc84082e50f78dd4.mesh", "res://.godot/imported/bench-damaged.obj-54302c64ed22b2aebc84082e50f78dd4.mesh"]
+dest_files=["res://.godot/imported/bench-damaged.obj-0739eea582b9f7d3748c687a48a1c2ab.mesh", "res://.godot/imported/bench-damaged.obj-0739eea582b9f7d3748c687a48a1c2ab.mesh"]
 
 [params]
 

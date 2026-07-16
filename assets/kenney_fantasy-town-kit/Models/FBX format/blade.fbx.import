@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://davjweq1enpd7"
-path="res://.godot/imported/blade.fbx-6edc17722a33ca23214e1ab029ef4edc.scn"
+path="res://.godot/imported/blade.fbx-ccf00acff4d3981393ad8f8fb8dc563a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/blade.fbx"
-dest_files=["res://.godot/imported/blade.fbx-6edc17722a33ca23214e1ab029ef4edc.scn"]
+dest_files=["res://.godot/imported/blade.fbx-ccf00acff4d3981393ad8f8fb8dc563a.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://pkbdxrr5d3fs"
-path="res://.godot/imported/animal-giraffe.obj-1b49ffa69d428638e5217fea2a586701.mesh"
+path="res://.godot/imported/animal-giraffe.obj-ab3bec8fad2ce7335c1df750bd3e75e4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-giraffe.obj-1b49ffa69d428638e5217fea2a586701.mesh"]
+files=["res://.godot/imported/animal-giraffe.obj-ab3bec8fad2ce7335c1df750bd3e75e4.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-giraffe.obj"
-dest_files=["res://.godot/imported/animal-giraffe.obj-1b49ffa69d428638e5217fea2a586701.mesh", "res://.godot/imported/animal-giraffe.obj-1b49ffa69d428638e5217fea2a586701.mesh"]
+dest_files=["res://.godot/imported/animal-giraffe.obj-ab3bec8fad2ce7335c1df750bd3e75e4.mesh", "res://.godot/imported/animal-giraffe.obj-ab3bec8fad2ce7335c1df750bd3e75e4.mesh"]
 
 [params]
 

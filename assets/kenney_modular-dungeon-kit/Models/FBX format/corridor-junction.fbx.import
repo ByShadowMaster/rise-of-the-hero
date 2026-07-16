@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c1xxibdkw0a83"
-path="res://.godot/imported/corridor-junction.fbx-df9e2dbdef0017c303483619799d0bc8.scn"
+path="res://.godot/imported/corridor-junction.fbx-533f8ed3ee01b00253f7b6fb5b066b0e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/corridor-junction.fbx"
-dest_files=["res://.godot/imported/corridor-junction.fbx-df9e2dbdef0017c303483619799d0bc8.scn"]
+dest_files=["res://.godot/imported/corridor-junction.fbx-533f8ed3ee01b00253f7b6fb5b066b0e.scn"]
 
 [params]
 

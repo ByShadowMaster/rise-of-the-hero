@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpviqa077qan3"
-path="res://.godot/imported/road-edge-slope.png-a8958b87ba61f1c66d064dd4ceb3407f.ctex"
+path="res://.godot/imported/road-edge-slope.png-2b7c6dead6fbffdd1311c6cd13bac4c3.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/road-edge-slope.png"
-dest_files=["res://.godot/imported/road-edge-slope.png-a8958b87ba61f1c66d064dd4ceb3407f.ctex"]
+dest_files=["res://.godot/imported/road-edge-slope.png-2b7c6dead6fbffdd1311c6cd13bac4c3.ctex"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bovso7or3wrd2"
-path="res://.godot/imported/stairs-stone-handrail.obj-3f0527d1b27524265ed0b3698c5795a1.mesh"
+path="res://.godot/imported/stairs-stone-handrail.obj-1a57a57aabb50cf7d81d78583efe091c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs-stone-handrail.obj-3f0527d1b27524265ed0b3698c5795a1.mesh"]
+files=["res://.godot/imported/stairs-stone-handrail.obj-1a57a57aabb50cf7d81d78583efe091c.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stairs-stone-handrail.obj"
-dest_files=["res://.godot/imported/stairs-stone-handrail.obj-3f0527d1b27524265ed0b3698c5795a1.mesh", "res://.godot/imported/stairs-stone-handrail.obj-3f0527d1b27524265ed0b3698c5795a1.mesh"]
+dest_files=["res://.godot/imported/stairs-stone-handrail.obj-1a57a57aabb50cf7d81d78583efe091c.mesh", "res://.godot/imported/stairs-stone-handrail.obj-1a57a57aabb50cf7d81d78583efe091c.mesh"]
 
 [params]
 

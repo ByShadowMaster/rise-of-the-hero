@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://f7biocuu5qas"
-path="res://.godot/imported/character-archer.obj-eeb6d57e3eca893f82831ed170d9ea5e.mesh"
+path="res://.godot/imported/character-archer.obj-b00890e7eb85c766114926393695e50f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/character-archer.obj-eeb6d57e3eca893f82831ed170d9ea5e.mesh"]
+files=["res://.godot/imported/character-archer.obj-b00890e7eb85c766114926393695e50f.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/character-archer.obj"
-dest_files=["res://.godot/imported/character-archer.obj-eeb6d57e3eca893f82831ed170d9ea5e.mesh", "res://.godot/imported/character-archer.obj-eeb6d57e3eca893f82831ed170d9ea5e.mesh"]
+dest_files=["res://.godot/imported/character-archer.obj-b00890e7eb85c766114926393695e50f.mesh", "res://.godot/imported/character-archer.obj-b00890e7eb85c766114926393695e50f.mesh"]
 
 [params]
 

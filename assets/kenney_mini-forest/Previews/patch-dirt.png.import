@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://r5gd4xdxmip6"
-path="res://.godot/imported/patch-dirt.png-f042c7791adfc3dfcf99a64222286b64.ctex"
+path="res://.godot/imported/patch-dirt.png-fa855cb1c63803339c406e0002b39ae9.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Previews/patch-dirt.png"
-dest_files=["res://.godot/imported/patch-dirt.png-f042c7791adfc3dfcf99a64222286b64.ctex"]
+dest_files=["res://.godot/imported/patch-dirt.png-fa855cb1c63803339c406e0002b39ae9.ctex"]
 
 [params]
 

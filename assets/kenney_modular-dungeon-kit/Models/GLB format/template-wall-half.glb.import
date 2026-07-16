@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://445rhfttmltu"
-path="res://.godot/imported/template-wall-half.glb-3c736138319cfbe88c17819b4eb46ac4.scn"
+path="res://.godot/imported/template-wall-half.glb-71d704637ec7d4c9b66ecbc7966cabb1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/template-wall-half.glb"
-dest_files=["res://.godot/imported/template-wall-half.glb-3c736138319cfbe88c17819b4eb46ac4.scn"]
+dest_files=["res://.godot/imported/template-wall-half.glb-71d704637ec7d4c9b66ecbc7966cabb1.scn"]
 
 [params]
 

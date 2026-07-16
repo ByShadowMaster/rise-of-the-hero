@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cl23hj58f4x3q"
-path="res://.godot/imported/building-roof.obj-525173dad18faf150a40a12f833394dd.mesh"
+path="res://.godot/imported/building-roof.obj-056cbc2ede24eef36f1bd762339e2ac4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/building-roof.obj-525173dad18faf150a40a12f833394dd.mesh"]
+files=["res://.godot/imported/building-roof.obj-056cbc2ede24eef36f1bd762339e2ac4.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/building-roof.obj"
-dest_files=["res://.godot/imported/building-roof.obj-525173dad18faf150a40a12f833394dd.mesh", "res://.godot/imported/building-roof.obj-525173dad18faf150a40a12f833394dd.mesh"]
+dest_files=["res://.godot/imported/building-roof.obj-056cbc2ede24eef36f1bd762339e2ac4.mesh", "res://.godot/imported/building-roof.obj-056cbc2ede24eef36f1bd762339e2ac4.mesh"]
 
 [params]
 

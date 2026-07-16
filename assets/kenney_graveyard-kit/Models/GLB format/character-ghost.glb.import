@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dmyant7uuvmyn"
-path="res://.godot/imported/character-ghost.glb-e4f5c3429d53f0ec6ea71d32ac6f6f5a.scn"
+path="res://.godot/imported/character-ghost.glb-e92d3394c1ac980a76c81156500255a0.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/character-ghost.glb"
-dest_files=["res://.godot/imported/character-ghost.glb-e4f5c3429d53f0ec6ea71d32ac6f6f5a.scn"]
+dest_files=["res://.godot/imported/character-ghost.glb-e92d3394c1ac980a76c81156500255a0.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://rpbct6fhypa2"
-path="res://.godot/imported/room-large-variation.glb-25033871b711db696f542bd281b242cf.scn"
+path="res://.godot/imported/room-large-variation.glb-cd8fe0fb45f49effc61f22e447c828f5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/room-large-variation.glb"
-dest_files=["res://.godot/imported/room-large-variation.glb-25033871b711db696f542bd281b242cf.scn"]
+dest_files=["res://.godot/imported/room-large-variation.glb-cd8fe0fb45f49effc61f22e447c828f5.scn"]
 
 [params]
 

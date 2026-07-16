@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://db6lmwh6d55k8"
-path="res://.godot/imported/pillar-stone.obj-4d66eb209b46d771c7c840168fdfe46d.mesh"
+path="res://.godot/imported/pillar-stone.obj-78c949a6bd17b43c3dfadcef1dcf941a.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pillar-stone.obj-4d66eb209b46d771c7c840168fdfe46d.mesh"]
+files=["res://.godot/imported/pillar-stone.obj-78c949a6bd17b43c3dfadcef1dcf941a.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/pillar-stone.obj"
-dest_files=["res://.godot/imported/pillar-stone.obj-4d66eb209b46d771c7c840168fdfe46d.mesh", "res://.godot/imported/pillar-stone.obj-4d66eb209b46d771c7c840168fdfe46d.mesh"]
+dest_files=["res://.godot/imported/pillar-stone.obj-78c949a6bd17b43c3dfadcef1dcf941a.mesh", "res://.godot/imported/pillar-stone.obj-78c949a6bd17b43c3dfadcef1dcf941a.mesh"]
 
 [params]
 

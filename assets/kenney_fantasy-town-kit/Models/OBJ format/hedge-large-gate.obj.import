@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://4cdr7n1v32hh"
-path="res://.godot/imported/hedge-large-gate.obj-8ba0ffe986c20dae6ff53aca444cc65e.mesh"
+path="res://.godot/imported/hedge-large-gate.obj-14b6f801c7647aefe6933af284d8ff2e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/hedge-large-gate.obj-8ba0ffe986c20dae6ff53aca444cc65e.mesh"]
+files=["res://.godot/imported/hedge-large-gate.obj-14b6f801c7647aefe6933af284d8ff2e.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/hedge-large-gate.obj"
-dest_files=["res://.godot/imported/hedge-large-gate.obj-8ba0ffe986c20dae6ff53aca444cc65e.mesh", "res://.godot/imported/hedge-large-gate.obj-8ba0ffe986c20dae6ff53aca444cc65e.mesh"]
+dest_files=["res://.godot/imported/hedge-large-gate.obj-14b6f801c7647aefe6933af284d8ff2e.mesh", "res://.godot/imported/hedge-large-gate.obj-14b6f801c7647aefe6933af284d8ff2e.mesh"]
 
 [params]
 

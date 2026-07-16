@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dr87bb66spii3"
-path="res://.godot/imported/template-wall-stairs.glb-e5bf585362098d6e2ec9b692b061175d.scn"
+path="res://.godot/imported/template-wall-stairs.glb-77db8494cb93841ef7963384e1cf0caa.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/template-wall-stairs.glb"
-dest_files=["res://.godot/imported/template-wall-stairs.glb-e5bf585362098d6e2ec9b692b061175d.scn"]
+dest_files=["res://.godot/imported/template-wall-stairs.glb-77db8494cb93841ef7963384e1cf0caa.scn"]
 
 [params]
 

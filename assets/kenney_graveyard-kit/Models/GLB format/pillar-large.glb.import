@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cjqd2ma3hrtjn"
-path="res://.godot/imported/pillar-large.glb-f6ee5caed4e3d18500c452b6beadc73c.scn"
+path="res://.godot/imported/pillar-large.glb-d5cbed90f8fd9a33b0c0327bd62d5269.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/pillar-large.glb"
-dest_files=["res://.godot/imported/pillar-large.glb-f6ee5caed4e3d18500c452b6beadc73c.scn"]
+dest_files=["res://.godot/imported/pillar-large.glb-d5cbed90f8fd9a33b0c0327bd62d5269.scn"]
 
 [params]
 

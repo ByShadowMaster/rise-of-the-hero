@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c1y4vg0i0bfj3"
-path="res://.godot/imported/lantern.glb-1ca711806aff85d872a3c068d4a5f6d7.scn"
+path="res://.godot/imported/lantern.glb-100bc9a46d5f3b3ae28774c69581ac8c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/lantern.glb"
-dest_files=["res://.godot/imported/lantern.glb-1ca711806aff85d872a3c068d4a5f6d7.scn"]
+dest_files=["res://.godot/imported/lantern.glb-100bc9a46d5f3b3ae28774c69581ac8c.scn"]
 
 [params]
 

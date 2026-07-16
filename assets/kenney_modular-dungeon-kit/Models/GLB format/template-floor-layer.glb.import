@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bwgmdhpf3qvvo"
-path="res://.godot/imported/template-floor-layer.glb-297c934c22724816cff3a560f8c5c314.scn"
+path="res://.godot/imported/template-floor-layer.glb-ff9a033034347f66f6baa3a24d53e401.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/template-floor-layer.glb"
-dest_files=["res://.godot/imported/template-floor-layer.glb-297c934c22724816cff3a560f8c5c314.scn"]
+dest_files=["res://.godot/imported/template-floor-layer.glb-ff9a033034347f66f6baa3a24d53e401.scn"]
 
 [params]
 

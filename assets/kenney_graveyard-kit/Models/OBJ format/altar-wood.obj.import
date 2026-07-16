@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c5dvxav673jpn"
-path="res://.godot/imported/altar-wood.obj-995fba069a49628014e3aeda7be69101.mesh"
+path="res://.godot/imported/altar-wood.obj-b423a4480538e0142aee7c1f6ea194e4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/altar-wood.obj-995fba069a49628014e3aeda7be69101.mesh"]
+files=["res://.godot/imported/altar-wood.obj-b423a4480538e0142aee7c1f6ea194e4.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/altar-wood.obj"
-dest_files=["res://.godot/imported/altar-wood.obj-995fba069a49628014e3aeda7be69101.mesh", "res://.godot/imported/altar-wood.obj-995fba069a49628014e3aeda7be69101.mesh"]
+dest_files=["res://.godot/imported/altar-wood.obj-b423a4480538e0142aee7c1f6ea194e4.mesh", "res://.godot/imported/altar-wood.obj-b423a4480538e0142aee7c1f6ea194e4.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://snwjlmiw8o5g"
-path="res://.godot/imported/bridge.glb-35e1bdd791f7ef9649e9a3f693c67203.scn"
+path="res://.godot/imported/bridge.glb-084306e1d63b5d74adf08573064f62a3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/bridge.glb"
-dest_files=["res://.godot/imported/bridge.glb-35e1bdd791f7ef9649e9a3f693c67203.scn"]
+dest_files=["res://.godot/imported/bridge.glb-084306e1d63b5d74adf08573064f62a3.scn"]
 
 [params]
 

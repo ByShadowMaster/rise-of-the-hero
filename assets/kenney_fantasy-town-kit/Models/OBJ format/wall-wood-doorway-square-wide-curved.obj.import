@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://0tpvxb44h2he"
-path="res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-81fa49984d80b99cac4a740915205a63.mesh"
+path="res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-de095ed6b9329288ff804d21e1c8f5de.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-81fa49984d80b99cac4a740915205a63.mesh"]
+files=["res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-de095ed6b9329288ff804d21e1c8f5de.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-doorway-square-wide-curved.obj"
-dest_files=["res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-81fa49984d80b99cac4a740915205a63.mesh", "res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-81fa49984d80b99cac4a740915205a63.mesh"]
+dest_files=["res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-de095ed6b9329288ff804d21e1c8f5de.mesh", "res://.godot/imported/wall-wood-doorway-square-wide-curved.obj-de095ed6b9329288ff804d21e1c8f5de.mesh"]
 
 [params]
 

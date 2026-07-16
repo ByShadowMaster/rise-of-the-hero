@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://1p68mnfc88x4"
-path="res://.godot/imported/roof-corner.obj-392a2f4f08230728a837cb5a4d4e1bc2.mesh"
+path="res://.godot/imported/roof-corner.obj-387014c326e32f50c328883e6290b93e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/roof-corner.obj-392a2f4f08230728a837cb5a4d4e1bc2.mesh"]
+files=["res://.godot/imported/roof-corner.obj-387014c326e32f50c328883e6290b93e.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/roof-corner.obj"
-dest_files=["res://.godot/imported/roof-corner.obj-392a2f4f08230728a837cb5a4d4e1bc2.mesh", "res://.godot/imported/roof-corner.obj-392a2f4f08230728a837cb5a4d4e1bc2.mesh"]
+dest_files=["res://.godot/imported/roof-corner.obj-387014c326e32f50c328883e6290b93e.mesh", "res://.godot/imported/roof-corner.obj-387014c326e32f50c328883e6290b93e.mesh"]
 
 [params]
 

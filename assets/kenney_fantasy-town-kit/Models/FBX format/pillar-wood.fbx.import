@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b3cis153bw2fs"
-path="res://.godot/imported/pillar-wood.fbx-a2085b9cd2b41de1209248150a021b82.scn"
+path="res://.godot/imported/pillar-wood.fbx-fc3014f6ec7df359ea2bf16daf3063d6.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/pillar-wood.fbx"
-dest_files=["res://.godot/imported/pillar-wood.fbx-a2085b9cd2b41de1209248150a021b82.scn"]
+dest_files=["res://.godot/imported/pillar-wood.fbx-fc3014f6ec7df359ea2bf16daf3063d6.scn"]
 
 [params]
 

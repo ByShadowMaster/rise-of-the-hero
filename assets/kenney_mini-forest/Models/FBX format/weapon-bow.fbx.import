@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bf4mejidv0u84"
-path="res://.godot/imported/weapon-bow.fbx-2589341a80b80fef4d4af3b58986b874.scn"
+path="res://.godot/imported/weapon-bow.fbx-571bb057d4f700ca888afe3a131a0531.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/weapon-bow.fbx"
-dest_files=["res://.godot/imported/weapon-bow.fbx-2589341a80b80fef4d4af3b58986b874.scn"]
+dest_files=["res://.godot/imported/weapon-bow.fbx-571bb057d4f700ca888afe3a131a0531.scn"]
 
 [params]
 

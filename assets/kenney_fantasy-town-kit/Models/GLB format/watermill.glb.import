@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bgtqi0j72paul"
-path="res://.godot/imported/watermill.glb-40a33fa9976c78e3382ff22c3d9946be.scn"
+path="res://.godot/imported/watermill.glb-74f2d248c67d71bbd37d12a4e768de8a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/watermill.glb"
-dest_files=["res://.godot/imported/watermill.glb-40a33fa9976c78e3382ff22c3d9946be.scn"]
+dest_files=["res://.godot/imported/watermill.glb-74f2d248c67d71bbd37d12a4e768de8a.scn"]
 
 [params]
 

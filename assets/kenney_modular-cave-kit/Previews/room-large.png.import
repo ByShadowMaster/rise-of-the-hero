@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ds821phfaswwy"
-path="res://.godot/imported/room-large.png-082c7f0f106be10afde976d29493b9e5.ctex"
+path="res://.godot/imported/room-large.png-18e5ba8482f71979e49d73dba49b5ef1.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Previews/room-large.png"
-dest_files=["res://.godot/imported/room-large.png-082c7f0f106be10afde976d29493b9e5.ctex"]
+dest_files=["res://.godot/imported/room-large.png-18e5ba8482f71979e49d73dba49b5ef1.ctex"]
 
 [params]
 

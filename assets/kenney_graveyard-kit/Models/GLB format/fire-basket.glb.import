@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b2ycp1infr7iy"
-path="res://.godot/imported/fire-basket.glb-67b1790fbe01c700ae6e1dd4a7de4bb6.scn"
+path="res://.godot/imported/fire-basket.glb-c02ed1a699f4be937c0b3342ff334c48.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/fire-basket.glb"
-dest_files=["res://.godot/imported/fire-basket.glb-67b1790fbe01c700ae6e1dd4a7de4bb6.scn"]
+dest_files=["res://.godot/imported/fire-basket.glb-c02ed1a699f4be937c0b3342ff334c48.scn"]
 
 [params]
 

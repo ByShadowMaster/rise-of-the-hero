@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dq1aq6kh2f268"
-path="res://.godot/imported/pumpkin.glb-672eb166b1f23e1c642613e480c671ff.scn"
+path="res://.godot/imported/pumpkin.glb-5edfa5356b7fb410498196833b6822cd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/pumpkin.glb"
-dest_files=["res://.godot/imported/pumpkin.glb-672eb166b1f23e1c642613e480c671ff.scn"]
+dest_files=["res://.godot/imported/pumpkin.glb-5edfa5356b7fb410498196833b6822cd.scn"]
 
 [params]
 

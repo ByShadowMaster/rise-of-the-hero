@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://eqqrevlcbwst"
-path="res://.godot/imported/animal-deer.obj-658367252d333c3211e19c98b4111cf3.mesh"
+path="res://.godot/imported/animal-deer.obj-e0f75fdc3f9d4f7231eeea7294b6f826.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-deer.obj-658367252d333c3211e19c98b4111cf3.mesh"]
+files=["res://.godot/imported/animal-deer.obj-e0f75fdc3f9d4f7231eeea7294b6f826.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-deer.obj"
-dest_files=["res://.godot/imported/animal-deer.obj-658367252d333c3211e19c98b4111cf3.mesh", "res://.godot/imported/animal-deer.obj-658367252d333c3211e19c98b4111cf3.mesh"]
+dest_files=["res://.godot/imported/animal-deer.obj-e0f75fdc3f9d4f7231eeea7294b6f826.mesh", "res://.godot/imported/animal-deer.obj-e0f75fdc3f9d4f7231eeea7294b6f826.mesh"]
 
 [params]
 

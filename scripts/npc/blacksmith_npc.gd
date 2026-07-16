@@ -52,7 +52,14 @@ func _setup_default_upgrades() -> void:
 		if iron != null:
 			InventoryManager.register_item(iron)
 	if rusty != null and iron != null:
-		service.register_upgrade(&"rusty_sword", iron, 50)
+		service.register_upgrade(&"rusty_sword", iron, 80)
+	var steel: WeaponData = InventoryManager.get_item(&"steel_sword") as WeaponData
+	if steel == null:
+		steel = load("res://data/items/steel_sword.tres") as WeaponData
+		if steel != null:
+			InventoryManager.register_item(steel)
+	if iron != null and steel != null:
+		service.register_upgrade(&"iron_sword", steel, 200)
 
 
 func _request_blacksmith() -> void:

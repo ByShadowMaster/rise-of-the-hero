@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b80gfv448qoyy"
-path="res://.godot/imported/character-ghost.obj-b038a60031b3c0344d06d81679b13c1d.mesh"
+path="res://.godot/imported/character-ghost.obj-dc4a5f31933444826c27548d2f4e2374.mesh"
 
 [deps]
 
-files=["res://.godot/imported/character-ghost.obj-b038a60031b3c0344d06d81679b13c1d.mesh"]
+files=["res://.godot/imported/character-ghost.obj-dc4a5f31933444826c27548d2f4e2374.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/character-ghost.obj"
-dest_files=["res://.godot/imported/character-ghost.obj-b038a60031b3c0344d06d81679b13c1d.mesh", "res://.godot/imported/character-ghost.obj-b038a60031b3c0344d06d81679b13c1d.mesh"]
+dest_files=["res://.godot/imported/character-ghost.obj-dc4a5f31933444826c27548d2f4e2374.mesh", "res://.godot/imported/character-ghost.obj-dc4a5f31933444826c27548d2f4e2374.mesh"]
 
 [params]
 

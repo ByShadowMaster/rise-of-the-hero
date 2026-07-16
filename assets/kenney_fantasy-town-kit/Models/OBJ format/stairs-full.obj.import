@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://fp5m0p2exw4y"
-path="res://.godot/imported/stairs-full.obj-47025df88e8a1f7d03cf5db063c20adb.mesh"
+path="res://.godot/imported/stairs-full.obj-9af2f2f10bc0815108cf81e5730a9341.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs-full.obj-47025df88e8a1f7d03cf5db063c20adb.mesh"]
+files=["res://.godot/imported/stairs-full.obj-9af2f2f10bc0815108cf81e5730a9341.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stairs-full.obj"
-dest_files=["res://.godot/imported/stairs-full.obj-47025df88e8a1f7d03cf5db063c20adb.mesh", "res://.godot/imported/stairs-full.obj-47025df88e8a1f7d03cf5db063c20adb.mesh"]
+dest_files=["res://.godot/imported/stairs-full.obj-9af2f2f10bc0815108cf81e5730a9341.mesh", "res://.godot/imported/stairs-full.obj-9af2f2f10bc0815108cf81e5730a9341.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c32c88awkcjjb"
-path="res://.godot/imported/room-corner.glb-083fbc710edac0ff243411c714ad18d4.scn"
+path="res://.godot/imported/room-corner.glb-60dff087c8265f8327ca3ceb056856e4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/room-corner.glb"
-dest_files=["res://.godot/imported/room-corner.glb-083fbc710edac0ff243411c714ad18d4.scn"]
+dest_files=["res://.godot/imported/room-corner.glb-60dff087c8265f8327ca3ceb056856e4.scn"]
 
 [params]
 

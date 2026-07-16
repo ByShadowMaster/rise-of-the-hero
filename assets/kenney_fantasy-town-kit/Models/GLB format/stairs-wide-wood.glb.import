@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dus0on8kxj7vt"
-path="res://.godot/imported/stairs-wide-wood.glb-175c464423feb3642626af612881b0a7.scn"
+path="res://.godot/imported/stairs-wide-wood.glb-aa26b44a67be152d7c11bc0595c85c2c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/stairs-wide-wood.glb"
-dest_files=["res://.godot/imported/stairs-wide-wood.glb-175c464423feb3642626af612881b0a7.scn"]
+dest_files=["res://.godot/imported/stairs-wide-wood.glb-aa26b44a67be152d7c11bc0595c85c2c.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bwbe1kulx32xe"
-path="res://.godot/imported/stairs-wood.fbx-ee1e1d889bef132fcb6dd253e5dac151.scn"
+path="res://.godot/imported/stairs-wood.fbx-76c200a86ad82a2d1fa0546b3204f9dc.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/stairs-wood.fbx"
-dest_files=["res://.godot/imported/stairs-wood.fbx-ee1e1d889bef132fcb6dd253e5dac151.scn"]
+dest_files=["res://.godot/imported/stairs-wood.fbx-76c200a86ad82a2d1fa0546b3204f9dc.scn"]
 
 [params]
 

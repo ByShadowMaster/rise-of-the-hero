@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://80q3cf4e88uy"
-path="res://.godot/imported/corridor-transition.fbx-800e5061f19a6e96e90f39828d82bdfa.scn"
+path="res://.godot/imported/corridor-transition.fbx-d95499cf02c9a9bed26527b6a667e2a9.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/corridor-transition.fbx"
-dest_files=["res://.godot/imported/corridor-transition.fbx-800e5061f19a6e96e90f39828d82bdfa.scn"]
+dest_files=["res://.godot/imported/corridor-transition.fbx-d95499cf02c9a9bed26527b6a667e2a9.scn"]
 
 [params]
 

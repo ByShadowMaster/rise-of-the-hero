@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dvkv0ealp7d2v"
-path="res://.godot/imported/cart-high.glb-1920e1398121d3e8b95ae7648460431d.scn"
+path="res://.godot/imported/cart-high.glb-9633ecf09f2f0c5d7a6d1ad747d5ad43.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/cart-high.glb"
-dest_files=["res://.godot/imported/cart-high.glb-1920e1398121d3e8b95ae7648460431d.scn"]
+dest_files=["res://.godot/imported/cart-high.glb-9633ecf09f2f0c5d7a6d1ad747d5ad43.scn"]
 
 [params]
 

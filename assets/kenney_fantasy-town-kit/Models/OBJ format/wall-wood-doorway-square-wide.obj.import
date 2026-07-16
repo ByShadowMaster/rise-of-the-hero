@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://crfupb0r4ofdy"
-path="res://.godot/imported/wall-wood-doorway-square-wide.obj-6f17aaa0496f854fdff499ba6395d773.mesh"
+path="res://.godot/imported/wall-wood-doorway-square-wide.obj-27795ad7c57c08696daba6019530df5b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-doorway-square-wide.obj-6f17aaa0496f854fdff499ba6395d773.mesh"]
+files=["res://.godot/imported/wall-wood-doorway-square-wide.obj-27795ad7c57c08696daba6019530df5b.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-doorway-square-wide.obj"
-dest_files=["res://.godot/imported/wall-wood-doorway-square-wide.obj-6f17aaa0496f854fdff499ba6395d773.mesh", "res://.godot/imported/wall-wood-doorway-square-wide.obj-6f17aaa0496f854fdff499ba6395d773.mesh"]
+dest_files=["res://.godot/imported/wall-wood-doorway-square-wide.obj-27795ad7c57c08696daba6019530df5b.mesh", "res://.godot/imported/wall-wood-doorway-square-wide.obj-27795ad7c57c08696daba6019530df5b.mesh"]
 
 [params]
 

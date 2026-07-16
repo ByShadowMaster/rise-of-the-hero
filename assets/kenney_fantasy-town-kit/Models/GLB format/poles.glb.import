@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://kxiqbilpyl5p"
-path="res://.godot/imported/poles.glb-dfc80f0a9d0ea9fc8a218b7a0f76f51f.scn"
+path="res://.godot/imported/poles.glb-3dca3af10e6d806430438a3e368745e8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/poles.glb"
-dest_files=["res://.godot/imported/poles.glb-dfc80f0a9d0ea9fc8a218b7a0f76f51f.scn"]
+dest_files=["res://.godot/imported/poles.glb-3dca3af10e6d806430438a3e368745e8.scn"]
 
 [params]
 

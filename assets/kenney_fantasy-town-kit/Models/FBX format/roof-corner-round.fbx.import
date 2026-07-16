@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b2fgvsbakukov"
-path="res://.godot/imported/roof-corner-round.fbx-06039b9b01c7f487378a1465fc432cad.scn"
+path="res://.godot/imported/roof-corner-round.fbx-c4cd744c150ed7198e6fca80b43ecbd8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/roof-corner-round.fbx"
-dest_files=["res://.godot/imported/roof-corner-round.fbx-06039b9b01c7f487378a1465fc432cad.scn"]
+dest_files=["res://.godot/imported/roof-corner-round.fbx-c4cd744c150ed7198e6fca80b43ecbd8.scn"]
 
 [params]
 

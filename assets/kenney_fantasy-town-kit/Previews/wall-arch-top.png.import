@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dec4fs5342b6m"
-path="res://.godot/imported/wall-arch-top.png-148ebe5ebb385590b6b4058789fc2364.ctex"
+path="res://.godot/imported/wall-arch-top.png-93450c66015a346170e8d80062602613.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-arch-top.png"
-dest_files=["res://.godot/imported/wall-arch-top.png-148ebe5ebb385590b6b4058789fc2364.ctex"]
+dest_files=["res://.godot/imported/wall-arch-top.png-93450c66015a346170e8d80062602613.ctex"]
 
 [params]
 

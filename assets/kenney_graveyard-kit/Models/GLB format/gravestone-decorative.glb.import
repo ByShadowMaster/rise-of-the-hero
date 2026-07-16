@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bimlxt0h2057e"
-path="res://.godot/imported/gravestone-decorative.glb-6e1b37830f3c7dac63481e45b8ab9054.scn"
+path="res://.godot/imported/gravestone-decorative.glb-c439d912e388e1f5b252698fb9f33eae.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/gravestone-decorative.glb"
-dest_files=["res://.godot/imported/gravestone-decorative.glb-6e1b37830f3c7dac63481e45b8ab9054.scn"]
+dest_files=["res://.godot/imported/gravestone-decorative.glb-c439d912e388e1f5b252698fb9f33eae.scn"]
 
 [params]
 

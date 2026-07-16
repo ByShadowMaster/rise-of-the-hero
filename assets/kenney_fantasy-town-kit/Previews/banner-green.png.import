@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b1fg3i553papw"
-path="res://.godot/imported/banner-green.png-32cfc84f028540be5a76857666f79540.ctex"
+path="res://.godot/imported/banner-green.png-22304f6fe3069af4850bcf4ebd0fbdc5.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/banner-green.png"
-dest_files=["res://.godot/imported/banner-green.png-32cfc84f028540be5a76857666f79540.ctex"]
+dest_files=["res://.godot/imported/banner-green.png-22304f6fe3069af4850bcf4ebd0fbdc5.ctex"]
 
 [params]
 

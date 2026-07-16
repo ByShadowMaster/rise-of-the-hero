@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bfby8pyw71jet"
-path="res://.godot/imported/animal-beaver.obj-35e5fece74ae0a139151e426ac29453a.mesh"
+path="res://.godot/imported/animal-beaver.obj-2dbe4047c49295cf47781c7989ff70a7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-beaver.obj-35e5fece74ae0a139151e426ac29453a.mesh"]
+files=["res://.godot/imported/animal-beaver.obj-2dbe4047c49295cf47781c7989ff70a7.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-beaver.obj"
-dest_files=["res://.godot/imported/animal-beaver.obj-35e5fece74ae0a139151e426ac29453a.mesh", "res://.godot/imported/animal-beaver.obj-35e5fece74ae0a139151e426ac29453a.mesh"]
+dest_files=["res://.godot/imported/animal-beaver.obj-2dbe4047c49295cf47781c7989ff70a7.mesh", "res://.godot/imported/animal-beaver.obj-2dbe4047c49295cf47781c7989ff70a7.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://0rir2aynmb5m"
-path="res://.godot/imported/wall-wood-curved.obj-b82509bd170d5a88fc6e3028016b4b55.mesh"
+path="res://.godot/imported/wall-wood-curved.obj-df0a0e396e2e38d9ffa5a524079174d6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-curved.obj-b82509bd170d5a88fc6e3028016b4b55.mesh"]
+files=["res://.godot/imported/wall-wood-curved.obj-df0a0e396e2e38d9ffa5a524079174d6.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-curved.obj"
-dest_files=["res://.godot/imported/wall-wood-curved.obj-b82509bd170d5a88fc6e3028016b4b55.mesh", "res://.godot/imported/wall-wood-curved.obj-b82509bd170d5a88fc6e3028016b4b55.mesh"]
+dest_files=["res://.godot/imported/wall-wood-curved.obj-df0a0e396e2e38d9ffa5a524079174d6.mesh", "res://.godot/imported/wall-wood-curved.obj-df0a0e396e2e38d9ffa5a524079174d6.mesh"]
 
 [params]
 

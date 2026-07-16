@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c7pajmh4qgkw0"
-path="res://.godot/imported/fence-curved.obj-f75f5be8ba1d86d53e3f6009beea120a.mesh"
+path="res://.godot/imported/fence-curved.obj-c7d2e2b454ac86c27d38950be32728ac.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fence-curved.obj-f75f5be8ba1d86d53e3f6009beea120a.mesh"]
+files=["res://.godot/imported/fence-curved.obj-c7d2e2b454ac86c27d38950be32728ac.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/fence-curved.obj"
-dest_files=["res://.godot/imported/fence-curved.obj-f75f5be8ba1d86d53e3f6009beea120a.mesh", "res://.godot/imported/fence-curved.obj-f75f5be8ba1d86d53e3f6009beea120a.mesh"]
+dest_files=["res://.godot/imported/fence-curved.obj-c7d2e2b454ac86c27d38950be32728ac.mesh", "res://.godot/imported/fence-curved.obj-c7d2e2b454ac86c27d38950be32728ac.mesh"]
 
 [params]
 

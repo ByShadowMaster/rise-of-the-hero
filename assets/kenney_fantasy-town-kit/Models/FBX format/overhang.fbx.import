@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b86t3pdrrj4f6"
-path="res://.godot/imported/overhang.fbx-39bedca80990fea4c2714d40f3f4435a.scn"
+path="res://.godot/imported/overhang.fbx-7ec38e8430e8ea965adae6bf81a7b84a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/overhang.fbx"
-dest_files=["res://.godot/imported/overhang.fbx-39bedca80990fea4c2714d40f3f4435a.scn"]
+dest_files=["res://.godot/imported/overhang.fbx-7ec38e8430e8ea965adae6bf81a7b84a.scn"]
 
 [params]
 

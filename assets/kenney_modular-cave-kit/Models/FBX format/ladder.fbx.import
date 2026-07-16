@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bnj2886q3qdhx"
-path="res://.godot/imported/ladder.fbx-0d5d49617765c126a91154c912746546.scn"
+path="res://.godot/imported/ladder.fbx-8a4665559f93d14fb461728965f4a584.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/ladder.fbx"
-dest_files=["res://.godot/imported/ladder.fbx-0d5d49617765c126a91154c912746546.scn"]
+dest_files=["res://.godot/imported/ladder.fbx-8a4665559f93d14fb461728965f4a584.scn"]
 
 [params]
 

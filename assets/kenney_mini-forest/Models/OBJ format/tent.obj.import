@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dafgft26intcl"
-path="res://.godot/imported/tent.obj-b5d2ddd8c54520cdf632f19927b9ecbb.mesh"
+path="res://.godot/imported/tent.obj-f433c9a7cf8a01f0d5dfdc411a1845f6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tent.obj-b5d2ddd8c54520cdf632f19927b9ecbb.mesh"]
+files=["res://.godot/imported/tent.obj-f433c9a7cf8a01f0d5dfdc411a1845f6.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/tent.obj"
-dest_files=["res://.godot/imported/tent.obj-b5d2ddd8c54520cdf632f19927b9ecbb.mesh", "res://.godot/imported/tent.obj-b5d2ddd8c54520cdf632f19927b9ecbb.mesh"]
+dest_files=["res://.godot/imported/tent.obj-f433c9a7cf8a01f0d5dfdc411a1845f6.mesh", "res://.godot/imported/tent.obj-f433c9a7cf8a01f0d5dfdc411a1845f6.mesh"]
 
 [params]
 

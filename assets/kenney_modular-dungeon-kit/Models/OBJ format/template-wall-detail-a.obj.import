@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cmi43n6yksivf"
-path="res://.godot/imported/template-wall-detail-a.obj-54fbc14878cac5986c60cbad8adc903e.mesh"
+path="res://.godot/imported/template-wall-detail-a.obj-860e34e82b0d4058a862c289132e7d79.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-wall-detail-a.obj-54fbc14878cac5986c60cbad8adc903e.mesh"]
+files=["res://.godot/imported/template-wall-detail-a.obj-860e34e82b0d4058a862c289132e7d79.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/template-wall-detail-a.obj"
-dest_files=["res://.godot/imported/template-wall-detail-a.obj-54fbc14878cac5986c60cbad8adc903e.mesh", "res://.godot/imported/template-wall-detail-a.obj-54fbc14878cac5986c60cbad8adc903e.mesh"]
+dest_files=["res://.godot/imported/template-wall-detail-a.obj-860e34e82b0d4058a862c289132e7d79.mesh", "res://.godot/imported/template-wall-detail-a.obj-860e34e82b0d4058a862c289132e7d79.mesh"]
 
 [params]
 

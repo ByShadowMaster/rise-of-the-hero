@@ -48,7 +48,7 @@ func start_new_game() -> void:
 	WorldEventManager.clear_active_events()
 	WorldEventManager.set_enabled(true)
 	_give_starter_kit()
-	get_tree().change_scene_to_file(GAME_SCENE)
+	LoadingManager.load_game_world(&"village")
 
 
 func _give_starter_kit() -> void:
@@ -86,11 +86,10 @@ func _give_starter_kit() -> void:
 		InventoryManager.add_item(potion, 2)
 		InventoryManager.assign_item_to_hotbar(potion, 0)
 	# Starter crafting materials so forge/alchemy are usable immediately.
-	_add_starter_material(&"wood", 8)
-	_add_starter_material(&"stone", 6)
-	_add_starter_material(&"iron_ore", 5)
-	_add_starter_material(&"wolf_fang", 1)
-	_add_starter_material(&"spider_venom", 2)
+	_add_starter_material(&"wood", 4)
+	_add_starter_material(&"stone", 3)
+	_add_starter_material(&"iron_ore", 2)
+	_add_starter_material(&"slime_gel", 2)
 
 
 func _add_starter_material(item_id: StringName, quantity: int) -> void:
@@ -108,17 +107,25 @@ func return_to_main_menu() -> void:
 	WorldEventManager.set_enabled(false)
 	WorldEventManager.clear_active_events()
 	get_tree().paused = false
-	get_tree().change_scene_to_file(MAIN_MENU_SCENE)
+	LoadingManager.load_main_menu()
 
 
-## Death penalty: keep inventory, lose 10% gold, revive at 50% HP in village.
+## Death penalty: keep inventory, lose 15% gold, revive at 50% HP in village.
+const DEATH_GOLD_PENALTY_RATIO: float = 0.15
+
+
+func preview_death_gold_loss() -> int:
+	return int(floor(float(InventoryManager.gold) * DEATH_GOLD_PENALTY_RATIO))
+
+
+## Death penalty: keep inventory, lose gold, revive at 50% HP in village.
 func respawn_in_village() -> void:
 	if current_state != GameState.GAME_OVER:
 		return
 	var player := _get_player()
 	if player == null:
 		return
-	var gold_lost: int = int(floor(float(InventoryManager.gold) * 0.1))
+	var gold_lost: int = preview_death_gold_loss()
 	if gold_lost > 0:
 		InventoryManager.spend_gold(gold_lost)
 	var spawn_position := _find_village_spawn_position()
@@ -194,7 +201,7 @@ func change_area(area_id: StringName, scene_path: String) -> void:
 		return
 	current_area_id = area_id
 	EventBus.area_entered.emit(area_id)
-	get_tree().change_scene_to_file(scene_path)
+	LoadingManager.load_scene(scene_path, area_id)
 
 
 func unlock_area(area_id: StringName) -> void:

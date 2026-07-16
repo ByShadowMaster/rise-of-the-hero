@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://6sxl2rp2g1xp"
-path="res://.godot/imported/character-keeper.glb-dfae920955b4a1c9d56d444f995c15b8.scn"
+path="res://.godot/imported/character-keeper.glb-7a52cf849e542c1727405826d53a3f01.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/character-keeper.glb"
-dest_files=["res://.godot/imported/character-keeper.glb-dfae920955b4a1c9d56d444f995c15b8.scn"]
+dest_files=["res://.godot/imported/character-keeper.glb-7a52cf849e542c1727405826d53a3f01.scn"]
 
 [params]
 

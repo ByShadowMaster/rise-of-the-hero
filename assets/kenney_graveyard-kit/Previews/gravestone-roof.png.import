@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b40cxkphcnmqu"
-path="res://.godot/imported/gravestone-roof.png-64dc24ab27db54329321c5715ab648d9.ctex"
+path="res://.godot/imported/gravestone-roof.png-f29ade6328538ad13ca7951a72a96457.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/gravestone-roof.png"
-dest_files=["res://.godot/imported/gravestone-roof.png-64dc24ab27db54329321c5715ab648d9.ctex"]
+dest_files=["res://.godot/imported/gravestone-roof.png-f29ade6328538ad13ca7951a72a96457.ctex"]
 
 [params]
 

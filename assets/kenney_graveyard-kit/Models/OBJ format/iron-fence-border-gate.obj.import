@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dnd6m6tp0w6vv"
-path="res://.godot/imported/iron-fence-border-gate.obj-dd91e2a8407f0244a88ce66651d019eb.mesh"
+path="res://.godot/imported/iron-fence-border-gate.obj-f34bdf251d8316060047fd1a027db134.mesh"
 
 [deps]
 
-files=["res://.godot/imported/iron-fence-border-gate.obj-dd91e2a8407f0244a88ce66651d019eb.mesh"]
+files=["res://.godot/imported/iron-fence-border-gate.obj-f34bdf251d8316060047fd1a027db134.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/iron-fence-border-gate.obj"
-dest_files=["res://.godot/imported/iron-fence-border-gate.obj-dd91e2a8407f0244a88ce66651d019eb.mesh", "res://.godot/imported/iron-fence-border-gate.obj-dd91e2a8407f0244a88ce66651d019eb.mesh"]
+dest_files=["res://.godot/imported/iron-fence-border-gate.obj-f34bdf251d8316060047fd1a027db134.mesh", "res://.godot/imported/iron-fence-border-gate.obj-f34bdf251d8316060047fd1a027db134.mesh"]
 
 [params]
 

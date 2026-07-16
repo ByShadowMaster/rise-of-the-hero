@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bx30elc48845l"
-path="res://.godot/imported/wall-half.fbx-cf74494535ea36b499675537898fc3fe.scn"
+path="res://.godot/imported/wall-half.fbx-1df46fc113b4378434ab7c931dc03ab4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-half.fbx"
-dest_files=["res://.godot/imported/wall-half.fbx-cf74494535ea36b499675537898fc3fe.scn"]
+dest_files=["res://.godot/imported/wall-half.fbx-1df46fc113b4378434ab7c931dc03ab4.scn"]
 
 [params]
 

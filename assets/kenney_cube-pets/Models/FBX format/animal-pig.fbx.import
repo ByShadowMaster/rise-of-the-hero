@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://be80knclbxl1a"
-path="res://.godot/imported/animal-pig.fbx-d94f9f57110aa5dce1e24e108eea95b6.scn"
+path="res://.godot/imported/animal-pig.fbx-424e753c5001dc19b5c061614ab6403d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-pig.fbx"
-dest_files=["res://.godot/imported/animal-pig.fbx-d94f9f57110aa5dce1e24e108eea95b6.scn"]
+dest_files=["res://.godot/imported/animal-pig.fbx-424e753c5001dc19b5c061614ab6403d.scn"]
 
 [params]
 

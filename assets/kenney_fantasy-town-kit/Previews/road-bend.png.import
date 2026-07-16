@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bubtpuyem65dw"
-path="res://.godot/imported/road-bend.png-ba93da8d726df5c3c1a37bc03377b483.ctex"
+path="res://.godot/imported/road-bend.png-e20c513c0c44de5ced20f4f9069358f6.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/road-bend.png"
-dest_files=["res://.godot/imported/road-bend.png-ba93da8d726df5c3c1a37bc03377b483.ctex"]
+dest_files=["res://.godot/imported/road-bend.png-e20c513c0c44de5ced20f4f9069358f6.ctex"]
 
 [params]
 

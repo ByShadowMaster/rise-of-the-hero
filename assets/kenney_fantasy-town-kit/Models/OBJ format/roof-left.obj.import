@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://236webg4k4e6"
-path="res://.godot/imported/roof-left.obj-9f3b6864d6c123605bfe778f8dfd4ef5.mesh"
+path="res://.godot/imported/roof-left.obj-1210a859fca208cdf76a3e25d5bb3f0e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/roof-left.obj-9f3b6864d6c123605bfe778f8dfd4ef5.mesh"]
+files=["res://.godot/imported/roof-left.obj-1210a859fca208cdf76a3e25d5bb3f0e.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/roof-left.obj"
-dest_files=["res://.godot/imported/roof-left.obj-9f3b6864d6c123605bfe778f8dfd4ef5.mesh", "res://.godot/imported/roof-left.obj-9f3b6864d6c123605bfe778f8dfd4ef5.mesh"]
+dest_files=["res://.godot/imported/roof-left.obj-1210a859fca208cdf76a3e25d5bb3f0e.mesh", "res://.godot/imported/roof-left.obj-1210a859fca208cdf76a3e25d5bb3f0e.mesh"]
 
 [params]
 

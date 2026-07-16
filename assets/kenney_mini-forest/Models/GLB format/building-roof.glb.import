@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bj50cyrgy6xg7"
-path="res://.godot/imported/building-roof.glb-998a41dc9a7acd8f25bc51f07da4578e.scn"
+path="res://.godot/imported/building-roof.glb-5096950682ac8d10b355c323f4b3c4fd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/building-roof.glb"
-dest_files=["res://.godot/imported/building-roof.glb-998a41dc9a7acd8f25bc51f07da4578e.scn"]
+dest_files=["res://.godot/imported/building-roof.glb-5096950682ac8d10b355c323f4b3c4fd.scn"]
 
 [params]
 

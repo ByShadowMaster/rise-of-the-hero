@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bkisuoobvwy7e"
-path="res://.godot/imported/template-wall-detail-a.glb-3de2346f18271158dbf9831853023593.scn"
+path="res://.godot/imported/template-wall-detail-a.glb-b9fb6ce53461b09e202a35d1116a7930.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/template-wall-detail-a.glb"
-dest_files=["res://.godot/imported/template-wall-detail-a.glb-3de2346f18271158dbf9831853023593.scn"]
+dest_files=["res://.godot/imported/template-wall-detail-a.glb-b9fb6ce53461b09e202a35d1116a7930.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bntrr0qtt1eng"
-path="res://.godot/imported/fence-damaged.obj-31f540440761853699595ed72fd30251.mesh"
+path="res://.godot/imported/fence-damaged.obj-c99211837cd855c3d5d954b0392497ba.mesh"
 
 [deps]
 
-files=["res://.godot/imported/fence-damaged.obj-31f540440761853699595ed72fd30251.mesh"]
+files=["res://.godot/imported/fence-damaged.obj-c99211837cd855c3d5d954b0392497ba.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/fence-damaged.obj"
-dest_files=["res://.godot/imported/fence-damaged.obj-31f540440761853699595ed72fd30251.mesh", "res://.godot/imported/fence-damaged.obj-31f540440761853699595ed72fd30251.mesh"]
+dest_files=["res://.godot/imported/fence-damaged.obj-c99211837cd855c3d5d954b0392497ba.mesh", "res://.godot/imported/fence-damaged.obj-c99211837cd855c3d5d954b0392497ba.mesh"]
 
 [params]
 

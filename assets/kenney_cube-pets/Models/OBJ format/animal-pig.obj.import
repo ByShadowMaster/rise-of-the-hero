@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dog5dkwh24yn"
-path="res://.godot/imported/animal-pig.obj-0b52549033e8da5d5275decf693b3f93.mesh"
+path="res://.godot/imported/animal-pig.obj-2a1e0e375e5c0dc28f5fa74c323a8de0.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-pig.obj-0b52549033e8da5d5275decf693b3f93.mesh"]
+files=["res://.godot/imported/animal-pig.obj-2a1e0e375e5c0dc28f5fa74c323a8de0.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-pig.obj"
-dest_files=["res://.godot/imported/animal-pig.obj-0b52549033e8da5d5275decf693b3f93.mesh", "res://.godot/imported/animal-pig.obj-0b52549033e8da5d5275decf693b3f93.mesh"]
+dest_files=["res://.godot/imported/animal-pig.obj-2a1e0e375e5c0dc28f5fa74c323a8de0.mesh", "res://.godot/imported/animal-pig.obj-2a1e0e375e5c0dc28f5fa74c323a8de0.mesh"]
 
 [params]
 

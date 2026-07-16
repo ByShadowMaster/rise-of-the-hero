@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bik8rtacmy7wp"
-path="res://.godot/imported/room-corner.fbx-e04881ed056cf1e3137d000d9315261b.scn"
+path="res://.godot/imported/room-corner.fbx-aa9a8fbf6f1a0eaa29df4a3f18978f4c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/room-corner.fbx"
-dest_files=["res://.godot/imported/room-corner.fbx-e04881ed056cf1e3137d000d9315261b.scn"]
+dest_files=["res://.godot/imported/room-corner.fbx-aa9a8fbf6f1a0eaa29df4a3f18978f4c.scn"]
 
 [params]
 

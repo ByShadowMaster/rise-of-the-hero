@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b3n3r2oiffd52"
-path="res://.godot/imported/animal-lion.obj-d704be6ccddec802e5e47dd2da838b61.mesh"
+path="res://.godot/imported/animal-lion.obj-1a5cd79f4addcf7806b12b439d3b28d0.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-lion.obj-d704be6ccddec802e5e47dd2da838b61.mesh"]
+files=["res://.godot/imported/animal-lion.obj-1a5cd79f4addcf7806b12b439d3b28d0.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-lion.obj"
-dest_files=["res://.godot/imported/animal-lion.obj-d704be6ccddec802e5e47dd2da838b61.mesh", "res://.godot/imported/animal-lion.obj-d704be6ccddec802e5e47dd2da838b61.mesh"]
+dest_files=["res://.godot/imported/animal-lion.obj-1a5cd79f4addcf7806b12b439d3b28d0.mesh", "res://.godot/imported/animal-lion.obj-1a5cd79f4addcf7806b12b439d3b28d0.mesh"]
 
 [params]
 

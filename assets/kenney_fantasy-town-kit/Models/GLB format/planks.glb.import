@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://4gjixart2qcj"
-path="res://.godot/imported/planks.glb-9469a82bce56fa8077ee145a3f95a3cf.scn"
+path="res://.godot/imported/planks.glb-8db9539b7975e236e98fb3ce11766b4e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/planks.glb"
-dest_files=["res://.godot/imported/planks.glb-9469a82bce56fa8077ee145a3f95a3cf.scn"]
+dest_files=["res://.godot/imported/planks.glb-8db9539b7975e236e98fb3ce11766b4e.scn"]
 
 [params]
 

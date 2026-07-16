@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b0evu56b3rxyf"
-path="res://.godot/imported/pine.obj-dc46e9501108805e2c859a38697bd64e.mesh"
+path="res://.godot/imported/pine.obj-9582035949f103dc49aa40de9ae58ec2.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pine.obj-dc46e9501108805e2c859a38697bd64e.mesh"]
+files=["res://.godot/imported/pine.obj-9582035949f103dc49aa40de9ae58ec2.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/pine.obj"
-dest_files=["res://.godot/imported/pine.obj-dc46e9501108805e2c859a38697bd64e.mesh", "res://.godot/imported/pine.obj-dc46e9501108805e2c859a38697bd64e.mesh"]
+dest_files=["res://.godot/imported/pine.obj-9582035949f103dc49aa40de9ae58ec2.mesh", "res://.godot/imported/pine.obj-9582035949f103dc49aa40de9ae58ec2.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dssyn5dtn2vvp"
-path="res://.godot/imported/wall-doorway-square.obj-53cceb03b6c3458d2573af5d00ea9d09.mesh"
+path="res://.godot/imported/wall-doorway-square.obj-3b5aaa8f84d83f37ae316743802c4745.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-doorway-square.obj-53cceb03b6c3458d2573af5d00ea9d09.mesh"]
+files=["res://.godot/imported/wall-doorway-square.obj-3b5aaa8f84d83f37ae316743802c4745.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-doorway-square.obj"
-dest_files=["res://.godot/imported/wall-doorway-square.obj-53cceb03b6c3458d2573af5d00ea9d09.mesh", "res://.godot/imported/wall-doorway-square.obj-53cceb03b6c3458d2573af5d00ea9d09.mesh"]
+dest_files=["res://.godot/imported/wall-doorway-square.obj-3b5aaa8f84d83f37ae316743802c4745.mesh", "res://.godot/imported/wall-doorway-square.obj-3b5aaa8f84d83f37ae316743802c4745.mesh"]
 
 [params]
 

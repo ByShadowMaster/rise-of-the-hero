@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bomhvvhcyy5q8"
-path="res://.godot/imported/weapon-bow.glb-f51e2fc0dfc784a0cb46ba81f441ad62.scn"
+path="res://.godot/imported/weapon-bow.glb-d4ce76fd0625951399fae83d9995551f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/weapon-bow.glb"
-dest_files=["res://.godot/imported/weapon-bow.glb-f51e2fc0dfc784a0cb46ba81f441ad62.scn"]
+dest_files=["res://.godot/imported/weapon-bow.glb-d4ce76fd0625951399fae83d9995551f.scn"]
 
 [params]
 

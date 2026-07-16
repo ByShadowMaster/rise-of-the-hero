@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dgvwyfr1ffnjo"
-path="res://.godot/imported/rocks-low.fbx-e47174c54a2d0054e68398b77e20993a.scn"
+path="res://.godot/imported/rocks-low.fbx-e0c979b722d0290334a5c8149ecce575.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/rocks-low.fbx"
-dest_files=["res://.godot/imported/rocks-low.fbx-e47174c54a2d0054e68398b77e20993a.scn"]
+dest_files=["res://.godot/imported/rocks-low.fbx-e0c979b722d0290334a5c8149ecce575.scn"]
 
 [params]
 

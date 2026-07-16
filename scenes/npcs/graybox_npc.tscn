@@ -1,8 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://npc_marker_001"]
+[gd_scene load_steps=6 format=3 uid="uid://npc_marker_001"]
 
 [ext_resource type="Script" path="res://scripts/npc/npc_base.gd" id="1_npc"]
 [ext_resource type="Script" path="res://scripts/components/interactable_component.gd" id="2_interact"]
 [ext_resource type="Script" path="res://scripts/art/npc_visual.gd" id="3_art"]
+[ext_resource type="Script" path="res://scripts/npc/schedule/npc_schedule_component.gd" id="4_sched"]
+[ext_resource type="Resource" path="res://data/npc/schedules/village_default.tres" id="5_sched_data"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
 radius = 0.35
@@ -38,12 +40,26 @@ surface_material_override/0 = SubResource("StandardMaterial3D_npc")
 script = ExtResource("3_art")
 
 [node name="NameLabel" type="Label3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.15, 0)
 pixel_size = 0.012
 text = "NPC"
 font_size = 48
+outline_size = 6
 billboard = 1
 horizontal_alignment = 1
+
+[node name="InteractionMarker" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+
+[node name="MarkerLabel" type="Label3D" parent="InteractionMarker"]
+pixel_size = 0.012
+text = "·"
+font_size = 64
+outline_size = 8
+billboard = 1
+horizontal_alignment = 1
+vertical_alignment = 1
+modulate = Color(0.92, 0.88, 0.55, 0.85)
 
 [node name="InteractableComponent" type="Area3D" parent="."]
 collision_layer = 0
@@ -53,3 +69,9 @@ prompt_text = "Talk"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableComponent"]
 shape = SubResource("SphereShape3D_interact")
+
+[node name="NpcSchedule" type="Node" parent="."]
+script = ExtResource("4_sched")
+enabled = true
+schedule = ExtResource("5_sched_data")
+work_offset = Vector3(3.5, 0, 1.5)

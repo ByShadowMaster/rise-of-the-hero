@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://j2j4p3sbe8tf"
-path="res://.godot/imported/iron-fence-border.fbx-271fa95bd909ad13788d9b39e317b01c.scn"
+path="res://.godot/imported/iron-fence-border.fbx-cb78569095321c7e75a7cad9ac5eb0a5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/iron-fence-border.fbx"
-dest_files=["res://.godot/imported/iron-fence-border.fbx-271fa95bd909ad13788d9b39e317b01c.scn"]
+dest_files=["res://.godot/imported/iron-fence-border.fbx-cb78569095321c7e75a7cad9ac5eb0a5.scn"]
 
 [params]
 

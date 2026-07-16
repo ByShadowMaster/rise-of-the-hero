@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b32tkxlspx1o7"
-path="res://.godot/imported/wall-broken.fbx-8862c878b8d71f07949d11237b5aa2ec.scn"
+path="res://.godot/imported/wall-broken.fbx-24c44290a6c430c8a3837da6b480ecd0.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-broken.fbx"
-dest_files=["res://.godot/imported/wall-broken.fbx-8862c878b8d71f07949d11237b5aa2ec.scn"]
+dest_files=["res://.godot/imported/wall-broken.fbx-24c44290a6c430c8a3837da6b480ecd0.scn"]
 
 [params]
 

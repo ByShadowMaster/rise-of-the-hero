@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c0e0o18pbtuei"
-path="res://.godot/imported/wall-detail-cross.glb-10d0ef881ce843f9d82b236f88b6f96d.scn"
+path="res://.godot/imported/wall-detail-cross.glb-f28f5fcb5dd4b7de01a26cfff8b25f2c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-detail-cross.glb"
-dest_files=["res://.godot/imported/wall-detail-cross.glb-10d0ef881ce843f9d82b236f88b6f96d.scn"]
+dest_files=["res://.godot/imported/wall-detail-cross.glb-f28f5fcb5dd4b7de01a26cfff8b25f2c.scn"]
 
 [params]
 

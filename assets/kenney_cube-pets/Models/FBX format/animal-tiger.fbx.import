@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dv413ust8vi4c"
-path="res://.godot/imported/animal-tiger.fbx-3cb0a0c2d335c2e45e22707222cd9317.scn"
+path="res://.godot/imported/animal-tiger.fbx-fa72c5d01da633d869c7efcec3f4aacd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-tiger.fbx"
-dest_files=["res://.godot/imported/animal-tiger.fbx-3cb0a0c2d335c2e45e22707222cd9317.scn"]
+dest_files=["res://.godot/imported/animal-tiger.fbx-fa72c5d01da633d869c7efcec3f4aacd.scn"]
 
 [params]
 

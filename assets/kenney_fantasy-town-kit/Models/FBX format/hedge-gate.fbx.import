@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5ccdve2flpj"
-path="res://.godot/imported/hedge-gate.fbx-0e9c2e831081cd8f27a198bf7f2c6f83.scn"
+path="res://.godot/imported/hedge-gate.fbx-8e4f7db98bc22cb995132f3f4009186f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/hedge-gate.fbx"
-dest_files=["res://.godot/imported/hedge-gate.fbx-0e9c2e831081cd8f27a198bf7f2c6f83.scn"]
+dest_files=["res://.godot/imported/hedge-gate.fbx-8e4f7db98bc22cb995132f3f4009186f.scn"]
 
 [params]
 

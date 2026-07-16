@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="NpcScheduleData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc/schedule/npc_schedule_data.gd" id="1_sched"]
+
+[resource]
+script = ExtResource("1_sched")
+morning_start = 6.0
+afternoon_start = 12.0
+evening_start = 17.0
+night_start = 20.0
+morning_activity = 0
+afternoon_activity = 1
+evening_activity = 2
+night_activity = 3
+move_speed = 2.4
+arrive_distance = 0.55
+wander_radius = 7.0
+wander_repath_seconds = 8.0
+can_talk_while_working = true
+can_talk_while_wandering = true
+can_talk_while_returning = true
+can_talk_while_sleeping = false

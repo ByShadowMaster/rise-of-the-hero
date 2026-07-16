@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://day1oott16nn2"
-path="res://.godot/imported/animal-hog.glb-5931d416b841c323e6e0a2a0eac84fff.scn"
+path="res://.godot/imported/animal-hog.glb-8a68d80392262716e5bba945cda9f262.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-hog.glb"
-dest_files=["res://.godot/imported/animal-hog.glb-5931d416b841c323e6e0a2a0eac84fff.scn"]
+dest_files=["res://.godot/imported/animal-hog.glb-8a68d80392262716e5bba945cda9f262.scn"]
 
 [params]
 

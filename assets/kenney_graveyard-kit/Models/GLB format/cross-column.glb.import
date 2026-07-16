@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://srkyci3rm2pl"
-path="res://.godot/imported/cross-column.glb-e2940536cecb8412eecde929ba375176.scn"
+path="res://.godot/imported/cross-column.glb-72fc3cece9e0cfe793026570f79242f7.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/cross-column.glb"
-dest_files=["res://.godot/imported/cross-column.glb-e2940536cecb8412eecde929ba375176.scn"]
+dest_files=["res://.godot/imported/cross-column.glb-72fc3cece9e0cfe793026570f79242f7.scn"]
 
 [params]
 

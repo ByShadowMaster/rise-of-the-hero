@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://gdb1j1b851db"
-path="res://.godot/imported/road-corner-inner.fbx-7f7855f57766aeedd66f00a3bf295f7e.scn"
+path="res://.godot/imported/road-corner-inner.fbx-1b67bfe655e8d7957a5f34cc1dff2b12.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/road-corner-inner.fbx"
-dest_files=["res://.godot/imported/road-corner-inner.fbx-7f7855f57766aeedd66f00a3bf295f7e.scn"]
+dest_files=["res://.godot/imported/road-corner-inner.fbx-1b67bfe655e8d7957a5f34cc1dff2b12.scn"]
 
 [params]
 

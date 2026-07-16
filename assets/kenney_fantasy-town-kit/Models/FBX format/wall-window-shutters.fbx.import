@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cdraypnbo2chk"
-path="res://.godot/imported/wall-window-shutters.fbx-7e01139f99acc070362a11a99298d2dd.scn"
+path="res://.godot/imported/wall-window-shutters.fbx-1a454d127d44256f0de63b6598169387.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-window-shutters.fbx"
-dest_files=["res://.godot/imported/wall-window-shutters.fbx-7e01139f99acc070362a11a99298d2dd.scn"]
+dest_files=["res://.godot/imported/wall-window-shutters.fbx-1a454d127d44256f0de63b6598169387.scn"]
 
 [params]
 

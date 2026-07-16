@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvvu1kh3ef3bg"
-path="res://.godot/imported/roof-point.png-436d60e34b1ece71108341118a4f5e67.ctex"
+path="res://.godot/imported/roof-point.png-4289bdcc4c3da970cd509696a2105dd4.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/roof-point.png"
-dest_files=["res://.godot/imported/roof-point.png-436d60e34b1ece71108341118a4f5e67.ctex"]
+dest_files=["res://.godot/imported/roof-point.png-4289bdcc4c3da970cd509696a2105dd4.ctex"]
 
 [params]
 

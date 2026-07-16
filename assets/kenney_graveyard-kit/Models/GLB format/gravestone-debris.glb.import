@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bfwaflgv0jjy3"
-path="res://.godot/imported/gravestone-debris.glb-13f5844d4ea212e6772d006b231ad80b.scn"
+path="res://.godot/imported/gravestone-debris.glb-4e854c43b80970f18612002b4ff0db6d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/gravestone-debris.glb"
-dest_files=["res://.godot/imported/gravestone-debris.glb-13f5844d4ea212e6772d006b231ad80b.scn"]
+dest_files=["res://.godot/imported/gravestone-debris.glb-4e854c43b80970f18612002b4ff0db6d.scn"]
 
 [params]
 

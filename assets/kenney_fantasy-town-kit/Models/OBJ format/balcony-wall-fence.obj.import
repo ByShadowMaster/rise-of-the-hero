@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dh4pcxdv87us3"
-path="res://.godot/imported/balcony-wall-fence.obj-5d85b26b9ae17b461e84240b2a0bd498.mesh"
+path="res://.godot/imported/balcony-wall-fence.obj-3672a0f2c2f4325cfa305ebdc7c151fe.mesh"
 
 [deps]
 
-files=["res://.godot/imported/balcony-wall-fence.obj-5d85b26b9ae17b461e84240b2a0bd498.mesh"]
+files=["res://.godot/imported/balcony-wall-fence.obj-3672a0f2c2f4325cfa305ebdc7c151fe.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/balcony-wall-fence.obj"
-dest_files=["res://.godot/imported/balcony-wall-fence.obj-5d85b26b9ae17b461e84240b2a0bd498.mesh", "res://.godot/imported/balcony-wall-fence.obj-5d85b26b9ae17b461e84240b2a0bd498.mesh"]
+dest_files=["res://.godot/imported/balcony-wall-fence.obj-3672a0f2c2f4325cfa305ebdc7c151fe.mesh", "res://.godot/imported/balcony-wall-fence.obj-3672a0f2c2f4325cfa305ebdc7c151fe.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://snqt051fihqm"
-path="res://.godot/imported/animal-polar.obj-ea7f8067295dd2c285e9c9ee0c8fa333.mesh"
+path="res://.godot/imported/animal-polar.obj-6b362d8cb0e4071aee6a1761daa98058.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-polar.obj-ea7f8067295dd2c285e9c9ee0c8fa333.mesh"]
+files=["res://.godot/imported/animal-polar.obj-6b362d8cb0e4071aee6a1761daa98058.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-polar.obj"
-dest_files=["res://.godot/imported/animal-polar.obj-ea7f8067295dd2c285e9c9ee0c8fa333.mesh", "res://.godot/imported/animal-polar.obj-ea7f8067295dd2c285e9c9ee0c8fa333.mesh"]
+dest_files=["res://.godot/imported/animal-polar.obj-6b362d8cb0e4071aee6a1761daa98058.mesh", "res://.godot/imported/animal-polar.obj-6b362d8cb0e4071aee6a1761daa98058.mesh"]
 
 [params]
 

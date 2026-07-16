@@ -15,81 +15,148 @@ show_gold = true
 [node name="Body" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 16
+theme_override_constants/separation = 14
 
-[node name="Left" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
-custom_minimum_size = Vector2(250, 0)
+[node name="EquipColumn" type="PanelContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+
+[node name="EquipMargin" type="MarginContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/EquipColumn"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="EquipStack" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/EquipColumn/EquipMargin"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="EquipmentTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+[node name="EquipTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/EquipColumn/EquipMargin/EquipStack"]
 layout_mode = 2
-text = "Equipment"
+theme_override_font_sizes/font_size = 13
+text = "EQUIPMENT"
 
-[node name="EquipmentGrid" type="GridContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+[node name="EquipmentGrid" type="GridContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/EquipColumn/EquipMargin/EquipStack"]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 8
-columns = 3
+columns = 2
 
-[node name="StatsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
+[node name="BagColumn" type="PanelContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
 unique_name_in_owner = true
-layout_mode = 2
-autowrap_mode = 3
-text = "Stats"
-
-[node name="DetailsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 140)
-layout_mode = 2
-size_flags_vertical = 3
-autowrap_mode = 3
-text = "Select an item."
-
-[node name="Actions" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left"]
-layout_mode = 2
-theme_override_constants/separation = 6
-
-[node name="UseButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Use"
-
-[node name="EquipButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Equip"
-
-[node name="UnequipButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Unequip"
-
-[node name="HotbarButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Left/Actions"]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Assign Hotbar"
-
-[node name="Right" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
 layout_mode = 2
 size_flags_horizontal = 3
+
+[node name="BagMargin" type="MarginContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="BagStack" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin"]
+layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="BagTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Right"]
+[node name="BagHeader" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack"]
 layout_mode = 2
-text = "Bag"
 
-[node name="BagGrid" type="GridContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Right"]
+[node name="BagTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack/BagHeader"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 13
+text = "BAG"
+
+[node name="BagHint" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack/BagHeader"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Drag to move · Drop on gear to equip"
+
+[node name="BagGrid" type="GridContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_constants/h_separation = 8
-theme_override_constants/v_separation = 8
-columns = 5
+size_flags_vertical = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 6
 
-[node name="Hint" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+[node name="Actions" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 12
-theme_override_colors/font_color = Color(0.65, 0.6, 0.52, 1)
-text = "I toggle · Esc close · Equip gear to compare stats"
-horizontal_alignment = 1
+theme_override_constants/separation = 8
+
+[node name="UseButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Use"
+
+[node name="EquipButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Equip"
+
+[node name="UnequipButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unequip"
+
+[node name="HotbarButton" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/BagColumn/BagMargin/BagStack/Actions"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Hotbar"
+
+[node name="InspectColumn" type="PanelContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+
+[node name="InspectMargin" type="MarginContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="InspectStack" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn/InspectMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StatsTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn/InspectMargin/InspectStack"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "CHARACTER"
+
+[node name="StatsBox" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn/InspectMargin/InspectStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="InspectTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn/InspectMargin/InspectStack"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "INSPECT"
+
+[node name="DetailsLabel" type="RichTextLabel" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn/InspectMargin/InspectStack"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 180)
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+fit_content = false
+scroll_active = true
+text = "Select an item."
+
+[node name="CompareLabel" type="RichTextLabel" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/InspectColumn/InspectMargin/InspectStack"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+bbcode_enabled = true
+fit_content = false
+scroll_active = false
+text = ""

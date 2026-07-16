@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfvn8mud0vm04"
-path="res://.godot/imported/fountain-curved.png-27e9a7ced1a9592ece58bb19f341627b.ctex"
+path="res://.godot/imported/fountain-curved.png-f72e0a94d937bc884c69b5b1c9906673.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/fountain-curved.png"
-dest_files=["res://.godot/imported/fountain-curved.png-27e9a7ced1a9592ece58bb19f341627b.ctex"]
+dest_files=["res://.godot/imported/fountain-curved.png-f72e0a94d937bc884c69b5b1c9906673.ctex"]
 
 [params]
 

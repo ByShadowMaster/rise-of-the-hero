@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://crt165vnxmykh"
-path="res://.godot/imported/iron-fence-border-column.glb-7823aeebc2650916aa97d89be2767c88.scn"
+path="res://.godot/imported/iron-fence-border-column.glb-49d9ce63c77245946cad507193b94803.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/iron-fence-border-column.glb"
-dest_files=["res://.godot/imported/iron-fence-border-column.glb-7823aeebc2650916aa97d89be2767c88.scn"]
+dest_files=["res://.godot/imported/iron-fence-border-column.glb-49d9ce63c77245946cad507193b94803.scn"]
 
 [params]
 

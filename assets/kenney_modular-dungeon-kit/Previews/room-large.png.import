@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://db6mh7amlat53"
-path="res://.godot/imported/room-large.png-198f4c6e8f9979d64be5a1f07c1a14f2.ctex"
+path="res://.godot/imported/room-large.png-0732e15f0fe7815e3b0ff851a7fa6047.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Previews/room-large.png"
-dest_files=["res://.godot/imported/room-large.png-198f4c6e8f9979d64be5a1f07c1a14f2.ctex"]
+dest_files=["res://.godot/imported/room-large.png-0732e15f0fe7815e3b0ff851a7fa6047.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://gvxtrlp5jhag"
-path="res://.godot/imported/Sample.png-9350dac9d5429c22177c137b5e2168d3.ctex"
+path="res://.godot/imported/Sample.png-ec18c83cad0a231c472e2f3ffe7bd5e2.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Sample.png"
-dest_files=["res://.godot/imported/Sample.png-9350dac9d5429c22177c137b5e2168d3.ctex"]
+dest_files=["res://.godot/imported/Sample.png-ec18c83cad0a231c472e2f3ffe7bd5e2.ctex"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://71byivwv43x5"
-path="res://.godot/imported/hedge-large.png-c5ed6ee4a5f9691be92dea5c3ad23db4.ctex"
+path="res://.godot/imported/hedge-large.png-84f091c2f0b35d2ff3aa250ed777cfad.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/hedge-large.png"
-dest_files=["res://.godot/imported/hedge-large.png-c5ed6ee4a5f9691be92dea5c3ad23db4.ctex"]
+dest_files=["res://.godot/imported/hedge-large.png-84f091c2f0b35d2ff3aa250ed777cfad.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cnpqsjbgajjau"
-path="res://.godot/imported/template-wall-stairs.fbx-6076842e3376322a52715357c44eb474.scn"
+path="res://.godot/imported/template-wall-stairs.fbx-6731df46074bf7474f23affd17c2dea7.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/template-wall-stairs.fbx"
-dest_files=["res://.godot/imported/template-wall-stairs.fbx-6076842e3376322a52715357c44eb474.scn"]
+dest_files=["res://.godot/imported/template-wall-stairs.fbx-6731df46074bf7474f23affd17c2dea7.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bgfvtiwtk5wq5"
-path="res://.godot/imported/character-archer.glb-521cabf7d219d5b7ab6c634000d8fe26.scn"
+path="res://.godot/imported/character-archer.glb-115f0f99fc27ff1fabd242669052ff7d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/character-archer.glb"
-dest_files=["res://.godot/imported/character-archer.glb-521cabf7d219d5b7ab6c634000d8fe26.scn"]
+dest_files=["res://.godot/imported/character-archer.glb-115f0f99fc27ff1fabd242669052ff7d.scn"]
 
 [params]
 

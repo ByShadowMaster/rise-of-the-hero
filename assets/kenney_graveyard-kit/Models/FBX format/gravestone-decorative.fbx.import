@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b3cuxlux8ff0h"
-path="res://.godot/imported/gravestone-decorative.fbx-0b12db6c0574eb4d64977dc9ee44bb57.scn"
+path="res://.godot/imported/gravestone-decorative.fbx-a0eae2a393647947c883435e940634e4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/gravestone-decorative.fbx"
-dest_files=["res://.godot/imported/gravestone-decorative.fbx-0b12db6c0574eb4d64977dc9ee44bb57.scn"]
+dest_files=["res://.godot/imported/gravestone-decorative.fbx-a0eae2a393647947c883435e940634e4.scn"]
 
 [params]
 

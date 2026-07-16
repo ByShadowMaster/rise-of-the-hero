@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dre2fkt1syk0b"
-path="res://.godot/imported/gravestone-roof.obj-553880f2ecb546c1a61a9f78da6ff7bd.mesh"
+path="res://.godot/imported/gravestone-roof.obj-f9ad8dad46b49c738400fae83514200b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gravestone-roof.obj-553880f2ecb546c1a61a9f78da6ff7bd.mesh"]
+files=["res://.godot/imported/gravestone-roof.obj-f9ad8dad46b49c738400fae83514200b.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/gravestone-roof.obj"
-dest_files=["res://.godot/imported/gravestone-roof.obj-553880f2ecb546c1a61a9f78da6ff7bd.mesh", "res://.godot/imported/gravestone-roof.obj-553880f2ecb546c1a61a9f78da6ff7bd.mesh"]
+dest_files=["res://.godot/imported/gravestone-roof.obj-f9ad8dad46b49c738400fae83514200b.mesh", "res://.godot/imported/gravestone-roof.obj-f9ad8dad46b49c738400fae83514200b.mesh"]
 
 [params]
 

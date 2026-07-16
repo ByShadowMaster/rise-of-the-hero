@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://rc8luqbknc2v"
-path="res://.godot/imported/animal-bee.fbx-e70222f7b595b08d3a7d214a546a8c9d.scn"
+path="res://.godot/imported/animal-bee.fbx-2345c216ebcf0a73492ee634aadc1461.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-bee.fbx"
-dest_files=["res://.godot/imported/animal-bee.fbx-e70222f7b595b08d3a7d214a546a8c9d.scn"]
+dest_files=["res://.godot/imported/animal-bee.fbx-2345c216ebcf0a73492ee634aadc1461.scn"]
 
 [params]
 

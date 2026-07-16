@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drilsremiw2tx"
-path="res://.godot/imported/fence-curved.png-c0c1c13e07be1a3c41ec87d543988b1d.ctex"
+path="res://.godot/imported/fence-curved.png-a4d5216e6da1b8c28b8c9833b5ce2940.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/fence-curved.png"
-dest_files=["res://.godot/imported/fence-curved.png-c0c1c13e07be1a3c41ec87d543988b1d.ctex"]
+dest_files=["res://.godot/imported/fence-curved.png-a4d5216e6da1b8c28b8c9833b5ce2940.ctex"]
 
 [params]
 

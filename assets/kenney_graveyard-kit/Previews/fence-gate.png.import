@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvlwj21hinanj"
-path="res://.godot/imported/fence-gate.png-976a29e5d376cb2131a605f4f9b5545f.ctex"
+path="res://.godot/imported/fence-gate.png-8994f22000001809eb1dff96e4059803.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/fence-gate.png"
-dest_files=["res://.godot/imported/fence-gate.png-976a29e5d376cb2131a605f4f9b5545f.ctex"]
+dest_files=["res://.godot/imported/fence-gate.png-8994f22000001809eb1dff96e4059803.ctex"]
 
 [params]
 

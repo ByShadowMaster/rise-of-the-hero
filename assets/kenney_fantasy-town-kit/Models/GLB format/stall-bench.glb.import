@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://chv43jrjk8vpi"
-path="res://.godot/imported/stall-bench.glb-a9a41d2c0b769144d641493265c5110a.scn"
+path="res://.godot/imported/stall-bench.glb-0b7948b5e563f0576249c79d5672e90e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/stall-bench.glb"
-dest_files=["res://.godot/imported/stall-bench.glb-a9a41d2c0b769144d641493265c5110a.scn"]
+dest_files=["res://.godot/imported/stall-bench.glb-0b7948b5e563f0576249c79d5672e90e.scn"]
 
 [params]
 

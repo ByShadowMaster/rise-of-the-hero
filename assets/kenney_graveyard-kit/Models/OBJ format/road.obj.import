@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bb3wd5qlo783"
-path="res://.godot/imported/road.obj-47412804c016b400022f303f55430937.mesh"
+path="res://.godot/imported/road.obj-00bbb489e1a5271a0ad9af28a064287c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road.obj-47412804c016b400022f303f55430937.mesh"]
+files=["res://.godot/imported/road.obj-00bbb489e1a5271a0ad9af28a064287c.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/road.obj"
-dest_files=["res://.godot/imported/road.obj-47412804c016b400022f303f55430937.mesh", "res://.godot/imported/road.obj-47412804c016b400022f303f55430937.mesh"]
+dest_files=["res://.godot/imported/road.obj-00bbb489e1a5271a0ad9af28a064287c.mesh", "res://.godot/imported/road.obj-00bbb489e1a5271a0ad9af28a064287c.mesh"]
 
 [params]
 

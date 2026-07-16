@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://g7j758330tub"
-path="res://.godot/imported/stairs.fbx-f4b3c43a83cf47d7fef65010f96e9691.scn"
+path="res://.godot/imported/stairs.fbx-00c0676153cef421a2c0196241f4b1b1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/stairs.fbx"
-dest_files=["res://.godot/imported/stairs.fbx-f4b3c43a83cf47d7fef65010f96e9691.scn"]
+dest_files=["res://.godot/imported/stairs.fbx-00c0676153cef421a2c0196241f4b1b1.scn"]
 
 [params]
 

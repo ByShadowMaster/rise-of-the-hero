@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://keqqtpvewbnf"
-path="res://.godot/imported/variation-b.png-e99af68ac156a37a09752ba45c247570.ctex"
+path="res://.godot/imported/variation-b.png-be5cb16815150a902861ea11e00f7ea7.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/Textures/variation-b.png"
-dest_files=["res://.godot/imported/variation-b.png-e99af68ac156a37a09752ba45c247570.ctex"]
+dest_files=["res://.godot/imported/variation-b.png-be5cb16815150a902861ea11e00f7ea7.ctex"]
 
 [params]
 

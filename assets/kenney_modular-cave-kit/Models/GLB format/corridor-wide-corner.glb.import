@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://chccasfgbxtv8"
-path="res://.godot/imported/corridor-wide-corner.glb-8bd1a37b66b022d8b0bd9fc925761d2f.scn"
+path="res://.godot/imported/corridor-wide-corner.glb-e676f716fd9440bd29d002f53ffaa338.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/corridor-wide-corner.glb"
-dest_files=["res://.godot/imported/corridor-wide-corner.glb-8bd1a37b66b022d8b0bd9fc925761d2f.scn"]
+dest_files=["res://.godot/imported/corridor-wide-corner.glb-e676f716fd9440bd29d002f53ffaa338.scn"]
 
 [params]
 

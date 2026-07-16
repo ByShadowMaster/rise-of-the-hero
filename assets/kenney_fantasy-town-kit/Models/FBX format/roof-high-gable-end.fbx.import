@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c8m75j1eh3hhh"
-path="res://.godot/imported/roof-high-gable-end.fbx-92f29e4052efffacd1ac15e3a7437429.scn"
+path="res://.godot/imported/roof-high-gable-end.fbx-d279b478dd45880cb04300d69a78328a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/roof-high-gable-end.fbx"
-dest_files=["res://.godot/imported/roof-high-gable-end.fbx-92f29e4052efffacd1ac15e3a7437429.scn"]
+dest_files=["res://.godot/imported/roof-high-gable-end.fbx-d279b478dd45880cb04300d69a78328a.scn"]
 
 [params]
 

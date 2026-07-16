@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://on8xtiuy0gh4"
-path="res://.godot/imported/gate-metal-bars.obj-eca88914c5c04381dfa1e92dde21218f.mesh"
+path="res://.godot/imported/gate-metal-bars.obj-1bf9171ae8a17e6b6b142e781a603711.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gate-metal-bars.obj-eca88914c5c04381dfa1e92dde21218f.mesh"]
+files=["res://.godot/imported/gate-metal-bars.obj-1bf9171ae8a17e6b6b142e781a603711.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/gate-metal-bars.obj"
-dest_files=["res://.godot/imported/gate-metal-bars.obj-eca88914c5c04381dfa1e92dde21218f.mesh", "res://.godot/imported/gate-metal-bars.obj-eca88914c5c04381dfa1e92dde21218f.mesh"]
+dest_files=["res://.godot/imported/gate-metal-bars.obj-1bf9171ae8a17e6b6b142e781a603711.mesh", "res://.godot/imported/gate-metal-bars.obj-1bf9171ae8a17e6b6b142e781a603711.mesh"]
 
 [params]
 

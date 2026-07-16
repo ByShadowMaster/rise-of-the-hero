@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cv3o0opqn4cgd"
-path="res://.godot/imported/rocks-low.glb-7fb3a505f9f54eda33d2039f2ab0bf9f.scn"
+path="res://.godot/imported/rocks-low.glb-fab04b3bbf096164c5c83b5056167f7e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/rocks-low.glb"
-dest_files=["res://.godot/imported/rocks-low.glb-7fb3a505f9f54eda33d2039f2ab0bf9f.scn"]
+dest_files=["res://.godot/imported/rocks-low.glb-fab04b3bbf096164c5c83b5056167f7e.scn"]
 
 [params]
 

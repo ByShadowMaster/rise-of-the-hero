@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://3hs1ip1paj6a"
-path="res://.godot/imported/animal-penguin.fbx-d3b7fb089dab571ffe710f153dab3fa6.scn"
+path="res://.godot/imported/animal-penguin.fbx-5a69cefdbbaa5b5c28df605f77134599.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-penguin.fbx"
-dest_files=["res://.godot/imported/animal-penguin.fbx-d3b7fb089dab571ffe710f153dab3fa6.scn"]
+dest_files=["res://.godot/imported/animal-penguin.fbx-5a69cefdbbaa5b5c28df605f77134599.scn"]
 
 [params]
 

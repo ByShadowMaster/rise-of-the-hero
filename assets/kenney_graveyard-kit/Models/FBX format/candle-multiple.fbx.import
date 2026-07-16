@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cq3n23rl2s4k7"
-path="res://.godot/imported/candle-multiple.fbx-f17e6d8902bf593734b173cb1481e9bd.scn"
+path="res://.godot/imported/candle-multiple.fbx-8c001f046a26a39843dcc60bfd455e01.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/candle-multiple.fbx"
-dest_files=["res://.godot/imported/candle-multiple.fbx-f17e6d8902bf593734b173cb1481e9bd.scn"]
+dest_files=["res://.godot/imported/candle-multiple.fbx-8c001f046a26a39843dcc60bfd455e01.scn"]
 
 [params]
 

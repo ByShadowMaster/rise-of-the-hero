@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dvwcd8ksoyton"
-path="res://.godot/imported/tree-high-round.obj-1fd24357d8858a42ba1aec1123ab5e9b.mesh"
+path="res://.godot/imported/tree-high-round.obj-f3a392cbe88943cae9186a669fb788b6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tree-high-round.obj-1fd24357d8858a42ba1aec1123ab5e9b.mesh"]
+files=["res://.godot/imported/tree-high-round.obj-f3a392cbe88943cae9186a669fb788b6.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/tree-high-round.obj"
-dest_files=["res://.godot/imported/tree-high-round.obj-1fd24357d8858a42ba1aec1123ab5e9b.mesh", "res://.godot/imported/tree-high-round.obj-1fd24357d8858a42ba1aec1123ab5e9b.mesh"]
+dest_files=["res://.godot/imported/tree-high-round.obj-f3a392cbe88943cae9186a669fb788b6.mesh", "res://.godot/imported/tree-high-round.obj-f3a392cbe88943cae9186a669fb788b6.mesh"]
 
 [params]
 

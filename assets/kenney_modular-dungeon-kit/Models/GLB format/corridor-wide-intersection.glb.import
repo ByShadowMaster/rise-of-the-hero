@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://csh15ot43wte7"
-path="res://.godot/imported/corridor-wide-intersection.glb-951abe4b8253c7c98b5306fa83bfa236.scn"
+path="res://.godot/imported/corridor-wide-intersection.glb-bf0954222ce6431da80634edf09ada93.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/corridor-wide-intersection.glb"
-dest_files=["res://.godot/imported/corridor-wide-intersection.glb-951abe4b8253c7c98b5306fa83bfa236.scn"]
+dest_files=["res://.godot/imported/corridor-wide-intersection.glb-bf0954222ce6431da80634edf09ada93.scn"]
 
 [params]
 

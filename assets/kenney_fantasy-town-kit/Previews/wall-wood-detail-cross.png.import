@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6wqx8i50hlss"
-path="res://.godot/imported/wall-wood-detail-cross.png-b9fbbea50fa448a304db780da3df7661.ctex"
+path="res://.godot/imported/wall-wood-detail-cross.png-3660b550cc62bd85fe452b5a8c4f65b6.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-wood-detail-cross.png"
-dest_files=["res://.godot/imported/wall-wood-detail-cross.png-b9fbbea50fa448a304db780da3df7661.ctex"]
+dest_files=["res://.godot/imported/wall-wood-detail-cross.png-3660b550cc62bd85fe452b5a8c4f65b6.ctex"]
 
 [params]
 

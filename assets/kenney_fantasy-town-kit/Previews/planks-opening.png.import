@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dlix0f13vxhr"
-path="res://.godot/imported/planks-opening.png-b86fe5f090b605e55ccf72779fe1f57d.ctex"
+path="res://.godot/imported/planks-opening.png-7e02815aa98a205ba331a50e0eb1eef7.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/planks-opening.png"
-dest_files=["res://.godot/imported/planks-opening.png-b86fe5f090b605e55ccf72779fe1f57d.ctex"]
+dest_files=["res://.godot/imported/planks-opening.png-7e02815aa98a205ba331a50e0eb1eef7.ctex"]
 
 [params]
 

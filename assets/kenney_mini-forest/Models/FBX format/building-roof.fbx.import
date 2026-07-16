@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://duy8201aeal5w"
-path="res://.godot/imported/building-roof.fbx-d13eb9af1f77b059bdbd522561e32dde.scn"
+path="res://.godot/imported/building-roof.fbx-711a8e87b2566547a5ab3172eeb7ace9.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/building-roof.fbx"
-dest_files=["res://.godot/imported/building-roof.fbx-d13eb9af1f77b059bdbd522561e32dde.scn"]
+dest_files=["res://.godot/imported/building-roof.fbx-711a8e87b2566547a5ab3172eeb7ace9.scn"]
 
 [params]
 

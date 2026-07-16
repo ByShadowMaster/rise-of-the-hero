@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d1ip3vmmwif7a"
-path="res://.godot/imported/chimney-base.obj-56e928a70b10c7697dea6b429b2310d7.mesh"
+path="res://.godot/imported/chimney-base.obj-1effa1137a89912a7ec9ea3fd6e4b4fb.mesh"
 
 [deps]
 
-files=["res://.godot/imported/chimney-base.obj-56e928a70b10c7697dea6b429b2310d7.mesh"]
+files=["res://.godot/imported/chimney-base.obj-1effa1137a89912a7ec9ea3fd6e4b4fb.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/chimney-base.obj"
-dest_files=["res://.godot/imported/chimney-base.obj-56e928a70b10c7697dea6b429b2310d7.mesh", "res://.godot/imported/chimney-base.obj-56e928a70b10c7697dea6b429b2310d7.mesh"]
+dest_files=["res://.godot/imported/chimney-base.obj-1effa1137a89912a7ec9ea3fd6e4b4fb.mesh", "res://.godot/imported/chimney-base.obj-1effa1137a89912a7ec9ea3fd6e4b4fb.mesh"]
 
 [params]
 

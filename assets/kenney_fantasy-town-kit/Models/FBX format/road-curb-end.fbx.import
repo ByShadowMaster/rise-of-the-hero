@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://csb4bdcujhj14"
-path="res://.godot/imported/road-curb-end.fbx-eeb77bebb845648f879ba8e7b20cd9d8.scn"
+path="res://.godot/imported/road-curb-end.fbx-0817e616bbc02842ea555b921599b7d4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/road-curb-end.fbx"
-dest_files=["res://.godot/imported/road-curb-end.fbx-eeb77bebb845648f879ba8e7b20cd9d8.scn"]
+dest_files=["res://.godot/imported/road-curb-end.fbx-0817e616bbc02842ea555b921599b7d4.scn"]
 
 [params]
 

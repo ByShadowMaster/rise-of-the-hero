@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://tyud4oef0cfd"
-path="res://.godot/imported/roof-corner-round.png-03ce031eb2d9f4073b944210e88a5659.ctex"
+path="res://.godot/imported/roof-corner-round.png-5f1f14098ac82d4ff8749bea2dae134e.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/roof-corner-round.png"
-dest_files=["res://.godot/imported/roof-corner-round.png-03ce031eb2d9f4073b944210e88a5659.ctex"]
+dest_files=["res://.godot/imported/roof-corner-round.png-5f1f14098ac82d4ff8749bea2dae134e.ctex"]
 
 [params]
 

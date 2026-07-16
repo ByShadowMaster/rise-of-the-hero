@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://81xb5vvjsug0"
-path="res://.godot/imported/stairs-full-corner-outer.obj-e9ea243f7a9681c970eaa051b1378c0f.mesh"
+path="res://.godot/imported/stairs-full-corner-outer.obj-d754aec89b1acf317c5de354b40046aa.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs-full-corner-outer.obj-e9ea243f7a9681c970eaa051b1378c0f.mesh"]
+files=["res://.godot/imported/stairs-full-corner-outer.obj-d754aec89b1acf317c5de354b40046aa.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/stairs-full-corner-outer.obj"
-dest_files=["res://.godot/imported/stairs-full-corner-outer.obj-e9ea243f7a9681c970eaa051b1378c0f.mesh", "res://.godot/imported/stairs-full-corner-outer.obj-e9ea243f7a9681c970eaa051b1378c0f.mesh"]
+dest_files=["res://.godot/imported/stairs-full-corner-outer.obj-d754aec89b1acf317c5de354b40046aa.mesh", "res://.godot/imported/stairs-full-corner-outer.obj-d754aec89b1acf317c5de354b40046aa.mesh"]
 
 [params]
 

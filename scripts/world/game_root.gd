@@ -7,6 +7,7 @@ extends Node
 
 func _ready() -> void:
 	GameManager.current_state = GameManager.GameState.PLAYING
+	UiStyle.apply_project_cursors()
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 

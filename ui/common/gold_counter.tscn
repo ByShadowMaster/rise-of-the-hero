@@ -2,18 +2,22 @@
 
 [ext_resource type="Script" path="res://ui/common/gold_counter.gd" id="1_gold"]
 
-[node name="GoldCounter" type="HBoxContainer"]
-theme_override_constants/separation = 6
+[node name="GoldCounter" type="PanelContainer"]
 script = ExtResource("1_gold")
 
-[node name="IconLabel" type="Label" parent="."]
+[node name="Row" type="HBoxContainer" parent="."]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.95, 0.82, 0.35, 1)
-theme_override_font_sizes/font_size = 14
-text = "GOLD"
+theme_override_constants/separation = 6
 
-[node name="ValueLabel" type="Label" parent="."]
+[node name="IconLabel" type="Label" parent="Row"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 16
+theme_override_font_sizes/font_size = 13
+text = "◎"
+
+[node name="ValueLabel" type="Label" parent="Row"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
 text = "0"
+horizontal_alignment = 2

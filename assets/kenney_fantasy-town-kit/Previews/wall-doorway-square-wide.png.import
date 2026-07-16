@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6wqj8etrfquv"
-path="res://.godot/imported/wall-doorway-square-wide.png-b56f814e8d9f5ec98b16d1f302d1253c.ctex"
+path="res://.godot/imported/wall-doorway-square-wide.png-9bdb64152de3aa494ec03ae09b1a1362.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-doorway-square-wide.png"
-dest_files=["res://.godot/imported/wall-doorway-square-wide.png-b56f814e8d9f5ec98b16d1f302d1253c.ctex"]
+dest_files=["res://.godot/imported/wall-doorway-square-wide.png-9bdb64152de3aa494ec03ae09b1a1362.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ddssfbbmedg70"
-path="res://.godot/imported/animal-giraffe.fbx-00f51c074fb8bb5079ec15cf96dd1b61.scn"
+path="res://.godot/imported/animal-giraffe.fbx-724e23078d4d3407a36f16b344b5814c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-giraffe.fbx"
-dest_files=["res://.godot/imported/animal-giraffe.fbx-00f51c074fb8bb5079ec15cf96dd1b61.scn"]
+dest_files=["res://.godot/imported/animal-giraffe.fbx-724e23078d4d3407a36f16b344b5814c.scn"]
 
 [params]
 

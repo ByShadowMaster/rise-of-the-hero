@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c21rx57ei0phn"
-path="res://.godot/imported/coffin.glb-90bc4e6f8a9115a3675449efd4338ae0.scn"
+path="res://.godot/imported/coffin.glb-5fb9dc75f41d284fd35ea4ccda29140e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/coffin.glb"
-dest_files=["res://.godot/imported/coffin.glb-90bc4e6f8a9115a3675449efd4338ae0.scn"]
+dest_files=["res://.godot/imported/coffin.glb-5fb9dc75f41d284fd35ea4ccda29140e.scn"]
 
 [params]
 

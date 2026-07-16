@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cftyplicf0ij0"
-path="res://.godot/imported/template-wall-top.glb-e6b04c31693135397d533631f6620965.scn"
+path="res://.godot/imported/template-wall-top.glb-b5c6f2b8f38ca534dd1765c6de700be6.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/template-wall-top.glb"
-dest_files=["res://.godot/imported/template-wall-top.glb-e6b04c31693135397d533631f6620965.scn"]
+dest_files=["res://.godot/imported/template-wall-top.glb-b5c6f2b8f38ca534dd1765c6de700be6.scn"]
 
 [params]
 

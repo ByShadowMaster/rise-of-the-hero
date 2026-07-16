@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dspima875hatj"
-path="res://.godot/imported/wall-half.glb-1a829561030169d826c566697206a281.scn"
+path="res://.godot/imported/wall-half.glb-347eb43ee7ab489d1d0c649a67e707cd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-half.glb"
-dest_files=["res://.godot/imported/wall-half.glb-1a829561030169d826c566697206a281.scn"]
+dest_files=["res://.godot/imported/wall-half.glb-347eb43ee7ab489d1d0c649a67e707cd.scn"]
 
 [params]
 

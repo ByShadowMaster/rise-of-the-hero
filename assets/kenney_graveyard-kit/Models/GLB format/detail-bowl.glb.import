@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://stk4uamqgov"
-path="res://.godot/imported/detail-bowl.glb-a74ad959957434e9a3fb966cf4f962bc.scn"
+path="res://.godot/imported/detail-bowl.glb-046653d19c284932a8a0cf49ab73f109.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/detail-bowl.glb"
-dest_files=["res://.godot/imported/detail-bowl.glb-a74ad959957434e9a3fb966cf4f962bc.scn"]
+dest_files=["res://.godot/imported/detail-bowl.glb-046653d19c284932a8a0cf49ab73f109.scn"]
 
 [params]
 

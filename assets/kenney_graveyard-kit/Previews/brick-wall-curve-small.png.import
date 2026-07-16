@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dmrbllhfjgblh"
-path="res://.godot/imported/brick-wall-curve-small.png-b77a3fc3b00ff740e18bb52205c76842.ctex"
+path="res://.godot/imported/brick-wall-curve-small.png-67c603215963e1d9d927173107bc24c0.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/brick-wall-curve-small.png"
-dest_files=["res://.godot/imported/brick-wall-curve-small.png-b77a3fc3b00ff740e18bb52205c76842.ctex"]
+dest_files=["res://.godot/imported/brick-wall-curve-small.png-67c603215963e1d9d927173107bc24c0.ctex"]
 
 [params]
 

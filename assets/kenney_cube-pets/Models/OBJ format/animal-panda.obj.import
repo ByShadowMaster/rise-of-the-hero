@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cr51omxr1xqk5"
-path="res://.godot/imported/animal-panda.obj-acb809a2bd81d3ad6e5a6b9d40258887.mesh"
+path="res://.godot/imported/animal-panda.obj-3858753c43e881a2daaddfa465dd14de.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-panda.obj-acb809a2bd81d3ad6e5a6b9d40258887.mesh"]
+files=["res://.godot/imported/animal-panda.obj-3858753c43e881a2daaddfa465dd14de.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-panda.obj"
-dest_files=["res://.godot/imported/animal-panda.obj-acb809a2bd81d3ad6e5a6b9d40258887.mesh", "res://.godot/imported/animal-panda.obj-acb809a2bd81d3ad6e5a6b9d40258887.mesh"]
+dest_files=["res://.godot/imported/animal-panda.obj-3858753c43e881a2daaddfa465dd14de.mesh", "res://.godot/imported/animal-panda.obj-3858753c43e881a2daaddfa465dd14de.mesh"]
 
 [params]
 

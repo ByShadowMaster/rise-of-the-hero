@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://h43js1kkiq5o"
-path="res://.godot/imported/patch-grass.fbx-d0bfced25bdb520e01c4112aa0b766b9.scn"
+path="res://.godot/imported/patch-grass.fbx-1c643dd67d945acaf4ec798ea0d700c2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/patch-grass.fbx"
-dest_files=["res://.godot/imported/patch-grass.fbx-d0bfced25bdb520e01c4112aa0b766b9.scn"]
+dest_files=["res://.godot/imported/patch-grass.fbx-1c643dd67d945acaf4ec798ea0d700c2.scn"]
 
 [params]
 

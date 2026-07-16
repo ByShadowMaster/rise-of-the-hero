@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://oc72wkhnb3f5"
-path="res://.godot/imported/wheel.fbx-452af5c99f48726589709cd990efbe4e.scn"
+path="res://.godot/imported/wheel.fbx-3f5d4d1d91d5d7f9ef44df6e171f1c59.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wheel.fbx"
-dest_files=["res://.godot/imported/wheel.fbx-452af5c99f48726589709cd990efbe4e.scn"]
+dest_files=["res://.godot/imported/wheel.fbx-3f5d4d1d91d5d7f9ef44df6e171f1c59.scn"]
 
 [params]
 

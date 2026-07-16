@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c0h3hgtednvib"
-path="res://.godot/imported/character-archer.fbx-1f4c9a46ab5e92b41d7ea3356196105c.scn"
+path="res://.godot/imported/character-archer.fbx-f1898ad9a5954f4ffb075c032bafc43d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/character-archer.fbx"
-dest_files=["res://.godot/imported/character-archer.fbx-1f4c9a46ab5e92b41d7ea3356196105c.scn"]
+dest_files=["res://.godot/imported/character-archer.fbx-f1898ad9a5954f4ffb075c032bafc43d.scn"]
 
 [params]
 

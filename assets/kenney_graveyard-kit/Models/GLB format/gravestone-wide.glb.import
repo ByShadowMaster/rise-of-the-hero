@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c0uvakwmtbkqe"
-path="res://.godot/imported/gravestone-wide.glb-cdc885e5f61f5b4fc91c2120eb1be3dd.scn"
+path="res://.godot/imported/gravestone-wide.glb-dab04207187082eca46d94aaaf2de4ef.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/gravestone-wide.glb"
-dest_files=["res://.godot/imported/gravestone-wide.glb-cdc885e5f61f5b4fc91c2120eb1be3dd.scn"]
+dest_files=["res://.godot/imported/gravestone-wide.glb-dab04207187082eca46d94aaaf2de4ef.scn"]
 
 [params]
 

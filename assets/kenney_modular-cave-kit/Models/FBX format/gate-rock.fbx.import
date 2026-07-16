@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ck4rbwftexwey"
-path="res://.godot/imported/gate-rock.fbx-f897a7dd67e7ba975d9509c0111dbe9a.scn"
+path="res://.godot/imported/gate-rock.fbx-93a6d0905c3cfee49f99a1f2ea797c7a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/gate-rock.fbx"
-dest_files=["res://.godot/imported/gate-rock.fbx-f897a7dd67e7ba975d9509c0111dbe9a.scn"]
+dest_files=["res://.godot/imported/gate-rock.fbx-93a6d0905c3cfee49f99a1f2ea797c7a.scn"]
 
 [params]
 

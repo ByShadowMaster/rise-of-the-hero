@@ -1,38 +1,14 @@
-[gd_resource type="Resource" script_class="LootTableData" load_steps=10 format=3]
+[gd_resource type="Resource" script_class="LootTableData" format=3 uid="uid://bm7gygu1raimc"]
 
-[ext_resource type="Script" path="res://scripts/resources/loot_table_data.gd" id="1"]
-[ext_resource type="Script" path="res://scripts/resources/loot_entry.gd" id="2"]
+[ext_resource type="Script" uid="uid://bhf26n3w7swlu" path="res://scripts/resources/loot_table_data.gd" id="1"]
+[ext_resource type="Script" uid="uid://b6v81q5x2fgwi" path="res://scripts/resources/loot_entry.gd" id="2"]
 [ext_resource type="Resource" path="res://data/items/health_potion.tres" id="3_potion"]
 [ext_resource type="Resource" path="res://data/items/forest_essence.tres" id="4_essence"]
 [ext_resource type="Resource" path="res://data/items/iron_ore.tres" id="6_ore"]
 
-[sub_resource type="Resource" id="Entry_potion"]
-script = ExtResource("2")
-item = ExtResource("3_potion")
-drop_chance = 1.0
-min_quantity = 2
-max_quantity = 4
-
-[sub_resource type="Resource" id="Entry_ore"]
-script = ExtResource("2")
-item = ExtResource("6_ore")
-drop_chance = 0.8
-min_quantity = 2
-max_quantity = 5
-
-[sub_resource type="Resource" id="Rare_equip_epic"]
-script = ExtResource("2")
-drop_chance = 0.85
-is_rare_drop = true
-drop_equipment = true
-equipment_slot = 1
-forced_rarity = 2
-
 [sub_resource type="Resource" id="Boss_essence"]
 script = ExtResource("2")
 item = ExtResource("4_essence")
-drop_chance = 1.0
-min_quantity = 1
 max_quantity = 2
 is_rare_drop = true
 boss_exclusive = true
@@ -46,14 +22,32 @@ drop_equipment = true
 equipment_slot = 4
 forced_rarity = 3
 
+[sub_resource type="Resource" id="Entry_potion"]
+script = ExtResource("2")
+item = ExtResource("3_potion")
+min_quantity = 2
+max_quantity = 4
+
+[sub_resource type="Resource" id="Entry_ore"]
+script = ExtResource("2")
+item = ExtResource("6_ore")
+min_quantity = 2
+max_quantity = 5
+drop_chance = 0.8
+
+[sub_resource type="Resource" id="Rare_equip_epic"]
+script = ExtResource("2")
+drop_chance = 0.85
+is_rare_drop = true
+drop_equipment = true
+forced_rarity = 2
+
 [resource]
 script = ExtResource("1")
 entries = Array[ExtResource("2")]([SubResource("Entry_potion"), SubResource("Entry_ore")])
 rare_entries = Array[ExtResource("2")]([SubResource("Rare_equip_epic")])
 rare_roll_chance = 0.55
 boss_exclusive_entries = Array[ExtResource("2")]([SubResource("Boss_essence"), SubResource("Boss_legendary_weapon")])
-guaranteed_gold_min = 90
-guaranteed_gold_max = 160
 equipment_drop_chance = 0.35
 equipment_luck = 0.2
 guarantee_equipment = true

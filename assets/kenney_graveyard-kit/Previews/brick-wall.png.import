@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dosfyicxjbnls"
-path="res://.godot/imported/brick-wall.png-7b545933c7881294df5d8a06c9b27544.ctex"
+path="res://.godot/imported/brick-wall.png-86bc747d90b6275557f8723430e44d4c.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/brick-wall.png"
-dest_files=["res://.godot/imported/brick-wall.png-7b545933c7881294df5d8a06c9b27544.ctex"]
+dest_files=["res://.godot/imported/brick-wall.png-86bc747d90b6275557f8723430e44d4c.ctex"]
 
 [params]
 

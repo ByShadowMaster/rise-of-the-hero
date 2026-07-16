@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://brk30rsm6xow7"
-path="res://.godot/imported/hay-bale-bundled.fbx-2cb1b8889dc391a2e87c0608f39bda50.scn"
+path="res://.godot/imported/hay-bale-bundled.fbx-d9978482592578ae74bd175dbc795be2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/hay-bale-bundled.fbx"
-dest_files=["res://.godot/imported/hay-bale-bundled.fbx-2cb1b8889dc391a2e87c0608f39bda50.scn"]
+dest_files=["res://.godot/imported/hay-bale-bundled.fbx-d9978482592578ae74bd175dbc795be2.scn"]
 
 [params]
 

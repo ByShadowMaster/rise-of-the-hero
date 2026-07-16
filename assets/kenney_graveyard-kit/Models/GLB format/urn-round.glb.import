@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c7qlrl2ceqp83"
-path="res://.godot/imported/urn-round.glb-930ec9524d3eaf6792fea85997b15514.scn"
+path="res://.godot/imported/urn-round.glb-cb91d6a4036839e4f529f69cedc88d8e.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/urn-round.glb"
-dest_files=["res://.godot/imported/urn-round.glb-930ec9524d3eaf6792fea85997b15514.scn"]
+dest_files=["res://.godot/imported/urn-round.glb-cb91d6a4036839e4f529f69cedc88d8e.scn"]
 
 [params]
 

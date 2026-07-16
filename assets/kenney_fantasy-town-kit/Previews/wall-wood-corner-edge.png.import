@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqcvdwtwjlmtm"
-path="res://.godot/imported/wall-wood-corner-edge.png-f952a56bae112058bca0fe28d64310e9.ctex"
+path="res://.godot/imported/wall-wood-corner-edge.png-004b708542bc472a887b9413c84b9cb8.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-wood-corner-edge.png"
-dest_files=["res://.godot/imported/wall-wood-corner-edge.png-f952a56bae112058bca0fe28d64310e9.ctex"]
+dest_files=["res://.godot/imported/wall-wood-corner-edge.png-004b708542bc472a887b9413c84b9cb8.ctex"]
 
 [params]
 

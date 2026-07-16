@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://t75r6crexwy2"
-path="res://.godot/imported/altar-wood.png-c010f4561cb95c164e9d6f0c5d47680a.ctex"
+path="res://.godot/imported/altar-wood.png-be578dde25321ed568582d0b7b9cc9c3.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/altar-wood.png"
-dest_files=["res://.godot/imported/altar-wood.png-c010f4561cb95c164e9d6f0c5d47680a.ctex"]
+dest_files=["res://.godot/imported/altar-wood.png-be578dde25321ed568582d0b7b9cc9c3.ctex"]
 
 [params]
 

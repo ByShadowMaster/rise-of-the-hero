@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dxvnyvxyd086e"
-path="res://.godot/imported/animal-caterpillar.fbx-a60ea04ca85ff7abe8a7f5e4bb41e77d.scn"
+path="res://.godot/imported/animal-caterpillar.fbx-01eb7f2c2b15ac85d9cb62f1cc8f0cfe.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-caterpillar.fbx"
-dest_files=["res://.godot/imported/animal-caterpillar.fbx-a60ea04ca85ff7abe8a7f5e4bb41e77d.scn"]
+dest_files=["res://.godot/imported/animal-caterpillar.fbx-01eb7f2c2b15ac85d9cb62f1cc8f0cfe.scn"]
 
 [params]
 

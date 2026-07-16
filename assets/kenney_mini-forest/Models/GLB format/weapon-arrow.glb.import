@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cv512m53byavp"
-path="res://.godot/imported/weapon-arrow.glb-8b973061e4332f8bfce33d35eecc74f2.scn"
+path="res://.godot/imported/weapon-arrow.glb-9756a657bbf737421fe82ca6b93cc407.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/weapon-arrow.glb"
-dest_files=["res://.godot/imported/weapon-arrow.glb-8b973061e4332f8bfce33d35eecc74f2.scn"]
+dest_files=["res://.godot/imported/weapon-arrow.glb-9756a657bbf737421fe82ca6b93cc407.scn"]
 
 [params]
 

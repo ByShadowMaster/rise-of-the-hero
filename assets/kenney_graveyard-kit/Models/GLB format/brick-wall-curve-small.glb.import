@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ct536s4lqbdvx"
-path="res://.godot/imported/brick-wall-curve-small.glb-5515af921399a7febe895d9c249c0688.scn"
+path="res://.godot/imported/brick-wall-curve-small.glb-60d8d99f346a355cf878902da9895755.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/brick-wall-curve-small.glb"
-dest_files=["res://.godot/imported/brick-wall-curve-small.glb-5515af921399a7febe895d9c249c0688.scn"]
+dest_files=["res://.godot/imported/brick-wall-curve-small.glb-60d8d99f346a355cf878902da9895755.scn"]
 
 [params]
 

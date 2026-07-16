@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d28yfdbdg4jdv"
-path="res://.godot/imported/trunk-long.png-3bc7ebeb4d12932c411f399a7aaebc76.ctex"
+path="res://.godot/imported/trunk-long.png-aad9416afbe378701d4330cce64e515b.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/trunk-long.png"
-dest_files=["res://.godot/imported/trunk-long.png-3bc7ebeb4d12932c411f399a7aaebc76.ctex"]
+dest_files=["res://.godot/imported/trunk-long.png-aad9416afbe378701d4330cce64e515b.ctex"]
 
 [params]
 

@@ -4,7 +4,7 @@
 
 [resource]
 script = ExtResource("1")
-experience_per_level = PackedInt32Array(100, 200, 350, 500, 750, 1000, 1400, 1900)
+experience_per_level = PackedInt32Array(120, 280, 480, 750, 1100, 1550, 2100, 2750, 3500, 4400, 5450, 6650, 8000, 9500)
 health_per_level = 10
 attack_per_level = 2
 defense_per_level = 1

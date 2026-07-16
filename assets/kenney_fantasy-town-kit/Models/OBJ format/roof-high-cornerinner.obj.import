@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d38mtuhqne030"
-path="res://.godot/imported/roof-high-cornerinner.obj-9f27c578c8e200017c8c2824f516a0e0.mesh"
+path="res://.godot/imported/roof-high-cornerinner.obj-8a432135db4ccc867ec60cdc6e228143.mesh"
 
 [deps]
 
-files=["res://.godot/imported/roof-high-cornerinner.obj-9f27c578c8e200017c8c2824f516a0e0.mesh"]
+files=["res://.godot/imported/roof-high-cornerinner.obj-8a432135db4ccc867ec60cdc6e228143.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/roof-high-cornerinner.obj"
-dest_files=["res://.godot/imported/roof-high-cornerinner.obj-9f27c578c8e200017c8c2824f516a0e0.mesh", "res://.godot/imported/roof-high-cornerinner.obj-9f27c578c8e200017c8c2824f516a0e0.mesh"]
+dest_files=["res://.godot/imported/roof-high-cornerinner.obj-8a432135db4ccc867ec60cdc6e228143.mesh", "res://.godot/imported/roof-high-cornerinner.obj-8a432135db4ccc867ec60cdc6e228143.mesh"]
 
 [params]
 

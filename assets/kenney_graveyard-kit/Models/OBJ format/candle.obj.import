@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ds88m6ixe2ppi"
-path="res://.godot/imported/candle.obj-5d92cf118b65246a77f97282e3257af2.mesh"
+path="res://.godot/imported/candle.obj-9fbb2e810abbaa7668ab41fe84f5a8f7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/candle.obj-5d92cf118b65246a77f97282e3257af2.mesh"]
+files=["res://.godot/imported/candle.obj-9fbb2e810abbaa7668ab41fe84f5a8f7.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/candle.obj"
-dest_files=["res://.godot/imported/candle.obj-5d92cf118b65246a77f97282e3257af2.mesh", "res://.godot/imported/candle.obj-5d92cf118b65246a77f97282e3257af2.mesh"]
+dest_files=["res://.godot/imported/candle.obj-9fbb2e810abbaa7668ab41fe84f5a8f7.mesh", "res://.godot/imported/candle.obj-9fbb2e810abbaa7668ab41fe84f5a8f7.mesh"]
 
 [params]
 

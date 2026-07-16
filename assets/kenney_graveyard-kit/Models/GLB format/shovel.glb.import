@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cndir42csuus1"
-path="res://.godot/imported/shovel.glb-1b5adbbfe5792795c15f331aabde6df6.scn"
+path="res://.godot/imported/shovel.glb-41aab6accfdd72bec7db435441bcd679.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/shovel.glb"
-dest_files=["res://.godot/imported/shovel.glb-1b5adbbfe5792795c15f331aabde6df6.scn"]
+dest_files=["res://.godot/imported/shovel.glb-41aab6accfdd72bec7db435441bcd679.scn"]
 
 [params]
 

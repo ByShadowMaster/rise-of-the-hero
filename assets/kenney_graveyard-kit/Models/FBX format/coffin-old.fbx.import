@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bkkyg8o26g2rl"
-path="res://.godot/imported/coffin-old.fbx-70ff2d9f3373babbe1c53d52ba582e72.scn"
+path="res://.godot/imported/coffin-old.fbx-75dc64b1972666103b83e133d34418bf.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/coffin-old.fbx"
-dest_files=["res://.godot/imported/coffin-old.fbx-70ff2d9f3373babbe1c53d52ba582e72.scn"]
+dest_files=["res://.godot/imported/coffin-old.fbx-75dc64b1972666103b83e133d34418bf.scn"]
 
 [params]
 

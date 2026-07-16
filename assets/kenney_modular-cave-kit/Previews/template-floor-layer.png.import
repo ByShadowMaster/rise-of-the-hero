@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://xa0pm77h7udb"
-path="res://.godot/imported/template-floor-layer.png-b213b2c3ffeff1c20e594eaf7f24cfaa.ctex"
+path="res://.godot/imported/template-floor-layer.png-9cf504c95c695b7df4cfd4fd45b7fbaa.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Previews/template-floor-layer.png"
-dest_files=["res://.godot/imported/template-floor-layer.png-b213b2c3ffeff1c20e594eaf7f24cfaa.ctex"]
+dest_files=["res://.godot/imported/template-floor-layer.png-9cf504c95c695b7df4cfd4fd45b7fbaa.ctex"]
 
 [params]
 

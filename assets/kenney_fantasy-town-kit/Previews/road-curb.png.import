@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwta6awdrpe5r"
-path="res://.godot/imported/road-curb.png-cc3a192aa5230fa34f9717ca253a3223.ctex"
+path="res://.godot/imported/road-curb.png-5d5d1c6136cd31b4499d839161fad6f9.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/road-curb.png"
-dest_files=["res://.godot/imported/road-curb.png-cc3a192aa5230fa34f9717ca253a3223.ctex"]
+dest_files=["res://.godot/imported/road-curb.png-5d5d1c6136cd31b4499d839161fad6f9.ctex"]
 
 [params]
 

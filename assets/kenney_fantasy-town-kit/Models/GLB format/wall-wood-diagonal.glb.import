@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c58la7qbgkewj"
-path="res://.godot/imported/wall-wood-diagonal.glb-285dc08ac37be6f371e34cca4dd0566b.scn"
+path="res://.godot/imported/wall-wood-diagonal.glb-2e130a52c7ef86fd0bd047cb7749cf33.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-diagonal.glb"
-dest_files=["res://.godot/imported/wall-wood-diagonal.glb-285dc08ac37be6f371e34cca4dd0566b.scn"]
+dest_files=["res://.godot/imported/wall-wood-diagonal.glb-2e130a52c7ef86fd0bd047cb7749cf33.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c0gb58bwqqjms"
-path="res://.godot/imported/stones.fbx-1128c983f5873f35997a1d1b6955e899.scn"
+path="res://.godot/imported/stones.fbx-b136cc53d2c2c29e039519b164422baa.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/stones.fbx"
-dest_files=["res://.godot/imported/stones.fbx-1128c983f5873f35997a1d1b6955e899.scn"]
+dest_files=["res://.godot/imported/stones.fbx-b136cc53d2c2c29e039519b164422baa.scn"]
 
 [params]
 

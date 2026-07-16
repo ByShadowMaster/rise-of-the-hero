@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b8n44t51acwbm"
-path="res://.godot/imported/animal-fish.fbx-aa2ea5edf92514b85d771e314d3b1635.scn"
+path="res://.godot/imported/animal-fish.fbx-797baf7941af2306bf3c7185437e43ce.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-fish.fbx"
-dest_files=["res://.godot/imported/animal-fish.fbx-aa2ea5edf92514b85d771e314d3b1635.scn"]
+dest_files=["res://.godot/imported/animal-fish.fbx-797baf7941af2306bf3c7185437e43ce.scn"]
 
 [params]
 

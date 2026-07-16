@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d1n7c8nx2pp0n"
-path="res://.godot/imported/crypt-small-roof.glb-1a1530c87f8a3fa968438519eb6fbccf.scn"
+path="res://.godot/imported/crypt-small-roof.glb-bf1bffd04113d7616e3f2d5c22083bb1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/crypt-small-roof.glb"
-dest_files=["res://.godot/imported/crypt-small-roof.glb-1a1530c87f8a3fa968438519eb6fbccf.scn"]
+dest_files=["res://.godot/imported/crypt-small-roof.glb-bf1bffd04113d7616e3f2d5c22083bb1.scn"]
 
 [params]
 

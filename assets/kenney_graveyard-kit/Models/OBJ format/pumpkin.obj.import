@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bmsd7yul6jpgo"
-path="res://.godot/imported/pumpkin.obj-62c6466e9e5a9c571caf536a12b32669.mesh"
+path="res://.godot/imported/pumpkin.obj-03f041ee8adabb16e4c4e528d0a3de67.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pumpkin.obj-62c6466e9e5a9c571caf536a12b32669.mesh"]
+files=["res://.godot/imported/pumpkin.obj-03f041ee8adabb16e4c4e528d0a3de67.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/pumpkin.obj"
-dest_files=["res://.godot/imported/pumpkin.obj-62c6466e9e5a9c571caf536a12b32669.mesh", "res://.godot/imported/pumpkin.obj-62c6466e9e5a9c571caf536a12b32669.mesh"]
+dest_files=["res://.godot/imported/pumpkin.obj-03f041ee8adabb16e4c4e528d0a3de67.mesh", "res://.godot/imported/pumpkin.obj-03f041ee8adabb16e4c4e528d0a3de67.mesh"]
 
 [params]
 

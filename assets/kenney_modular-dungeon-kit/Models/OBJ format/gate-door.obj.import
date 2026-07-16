@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b76h6xnjtms36"
-path="res://.godot/imported/gate-door.obj-691d2bd4668a31a0c2b068a54bab8b05.mesh"
+path="res://.godot/imported/gate-door.obj-ed9666c5d45da8b7194888b898244c39.mesh"
 
 [deps]
 
-files=["res://.godot/imported/gate-door.obj-691d2bd4668a31a0c2b068a54bab8b05.mesh"]
+files=["res://.godot/imported/gate-door.obj-ed9666c5d45da8b7194888b898244c39.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/gate-door.obj"
-dest_files=["res://.godot/imported/gate-door.obj-691d2bd4668a31a0c2b068a54bab8b05.mesh", "res://.godot/imported/gate-door.obj-691d2bd4668a31a0c2b068a54bab8b05.mesh"]
+dest_files=["res://.godot/imported/gate-door.obj-ed9666c5d45da8b7194888b898244c39.mesh", "res://.godot/imported/gate-door.obj-ed9666c5d45da8b7194888b898244c39.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cc5bui7ixmrhf"
-path="res://.godot/imported/debris.fbx-125eae50d41fd5f19cd8f63848e8de84.scn"
+path="res://.godot/imported/debris.fbx-a90c8d1f4ebc7da40cefa6a8be2c613f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/debris.fbx"
-dest_files=["res://.godot/imported/debris.fbx-125eae50d41fd5f19cd8f63848e8de84.scn"]
+dest_files=["res://.godot/imported/debris.fbx-a90c8d1f4ebc7da40cefa6a8be2c613f.scn"]
 
 [params]
 

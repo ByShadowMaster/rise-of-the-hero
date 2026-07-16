@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkk8fbjpxarmv"
-path="res://.godot/imported/template-corner.png-c1dbb1aa880e4386c99a9896f432e79b.ctex"
+path="res://.godot/imported/template-corner.png-8a60e99f02c6b4a74536d8f805fc843a.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Previews/template-corner.png"
-dest_files=["res://.godot/imported/template-corner.png-c1dbb1aa880e4386c99a9896f432e79b.ctex"]
+dest_files=["res://.godot/imported/template-corner.png-8a60e99f02c6b4a74536d8f805fc843a.ctex"]
 
 [params]
 

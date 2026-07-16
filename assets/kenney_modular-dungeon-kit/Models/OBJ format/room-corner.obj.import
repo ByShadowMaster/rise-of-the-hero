@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dvr6t5n143ijk"
-path="res://.godot/imported/room-corner.obj-602d071f9c3583301888a948240fca2a.mesh"
+path="res://.godot/imported/room-corner.obj-73ed16d9f53ecb9e38b03e58f6ca41d1.mesh"
 
 [deps]
 
-files=["res://.godot/imported/room-corner.obj-602d071f9c3583301888a948240fca2a.mesh"]
+files=["res://.godot/imported/room-corner.obj-73ed16d9f53ecb9e38b03e58f6ca41d1.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/room-corner.obj"
-dest_files=["res://.godot/imported/room-corner.obj-602d071f9c3583301888a948240fca2a.mesh", "res://.godot/imported/room-corner.obj-602d071f9c3583301888a948240fca2a.mesh"]
+dest_files=["res://.godot/imported/room-corner.obj-73ed16d9f53ecb9e38b03e58f6ca41d1.mesh", "res://.godot/imported/room-corner.obj-73ed16d9f53ecb9e38b03e58f6ca41d1.mesh"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://41djcss6n80d"
-path="res://.godot/imported/corridor-wide-end.png-6643d65e2dab29ce175bb4aece486b99.ctex"
+path="res://.godot/imported/corridor-wide-end.png-e5c6cf44603918c329620fc46d7e49f0.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Previews/corridor-wide-end.png"
-dest_files=["res://.godot/imported/corridor-wide-end.png-6643d65e2dab29ce175bb4aece486b99.ctex"]
+dest_files=["res://.godot/imported/corridor-wide-end.png-e5c6cf44603918c329620fc46d7e49f0.ctex"]
 
 [params]
 

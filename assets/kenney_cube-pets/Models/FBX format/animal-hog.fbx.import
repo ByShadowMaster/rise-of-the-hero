@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d1bk45cgpkoia"
-path="res://.godot/imported/animal-hog.fbx-f6fb4584f89bab7cc188db05944a69cc.scn"
+path="res://.godot/imported/animal-hog.fbx-1a15accf225deb4a3266c53a2bb9ec1f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-hog.fbx"
-dest_files=["res://.godot/imported/animal-hog.fbx-f6fb4584f89bab7cc188db05944a69cc.scn"]
+dest_files=["res://.godot/imported/animal-hog.fbx-1a15accf225deb4a3266c53a2bb9ec1f.scn"]
 
 [params]
 

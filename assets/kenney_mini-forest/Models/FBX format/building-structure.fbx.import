@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://clw3dcpjweehi"
-path="res://.godot/imported/building-structure.fbx-1982431c050cf4029e6c257c26cb0ec0.scn"
+path="res://.godot/imported/building-structure.fbx-7dff92bbfba9afc45d0f7cafe169e67b.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/building-structure.fbx"
-dest_files=["res://.godot/imported/building-structure.fbx-1982431c050cf4029e6c257c26cb0ec0.scn"]
+dest_files=["res://.godot/imported/building-structure.fbx-7dff92bbfba9afc45d0f7cafe169e67b.scn"]
 
 [params]
 

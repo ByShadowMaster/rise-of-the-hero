@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://scripts/resources/boss_data.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/resources/boss_attack_data.gd" id="2_atk"]
-[ext_resource type="Resource" path="res://data/loot_tables/boss_chest_loot.tres" id="3_loot"]
+[ext_resource type="Resource" path="res://data/loot_tables/forest_guardian_loot.tres" id="3_loot"]
 [ext_resource type="Resource" path="res://data/items/crown_shard.tres" id="6_unique"]
 [ext_resource type="PackedScene" path="res://scenes/bosses/demon_king.tscn" id="5_scene"]
 
@@ -11,7 +11,7 @@ script = ExtResource("2_atk")
 id = &"abysscleave"
 attack_type = 0
 weight = 1.5
-damage = 36
+damage = 34
 knockback = 12.0
 cooldown = 1.0
 active_duration = 0.4
@@ -24,7 +24,7 @@ script = ExtResource("2_atk")
 id = &"kingsprint"
 attack_type = 1
 weight = 1.3
-damage = 50
+damage = 45
 knockback = 20.0
 cooldown = 2.0
 active_duration = 0.9
@@ -39,7 +39,7 @@ script = ExtResource("2_atk")
 id = &"thronesslam"
 attack_type = 0
 weight = 0.9
-damage = 44
+damage = 40
 knockback = 15.0
 cooldown = 1.6
 active_duration = 0.45
@@ -51,16 +51,16 @@ range_max = 4.5
 script = ExtResource("1")
 id = &"demon_king"
 display_name = "Demon King"
-max_health = 1600
-attack_damage = 36
-defense = 14
+max_health = 1800
+attack_damage = 34
+defense = 13
 move_speed = 3.9
 detection_range = 28.0
 attack_range = 4.0
 attack_cooldown = 0.95
-experience_reward = 1200
-gold_reward_min = 300
-gold_reward_max = 500
+experience_reward = 900
+gold_reward_min = 250
+gold_reward_max = 350
 loot_table = ExtResource("3_loot")
 scene = ExtResource("5_scene")
 boss_health_bar_title = "Demon King"

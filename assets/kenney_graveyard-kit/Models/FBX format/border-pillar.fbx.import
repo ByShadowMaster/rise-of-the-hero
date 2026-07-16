@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://khbyctckcean"
-path="res://.godot/imported/border-pillar.fbx-580946581aea2b084356de0e79c6a58c.scn"
+path="res://.godot/imported/border-pillar.fbx-d2ee24dad499ee514fce66ffc54e33c6.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/border-pillar.fbx"
-dest_files=["res://.godot/imported/border-pillar.fbx-580946581aea2b084356de0e79c6a58c.scn"]
+dest_files=["res://.godot/imported/border-pillar.fbx-d2ee24dad499ee514fce66ffc54e33c6.scn"]
 
 [params]
 

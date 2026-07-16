@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://6o5a48q6ues8"
-path="res://.godot/imported/corridor-intersection.fbx-ad115f68d4e77508c55c3e1576f507dc.scn"
+path="res://.godot/imported/corridor-intersection.fbx-8592455a11eeb399cb76272baecfb2d8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/corridor-intersection.fbx"
-dest_files=["res://.godot/imported/corridor-intersection.fbx-ad115f68d4e77508c55c3e1576f507dc.scn"]
+dest_files=["res://.godot/imported/corridor-intersection.fbx-8592455a11eeb399cb76272baecfb2d8.scn"]
 
 [params]
 

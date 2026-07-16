@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://kbnqwrf8if16"
-path="res://.godot/imported/trunk-long.obj-86a7a00cc87986db354366d8f4a70bd1.mesh"
+path="res://.godot/imported/trunk-long.obj-ed477fc59070489ba5b3d24022368e24.mesh"
 
 [deps]
 
-files=["res://.godot/imported/trunk-long.obj-86a7a00cc87986db354366d8f4a70bd1.mesh"]
+files=["res://.godot/imported/trunk-long.obj-ed477fc59070489ba5b3d24022368e24.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/trunk-long.obj"
-dest_files=["res://.godot/imported/trunk-long.obj-86a7a00cc87986db354366d8f4a70bd1.mesh", "res://.godot/imported/trunk-long.obj-86a7a00cc87986db354366d8f4a70bd1.mesh"]
+dest_files=["res://.godot/imported/trunk-long.obj-ed477fc59070489ba5b3d24022368e24.mesh", "res://.godot/imported/trunk-long.obj-ed477fc59070489ba5b3d24022368e24.mesh"]
 
 [params]
 

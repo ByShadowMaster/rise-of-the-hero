@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cmuyjupsgocpx"
-path="res://.godot/imported/template-wall.obj-1e569daedaf02c57b99c8e11f60501a9.mesh"
+path="res://.godot/imported/template-wall.obj-fb44b72c25fc952253def52f19c1e820.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-wall.obj-1e569daedaf02c57b99c8e11f60501a9.mesh"]
+files=["res://.godot/imported/template-wall.obj-fb44b72c25fc952253def52f19c1e820.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/template-wall.obj"
-dest_files=["res://.godot/imported/template-wall.obj-1e569daedaf02c57b99c8e11f60501a9.mesh", "res://.godot/imported/template-wall.obj-1e569daedaf02c57b99c8e11f60501a9.mesh"]
+dest_files=["res://.godot/imported/template-wall.obj-fb44b72c25fc952253def52f19c1e820.mesh", "res://.godot/imported/template-wall.obj-fb44b72c25fc952253def52f19c1e820.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c2g8lkmnqa2oy"
-path="res://.godot/imported/bench.glb-1f43f2f773402756dfc7c7def4c7aaa0.scn"
+path="res://.godot/imported/bench.glb-d78eaea5bff5117d4592bfb41ef7e5a0.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/bench.glb"
-dest_files=["res://.godot/imported/bench.glb-1f43f2f773402756dfc7c7def4c7aaa0.scn"]
+dest_files=["res://.godot/imported/bench.glb-d78eaea5bff5117d4592bfb41ef7e5a0.scn"]
 
 [params]
 

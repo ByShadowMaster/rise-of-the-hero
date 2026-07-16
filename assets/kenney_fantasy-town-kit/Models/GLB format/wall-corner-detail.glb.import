@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5orsp8ffaonu"
-path="res://.godot/imported/wall-corner-detail.glb-a201b10e24dcd1d494fb0877aeaa28db.scn"
+path="res://.godot/imported/wall-corner-detail.glb-5380dc43e15d250fca3f59a6bf7e237a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-corner-detail.glb"
-dest_files=["res://.godot/imported/wall-corner-detail.glb-a201b10e24dcd1d494fb0877aeaa28db.scn"]
+dest_files=["res://.godot/imported/wall-corner-detail.glb-5380dc43e15d250fca3f59a6bf7e237a.scn"]
 
 [params]
 

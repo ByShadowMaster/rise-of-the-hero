@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cse3jhqepxmi7"
-path="res://.godot/imported/pine-crooked.fbx-8563d1c5f688b388f01b0db9545af779.scn"
+path="res://.godot/imported/pine-crooked.fbx-2040e6c868d0a6f4550e70c911eadb00.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/pine-crooked.fbx"
-dest_files=["res://.godot/imported/pine-crooked.fbx-8563d1c5f688b388f01b0db9545af779.scn"]
+dest_files=["res://.godot/imported/pine-crooked.fbx-2040e6c868d0a6f4550e70c911eadb00.scn"]
 
 [params]
 

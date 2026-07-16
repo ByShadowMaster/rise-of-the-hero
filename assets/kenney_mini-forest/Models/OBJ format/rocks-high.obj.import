@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b4lhneqb0cv7q"
-path="res://.godot/imported/rocks-high.obj-68981ab39792df3d5e99182e4102b8ae.mesh"
+path="res://.godot/imported/rocks-high.obj-94b19fbf39c2382c916e0871ba63bc86.mesh"
 
 [deps]
 
-files=["res://.godot/imported/rocks-high.obj-68981ab39792df3d5e99182e4102b8ae.mesh"]
+files=["res://.godot/imported/rocks-high.obj-94b19fbf39c2382c916e0871ba63bc86.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/rocks-high.obj"
-dest_files=["res://.godot/imported/rocks-high.obj-68981ab39792df3d5e99182e4102b8ae.mesh", "res://.godot/imported/rocks-high.obj-68981ab39792df3d5e99182e4102b8ae.mesh"]
+dest_files=["res://.godot/imported/rocks-high.obj-94b19fbf39c2382c916e0871ba63bc86.mesh", "res://.godot/imported/rocks-high.obj-94b19fbf39c2382c916e0871ba63bc86.mesh"]
 
 [params]
 

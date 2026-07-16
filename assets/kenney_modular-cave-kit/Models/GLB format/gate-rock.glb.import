@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ct8d1lailiejb"
-path="res://.godot/imported/gate-rock.glb-e870a6a3cbf94a82b7444b7fb95090b0.scn"
+path="res://.godot/imported/gate-rock.glb-5f67a1567c35c054f0c2874c1a4b45fd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/gate-rock.glb"
-dest_files=["res://.godot/imported/gate-rock.glb-e870a6a3cbf94a82b7444b7fb95090b0.scn"]
+dest_files=["res://.godot/imported/gate-rock.glb-5f67a1567c35c054f0c2874c1a4b45fd.scn"]
 
 [params]
 

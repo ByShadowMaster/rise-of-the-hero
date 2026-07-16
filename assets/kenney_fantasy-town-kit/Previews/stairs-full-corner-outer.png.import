@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bkj4yppnv3l2v"
-path="res://.godot/imported/stairs-full-corner-outer.png-8f62765c30d20cfc2b8847efa5d97c9d.ctex"
+path="res://.godot/imported/stairs-full-corner-outer.png-5d81d9b1b2c4046968fa247a437239dc.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/stairs-full-corner-outer.png"
-dest_files=["res://.godot/imported/stairs-full-corner-outer.png-8f62765c30d20cfc2b8847efa5d97c9d.ctex"]
+dest_files=["res://.godot/imported/stairs-full-corner-outer.png-5d81d9b1b2c4046968fa247a437239dc.ctex"]
 
 [params]
 

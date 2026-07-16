@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cou15ub0eqpur"
-path="res://.godot/imported/iron-fence-border.png-cc0a0b51ed592425b9832792797cdea9.ctex"
+path="res://.godot/imported/iron-fence-border.png-8d95c9f8ee0f312b765be239f4f5baaa.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/iron-fence-border.png"
-dest_files=["res://.godot/imported/iron-fence-border.png-cc0a0b51ed592425b9832792797cdea9.ctex"]
+dest_files=["res://.godot/imported/iron-fence-border.png-8d95c9f8ee0f312b765be239f4f5baaa.ctex"]
 
 [params]
 

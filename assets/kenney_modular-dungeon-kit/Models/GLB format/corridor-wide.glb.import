@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bk6c0xc5qn842"
-path="res://.godot/imported/corridor-wide.glb-ba4dc97b5ed1ee3f743b823db6ed3abd.scn"
+path="res://.godot/imported/corridor-wide.glb-bbba1e706643f91aec84b94eb9ca596f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/GLB format/corridor-wide.glb"
-dest_files=["res://.godot/imported/corridor-wide.glb-ba4dc97b5ed1ee3f743b823db6ed3abd.scn"]
+dest_files=["res://.godot/imported/corridor-wide.glb-bbba1e706643f91aec84b94eb9ca596f.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b4i2rlkp4pe0o"
-path="res://.godot/imported/animal-panda.glb-862a4f26c1c944760e725615c64baa55.scn"
+path="res://.godot/imported/animal-panda.glb-f5f4ffbd215059bfb8aceb411d129c49.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-panda.glb"
-dest_files=["res://.godot/imported/animal-panda.glb-862a4f26c1c944760e725615c64baa55.scn"]
+dest_files=["res://.godot/imported/animal-panda.glb-f5f4ffbd215059bfb8aceb411d129c49.scn"]
 
 [params]
 

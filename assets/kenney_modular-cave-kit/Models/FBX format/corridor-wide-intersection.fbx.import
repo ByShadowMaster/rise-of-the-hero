@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dfceg4qxmqplp"
-path="res://.godot/imported/corridor-wide-intersection.fbx-89c889757b4f76c997f91dc2be3f8aa1.scn"
+path="res://.godot/imported/corridor-wide-intersection.fbx-8712ad9d9bdaa21ecf4bd5508de75f15.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/corridor-wide-intersection.fbx"
-dest_files=["res://.godot/imported/corridor-wide-intersection.fbx-89c889757b4f76c997f91dc2be3f8aa1.scn"]
+dest_files=["res://.godot/imported/corridor-wide-intersection.fbx-8712ad9d9bdaa21ecf4bd5508de75f15.scn"]
 
 [params]
 

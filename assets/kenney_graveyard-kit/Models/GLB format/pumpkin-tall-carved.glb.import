@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ds7xyi1cdoes4"
-path="res://.godot/imported/pumpkin-tall-carved.glb-788580f170c35f88ddc667832557b9e4.scn"
+path="res://.godot/imported/pumpkin-tall-carved.glb-ae1aa929bf792db19950bd80eadbb196.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/pumpkin-tall-carved.glb"
-dest_files=["res://.godot/imported/pumpkin-tall-carved.glb-788580f170c35f88ddc667832557b9e4.scn"]
+dest_files=["res://.godot/imported/pumpkin-tall-carved.glb-ae1aa929bf792db19950bd80eadbb196.scn"]
 
 [params]
 

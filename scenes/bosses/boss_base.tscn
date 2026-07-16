@@ -1,7 +1,11 @@
-[gd_scene load_steps=3 format=3 uid="uid://boss_base_001"]
+[gd_scene load_steps=4 format=3 uid="uid://boss_base_001"]
 
 [ext_resource type="PackedScene" path="res://scenes/enemies/enemy_base.tscn" id="1_enemy"]
 [ext_resource type="Script" path="res://scripts/bosses/boss_base.gd" id="2_boss"]
+[ext_resource type="Script" path="res://scripts/art/boss_visual.gd" id="3_boss_art"]
 
 [node name="Boss" instance=ExtResource("1_enemy")]
 script = ExtResource("2_boss")
+
+[node name="BossVisual" type="Node" parent="." index="3"]
+script = ExtResource("3_boss_art")

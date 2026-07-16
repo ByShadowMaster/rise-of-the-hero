@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d2kkoo63g2pwj"
-path="res://.godot/imported/stone-wall-column.obj-fb3e7878a442394119ceed8c74148307.mesh"
+path="res://.godot/imported/stone-wall-column.obj-3cf352330baca1233af4e64f53a66165.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stone-wall-column.obj-fb3e7878a442394119ceed8c74148307.mesh"]
+files=["res://.godot/imported/stone-wall-column.obj-3cf352330baca1233af4e64f53a66165.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/stone-wall-column.obj"
-dest_files=["res://.godot/imported/stone-wall-column.obj-fb3e7878a442394119ceed8c74148307.mesh", "res://.godot/imported/stone-wall-column.obj-fb3e7878a442394119ceed8c74148307.mesh"]
+dest_files=["res://.godot/imported/stone-wall-column.obj-3cf352330baca1233af4e64f53a66165.mesh", "res://.godot/imported/stone-wall-column.obj-3cf352330baca1233af4e64f53a66165.mesh"]
 
 [params]
 

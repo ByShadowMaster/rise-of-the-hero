@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cdf1jmkxybile"
-path="res://.godot/imported/rock-large.obj-1e83103d4e4191e502e5e42e9a37eb5f.mesh"
+path="res://.godot/imported/rock-large.obj-1a5ac301e3b51221086b4618f7c4e033.mesh"
 
 [deps]
 
-files=["res://.godot/imported/rock-large.obj-1e83103d4e4191e502e5e42e9a37eb5f.mesh"]
+files=["res://.godot/imported/rock-large.obj-1a5ac301e3b51221086b4618f7c4e033.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/rock-large.obj"
-dest_files=["res://.godot/imported/rock-large.obj-1e83103d4e4191e502e5e42e9a37eb5f.mesh", "res://.godot/imported/rock-large.obj-1e83103d4e4191e502e5e42e9a37eb5f.mesh"]
+dest_files=["res://.godot/imported/rock-large.obj-1a5ac301e3b51221086b4618f7c4e033.mesh", "res://.godot/imported/rock-large.obj-1a5ac301e3b51221086b4618f7c4e033.mesh"]
 
 [params]
 

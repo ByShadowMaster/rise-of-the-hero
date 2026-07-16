@@ -87,6 +87,9 @@ func _try_hit(area: Area3D) -> void:
 	_hit_targets.append(hurtbox)
 	var info := DamageInfo.create(damage, _source)
 	info.hit_position = global_position
+	# Presentation-only crit flag (does not change damage amount).
+	if _source != null and _source.is_in_group("player") and randf() < 0.12:
+		info.is_critical = true
 	if knockback_force > 0.0 and _source is Node3D:
 		var source_3d := _source as Node3D
 		var push: Vector3 = hurtbox.global_position - source_3d.global_position

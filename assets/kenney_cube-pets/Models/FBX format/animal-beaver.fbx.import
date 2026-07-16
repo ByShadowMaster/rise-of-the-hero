@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c71h86o3mdgw5"
-path="res://.godot/imported/animal-beaver.fbx-6192c3b3ee135a8fc52ea80d408530bc.scn"
+path="res://.godot/imported/animal-beaver.fbx-742e4d4ecbaac3be612e764a9d9a7187.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-beaver.fbx"
-dest_files=["res://.godot/imported/animal-beaver.fbx-6192c3b3ee135a8fc52ea80d408530bc.scn"]
+dest_files=["res://.godot/imported/animal-beaver.fbx-742e4d4ecbaac3be612e764a9d9a7187.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dsf105asr6bp5"
-path="res://.godot/imported/road-curb.glb-41cc9991f37e30f2a02efaec8fcf0285.scn"
+path="res://.godot/imported/road-curb.glb-d0672ab491c4eb032624f32a1523168d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/road-curb.glb"
-dest_files=["res://.godot/imported/road-curb.glb-41cc9991f37e30f2a02efaec8fcf0285.scn"]
+dest_files=["res://.godot/imported/road-curb.glb-d0672ab491c4eb032624f32a1523168d.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://w8y06v4j5g61"
-path="res://.godot/imported/coffin-old.obj-93b7fd813afeef4b08e6e127d5392bf6.mesh"
+path="res://.godot/imported/coffin-old.obj-eb59ec7277c8defe2152bde791502758.mesh"
 
 [deps]
 
-files=["res://.godot/imported/coffin-old.obj-93b7fd813afeef4b08e6e127d5392bf6.mesh"]
+files=["res://.godot/imported/coffin-old.obj-eb59ec7277c8defe2152bde791502758.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/coffin-old.obj"
-dest_files=["res://.godot/imported/coffin-old.obj-93b7fd813afeef4b08e6e127d5392bf6.mesh", "res://.godot/imported/coffin-old.obj-93b7fd813afeef4b08e6e127d5392bf6.mesh"]
+dest_files=["res://.godot/imported/coffin-old.obj-eb59ec7277c8defe2152bde791502758.mesh", "res://.godot/imported/coffin-old.obj-eb59ec7277c8defe2152bde791502758.mesh"]
 
 [params]
 

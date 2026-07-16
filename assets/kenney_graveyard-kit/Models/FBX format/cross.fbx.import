@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dxkgotffyvrpc"
-path="res://.godot/imported/cross.fbx-cd4b1ee3097c0cfa233c0d7d7e52bb48.scn"
+path="res://.godot/imported/cross.fbx-bedbfcb237032a7a3cb53879fe5d558f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/cross.fbx"
-dest_files=["res://.godot/imported/cross.fbx-cd4b1ee3097c0cfa233c0d7d7e52bb48.scn"]
+dest_files=["res://.godot/imported/cross.fbx-bedbfcb237032a7a3cb53879fe5d558f.scn"]
 
 [params]
 

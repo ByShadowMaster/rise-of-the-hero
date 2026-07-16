@@ -69,6 +69,8 @@ func _finish_open() -> void:
 	var items: Array = result.get("items", [])
 	var gold: int = int(result.get("gold", 0))
 	_register_opened()
+	if VfxManager != null:
+		VfxManager.play(&"chest_open", global_position + Vector3(0, 0.55, 0))
 	opened.emit(chest_id, items, gold)
 	EventBus.chest_opened.emit(chest_id, items, gold)
 	if use_loot_ui:

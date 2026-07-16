@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bq587e6y26j7a"
-path="res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh"
+path="res://.godot/imported/template-corner.obj-1104b6daf1929c5df5d7828972668f12.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh"]
+files=["res://.godot/imported/template-corner.obj-1104b6daf1929c5df5d7828972668f12.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/template-corner.obj"
-dest_files=["res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh", "res://.godot/imported/template-corner.obj-5e2a20d5a4d4c9b44e692982b61ba6d8.mesh"]
+dest_files=["res://.godot/imported/template-corner.obj-1104b6daf1929c5df5d7828972668f12.mesh", "res://.godot/imported/template-corner.obj-1104b6daf1929c5df5d7828972668f12.mesh"]
 
 [params]
 

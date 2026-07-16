@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cfa74js3rfil5"
-path="res://.godot/imported/road-edge-slope.obj-b8cd7eed27a2a171117ecd4dec825867.mesh"
+path="res://.godot/imported/road-edge-slope.obj-41e49da1acdb59e899f3a7dd5e5eb243.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-edge-slope.obj-b8cd7eed27a2a171117ecd4dec825867.mesh"]
+files=["res://.godot/imported/road-edge-slope.obj-41e49da1acdb59e899f3a7dd5e5eb243.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/road-edge-slope.obj"
-dest_files=["res://.godot/imported/road-edge-slope.obj-b8cd7eed27a2a171117ecd4dec825867.mesh", "res://.godot/imported/road-edge-slope.obj-b8cd7eed27a2a171117ecd4dec825867.mesh"]
+dest_files=["res://.godot/imported/road-edge-slope.obj-41e49da1acdb59e899f3a7dd5e5eb243.mesh", "res://.godot/imported/road-edge-slope.obj-41e49da1acdb59e899f3a7dd5e5eb243.mesh"]
 
 [params]
 

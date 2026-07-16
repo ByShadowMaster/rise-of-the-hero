@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d3k73txpe8tmf"
-path="res://.godot/imported/pine-fall-crooked.glb-29499e65949891fd76443cdde38452a9.scn"
+path="res://.godot/imported/pine-fall-crooked.glb-0fda7a9df98c27308ce4d8926c3d399c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/pine-fall-crooked.glb"
-dest_files=["res://.godot/imported/pine-fall-crooked.glb-29499e65949891fd76443cdde38452a9.scn"]
+dest_files=["res://.godot/imported/pine-fall-crooked.glb-0fda7a9df98c27308ce4d8926c3d399c.scn"]
 
 [params]
 

@@ -1,17 +1,17 @@
-[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=6 format=3]
+[gd_resource type="Resource" script_class="CraftingRecipeData" load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/resources/crafting_recipe_data.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/resources/crafting_ingredient_data.gd" id="2"]
 [ext_resource type="Resource" path="res://data/items/health_potion.tres" id="3_result"]
 
+[sub_resource type="Resource" id="Ing_gel"]
+script = ExtResource("2")
+item_id = &"slime_gel"
+quantity = 1
+
 [sub_resource type="Resource" id="Ing_wood"]
 script = ExtResource("2")
 item_id = &"wood"
-quantity = 1
-
-[sub_resource type="Resource" id="Ing_stone"]
-script = ExtResource("2")
-item_id = &"stone"
 quantity = 1
 
 [resource]
@@ -20,6 +20,7 @@ id = &"craft_health_potion"
 display_name = "Health Potion"
 description = "Brew a simple healing tonic."
 station = 1
-ingredients = Array[ExtResource("2")]([SubResource("Ing_wood"), SubResource("Ing_stone")])
+ingredients = Array[ExtResource("2")]([SubResource("Ing_gel"), SubResource("Ing_wood")])
 result_item = ExtResource("3_result")
 result_quantity = 1
+gold_cost = 5

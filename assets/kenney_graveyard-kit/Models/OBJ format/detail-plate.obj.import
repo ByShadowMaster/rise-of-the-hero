@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b5wla17855trn"
-path="res://.godot/imported/detail-plate.obj-15747e24e7249a9c196f13c8ad7aafa3.mesh"
+path="res://.godot/imported/detail-plate.obj-82a8e32097fb66c700f13dd554cebf18.mesh"
 
 [deps]
 
-files=["res://.godot/imported/detail-plate.obj-15747e24e7249a9c196f13c8ad7aafa3.mesh"]
+files=["res://.godot/imported/detail-plate.obj-82a8e32097fb66c700f13dd554cebf18.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/detail-plate.obj"
-dest_files=["res://.godot/imported/detail-plate.obj-15747e24e7249a9c196f13c8ad7aafa3.mesh", "res://.godot/imported/detail-plate.obj-15747e24e7249a9c196f13c8ad7aafa3.mesh"]
+dest_files=["res://.godot/imported/detail-plate.obj-82a8e32097fb66c700f13dd554cebf18.mesh", "res://.godot/imported/detail-plate.obj-82a8e32097fb66c700f13dd554cebf18.mesh"]
 
 [params]
 

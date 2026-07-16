@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://derc27j0ivvhi"
-path="res://.godot/imported/cart-high.png-5551ecf0c1046b94fa4ab839b5ff5069.ctex"
+path="res://.godot/imported/cart-high.png-af2462e64abcd5bd6d0eecadba9f7df3.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/cart-high.png"
-dest_files=["res://.godot/imported/cart-high.png-5551ecf0c1046b94fa4ab839b5ff5069.ctex"]
+dest_files=["res://.godot/imported/cart-high.png-af2462e64abcd5bd6d0eecadba9f7df3.ctex"]
 
 [params]
 

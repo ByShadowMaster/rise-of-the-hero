@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dovncct5p7ck3"
-path="res://.godot/imported/wall-wood-slope.obj-efa8a3423477035d8e420b936cd58e74.mesh"
+path="res://.godot/imported/wall-wood-slope.obj-8df1112743dcc2349ddc851fa24c987d.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-slope.obj-efa8a3423477035d8e420b936cd58e74.mesh"]
+files=["res://.godot/imported/wall-wood-slope.obj-8df1112743dcc2349ddc851fa24c987d.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-slope.obj"
-dest_files=["res://.godot/imported/wall-wood-slope.obj-efa8a3423477035d8e420b936cd58e74.mesh", "res://.godot/imported/wall-wood-slope.obj-efa8a3423477035d8e420b936cd58e74.mesh"]
+dest_files=["res://.godot/imported/wall-wood-slope.obj-8df1112743dcc2349ddc851fa24c987d.mesh", "res://.godot/imported/wall-wood-slope.obj-8df1112743dcc2349ddc851fa24c987d.mesh"]
 
 [params]
 

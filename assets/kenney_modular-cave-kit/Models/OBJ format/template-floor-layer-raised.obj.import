@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://d28nrfk3j58jp"
-path="res://.godot/imported/template-floor-layer-raised.obj-3655f57d39263657ac9a82dd3351dd3c.mesh"
+path="res://.godot/imported/template-floor-layer-raised.obj-9384edafde4eb1fd97ba0b704ce5bd65.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-floor-layer-raised.obj-3655f57d39263657ac9a82dd3351dd3c.mesh"]
+files=["res://.godot/imported/template-floor-layer-raised.obj-9384edafde4eb1fd97ba0b704ce5bd65.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/template-floor-layer-raised.obj"
-dest_files=["res://.godot/imported/template-floor-layer-raised.obj-3655f57d39263657ac9a82dd3351dd3c.mesh", "res://.godot/imported/template-floor-layer-raised.obj-3655f57d39263657ac9a82dd3351dd3c.mesh"]
+dest_files=["res://.godot/imported/template-floor-layer-raised.obj-9384edafde4eb1fd97ba0b704ce5bd65.mesh", "res://.godot/imported/template-floor-layer-raised.obj-9384edafde4eb1fd97ba0b704ce5bd65.mesh"]
 
 [params]
 

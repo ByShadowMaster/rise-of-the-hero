@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3emdhjcyf148"
-path="res://.godot/imported/roof-gable.png-b05bcf61c4f1233ad9144f85d6f9cad2.ctex"
+path="res://.godot/imported/roof-gable.png-9d00432126c06c16a0469252e96c21e6.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/roof-gable.png"
-dest_files=["res://.godot/imported/roof-gable.png-b05bcf61c4f1233ad9144f85d6f9cad2.ctex"]
+dest_files=["res://.godot/imported/roof-gable.png-9d00432126c06c16a0469252e96c21e6.ctex"]
 
 [params]
 

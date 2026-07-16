@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dcuws6o2nd3kl"
-path="res://.godot/imported/pillar-small.fbx-cb87de058214655111049260fd984b84.scn"
+path="res://.godot/imported/pillar-small.fbx-ae6b8606d6fa632385b1bf75bc607fa1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/pillar-small.fbx"
-dest_files=["res://.godot/imported/pillar-small.fbx-cb87de058214655111049260fd984b84.scn"]
+dest_files=["res://.godot/imported/pillar-small.fbx-ae6b8606d6fa632385b1bf75bc607fa1.scn"]
 
 [params]
 

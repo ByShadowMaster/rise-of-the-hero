@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b6kxejrta03or"
-path="res://.godot/imported/pillar-obelisk.obj-3bbb942dba00696e041c622203646dfd.mesh"
+path="res://.godot/imported/pillar-obelisk.obj-6a0eae6ef46c64ef20a60a01b996d3db.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pillar-obelisk.obj-3bbb942dba00696e041c622203646dfd.mesh"]
+files=["res://.godot/imported/pillar-obelisk.obj-6a0eae6ef46c64ef20a60a01b996d3db.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/pillar-obelisk.obj"
-dest_files=["res://.godot/imported/pillar-obelisk.obj-3bbb942dba00696e041c622203646dfd.mesh", "res://.godot/imported/pillar-obelisk.obj-3bbb942dba00696e041c622203646dfd.mesh"]
+dest_files=["res://.godot/imported/pillar-obelisk.obj-6a0eae6ef46c64ef20a60a01b996d3db.mesh", "res://.godot/imported/pillar-obelisk.obj-6a0eae6ef46c64ef20a60a01b996d3db.mesh"]
 
 [params]
 

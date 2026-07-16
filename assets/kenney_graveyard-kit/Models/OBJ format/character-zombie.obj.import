@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cnhye2j8m0xsb"
-path="res://.godot/imported/character-zombie.obj-4d665a1ebb4559e3ae57a3a8dc5ae00e.mesh"
+path="res://.godot/imported/character-zombie.obj-ce6b80648e73c4c86af508bab39c18aa.mesh"
 
 [deps]
 
-files=["res://.godot/imported/character-zombie.obj-4d665a1ebb4559e3ae57a3a8dc5ae00e.mesh"]
+files=["res://.godot/imported/character-zombie.obj-ce6b80648e73c4c86af508bab39c18aa.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/character-zombie.obj"
-dest_files=["res://.godot/imported/character-zombie.obj-4d665a1ebb4559e3ae57a3a8dc5ae00e.mesh", "res://.godot/imported/character-zombie.obj-4d665a1ebb4559e3ae57a3a8dc5ae00e.mesh"]
+dest_files=["res://.godot/imported/character-zombie.obj-ce6b80648e73c4c86af508bab39c18aa.mesh", "res://.godot/imported/character-zombie.obj-ce6b80648e73c4c86af508bab39c18aa.mesh"]
 
 [params]
 

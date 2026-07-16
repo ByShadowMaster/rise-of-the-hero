@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://drg571wvui5lo"
-path="res://.godot/imported/animal-bee.obj-78a6dcf0e163e275683468c0dab14d91.mesh"
+path="res://.godot/imported/animal-bee.obj-d5201286ada41a22b19b211fba34f1ce.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-bee.obj-78a6dcf0e163e275683468c0dab14d91.mesh"]
+files=["res://.godot/imported/animal-bee.obj-d5201286ada41a22b19b211fba34f1ce.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-bee.obj"
-dest_files=["res://.godot/imported/animal-bee.obj-78a6dcf0e163e275683468c0dab14d91.mesh", "res://.godot/imported/animal-bee.obj-78a6dcf0e163e275683468c0dab14d91.mesh"]
+dest_files=["res://.godot/imported/animal-bee.obj-d5201286ada41a22b19b211fba34f1ce.mesh", "res://.godot/imported/animal-bee.obj-d5201286ada41a22b19b211fba34f1ce.mesh"]
 
 [params]
 

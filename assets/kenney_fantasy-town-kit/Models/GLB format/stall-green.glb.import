@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://0mtk50v3oo0r"
-path="res://.godot/imported/stall-green.glb-125191155a7330c30e3b78774c1da040.scn"
+path="res://.godot/imported/stall-green.glb-99dbcdbf55131811dadac66b36f54de8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/stall-green.glb"
-dest_files=["res://.godot/imported/stall-green.glb-125191155a7330c30e3b78774c1da040.scn"]
+dest_files=["res://.godot/imported/stall-green.glb-99dbcdbf55131811dadac66b36f54de8.scn"]
 
 [params]
 

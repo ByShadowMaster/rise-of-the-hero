@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bb3e2lgrdnldq"
-path="res://.godot/imported/detail-chalice.fbx-b9a18a3bb4fd1ddea8731d2352edccd6.scn"
+path="res://.godot/imported/detail-chalice.fbx-4a38ece86af7875f2d77fa2c95e926b8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/detail-chalice.fbx"
-dest_files=["res://.godot/imported/detail-chalice.fbx-b9a18a3bb4fd1ddea8731d2352edccd6.scn"]
+dest_files=["res://.godot/imported/detail-chalice.fbx-4a38ece86af7875f2d77fa2c95e926b8.scn"]
 
 [params]
 

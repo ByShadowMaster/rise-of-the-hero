@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d1o6kh1qaowyn"
-path="res://.godot/imported/weapon-arrow.fbx-e5599fea0ed04728e56310160b2bd849.scn"
+path="res://.godot/imported/weapon-arrow.fbx-a469cf3d72005aa69862ed605b3f6305.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/weapon-arrow.fbx"
-dest_files=["res://.godot/imported/weapon-arrow.fbx-e5599fea0ed04728e56310160b2bd849.scn"]
+dest_files=["res://.godot/imported/weapon-arrow.fbx-a469cf3d72005aa69862ed605b3f6305.scn"]
 
 [params]
 

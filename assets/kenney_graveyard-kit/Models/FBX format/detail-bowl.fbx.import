@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dest3f6i7bua4"
-path="res://.godot/imported/detail-bowl.fbx-d0231947fa03534da0789aac500aeda6.scn"
+path="res://.godot/imported/detail-bowl.fbx-48df486420d13afd6477d58b490f9b8a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/detail-bowl.fbx"
-dest_files=["res://.godot/imported/detail-bowl.fbx-d0231947fa03534da0789aac500aeda6.scn"]
+dest_files=["res://.godot/imported/detail-bowl.fbx-48df486420d13afd6477d58b490f9b8a.scn"]
 
 [params]
 

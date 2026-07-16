@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c8a7clnp85eeb"
-path="res://.godot/imported/shovel-dirt.obj-fba20e9d37539f16cc9ece0c9f8c3870.mesh"
+path="res://.godot/imported/shovel-dirt.obj-fa45c263cecae7aabbb8606a765fe715.mesh"
 
 [deps]
 
-files=["res://.godot/imported/shovel-dirt.obj-fba20e9d37539f16cc9ece0c9f8c3870.mesh"]
+files=["res://.godot/imported/shovel-dirt.obj-fa45c263cecae7aabbb8606a765fe715.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/shovel-dirt.obj"
-dest_files=["res://.godot/imported/shovel-dirt.obj-fba20e9d37539f16cc9ece0c9f8c3870.mesh", "res://.godot/imported/shovel-dirt.obj-fba20e9d37539f16cc9ece0c9f8c3870.mesh"]
+dest_files=["res://.godot/imported/shovel-dirt.obj-fa45c263cecae7aabbb8606a765fe715.mesh", "res://.godot/imported/shovel-dirt.obj-fa45c263cecae7aabbb8606a765fe715.mesh"]
 
 [params]
 

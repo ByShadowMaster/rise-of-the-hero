@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://s43pe61npj5u"
-path="res://.godot/imported/template-floor-layer-raised.obj-e80dcaa58fbf1066f356f261a3b2046e.mesh"
+path="res://.godot/imported/template-floor-layer-raised.obj-f172e63605543d8d5a1881c2645fdffd.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-floor-layer-raised.obj-e80dcaa58fbf1066f356f261a3b2046e.mesh"]
+files=["res://.godot/imported/template-floor-layer-raised.obj-f172e63605543d8d5a1881c2645fdffd.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/template-floor-layer-raised.obj"
-dest_files=["res://.godot/imported/template-floor-layer-raised.obj-e80dcaa58fbf1066f356f261a3b2046e.mesh", "res://.godot/imported/template-floor-layer-raised.obj-e80dcaa58fbf1066f356f261a3b2046e.mesh"]
+dest_files=["res://.godot/imported/template-floor-layer-raised.obj-f172e63605543d8d5a1881c2645fdffd.mesh", "res://.godot/imported/template-floor-layer-raised.obj-f172e63605543d8d5a1881c2645fdffd.mesh"]
 
 [params]
 

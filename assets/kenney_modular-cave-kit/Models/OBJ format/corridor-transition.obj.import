@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://blyvefb1xy5md"
-path="res://.godot/imported/corridor-transition.obj-dc52b1457546136d8952b0fefbaa9ab3.mesh"
+path="res://.godot/imported/corridor-transition.obj-8caf119d412775d5f9417994df8ea2de.mesh"
 
 [deps]
 
-files=["res://.godot/imported/corridor-transition.obj-dc52b1457546136d8952b0fefbaa9ab3.mesh"]
+files=["res://.godot/imported/corridor-transition.obj-8caf119d412775d5f9417994df8ea2de.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/corridor-transition.obj"
-dest_files=["res://.godot/imported/corridor-transition.obj-dc52b1457546136d8952b0fefbaa9ab3.mesh", "res://.godot/imported/corridor-transition.obj-dc52b1457546136d8952b0fefbaa9ab3.mesh"]
+dest_files=["res://.godot/imported/corridor-transition.obj-8caf119d412775d5f9417994df8ea2de.mesh", "res://.godot/imported/corridor-transition.obj-8caf119d412775d5f9417994df8ea2de.mesh"]
 
 [params]
 

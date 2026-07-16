@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5uu2r1ubkcvf"
-path="res://.godot/imported/template-wall.fbx-0ffb74ee82039b30b86bf21c101e0a24.scn"
+path="res://.godot/imported/template-wall.fbx-67cc02556d4247078d8283e8ddb6fce2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/template-wall.fbx"
-dest_files=["res://.godot/imported/template-wall.fbx-0ffb74ee82039b30b86bf21c101e0a24.scn"]
+dest_files=["res://.godot/imported/template-wall.fbx-67cc02556d4247078d8283e8ddb6fce2.scn"]
 
 [params]
 

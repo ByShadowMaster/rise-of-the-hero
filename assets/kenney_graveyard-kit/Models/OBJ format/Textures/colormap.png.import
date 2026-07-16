@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpil050cejeln"
-path.s3tc="res://.godot/imported/colormap.png-74afbc36bcf8ba64469ad7780095e34b.s3tc.ctex"
+uid="uid://bv7uu780kx6uv"
+path.s3tc="res://.godot/imported/colormap.png-5cff4d2a8c76f9a2bc50a416ba4ac09e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,7 +12,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-74afbc36bcf8ba64469ad7780095e34b.s3tc.ctex"]
+dest_files=["res://.godot/imported/colormap.png-5cff4d2a8c76f9a2bc50a416ba4ac09e.s3tc.ctex"]
 
 [params]
 

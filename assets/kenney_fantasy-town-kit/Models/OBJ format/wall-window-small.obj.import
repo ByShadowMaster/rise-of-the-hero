@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://f3dogdtl0sgd"
-path="res://.godot/imported/wall-window-small.obj-5b0953ee1c8686d97a8e2f0a3af94c77.mesh"
+path="res://.godot/imported/wall-window-small.obj-16ffbe40337ecad5ace3a4d9df6271d4.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-window-small.obj-5b0953ee1c8686d97a8e2f0a3af94c77.mesh"]
+files=["res://.godot/imported/wall-window-small.obj-16ffbe40337ecad5ace3a4d9df6271d4.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-window-small.obj"
-dest_files=["res://.godot/imported/wall-window-small.obj-5b0953ee1c8686d97a8e2f0a3af94c77.mesh", "res://.godot/imported/wall-window-small.obj-5b0953ee1c8686d97a8e2f0a3af94c77.mesh"]
+dest_files=["res://.godot/imported/wall-window-small.obj-16ffbe40337ecad5ace3a4d9df6271d4.mesh", "res://.godot/imported/wall-window-small.obj-16ffbe40337ecad5ace3a4d9df6271d4.mesh"]
 
 [params]
 

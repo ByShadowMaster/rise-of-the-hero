@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://drj1i6u83dobu"
-path="res://.godot/imported/fountain-round-detail.fbx-694b4a923bf69a0ea65026d011816370.scn"
+path="res://.godot/imported/fountain-round-detail.fbx-f593eedee757454f998847363dfb70aa.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/fountain-round-detail.fbx"
-dest_files=["res://.godot/imported/fountain-round-detail.fbx-694b4a923bf69a0ea65026d011816370.scn"]
+dest_files=["res://.godot/imported/fountain-round-detail.fbx-f593eedee757454f998847363dfb70aa.scn"]
 
 [params]
 

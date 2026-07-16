@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://07u4la4x324"
-path="res://.godot/imported/room-large.fbx-f4b0bfe624abb49d83254801f5363a75.scn"
+path="res://.godot/imported/room-large.fbx-a3109bd66168f099cc269ea4b7d845f9.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/room-large.fbx"
-dest_files=["res://.godot/imported/room-large.fbx-f4b0bfe624abb49d83254801f5363a75.scn"]
+dest_files=["res://.godot/imported/room-large.fbx-a3109bd66168f099cc269ea4b7d845f9.scn"]
 
 [params]
 

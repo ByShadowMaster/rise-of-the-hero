@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://kpxcss2v04lx"
-path="res://.godot/imported/template-floor-detail-a.png-75306a619197c781b4309845a20371b2.ctex"
+path="res://.godot/imported/template-floor-detail-a.png-a86a78e2464be13c4c85c3c979e385f8.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Previews/template-floor-detail-a.png"
-dest_files=["res://.godot/imported/template-floor-detail-a.png-75306a619197c781b4309845a20371b2.ctex"]
+dest_files=["res://.godot/imported/template-floor-detail-a.png-a86a78e2464be13c4c85c3c979e385f8.ctex"]
 
 [params]
 

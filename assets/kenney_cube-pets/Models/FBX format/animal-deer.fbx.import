@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b5vhyps08ix8r"
-path="res://.godot/imported/animal-deer.fbx-ffbdab1adab53c8aceeec50ff8a993ff.scn"
+path="res://.godot/imported/animal-deer.fbx-87dc0f670080fef2722fdcc5dec3bd3a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-deer.fbx"
-dest_files=["res://.godot/imported/animal-deer.fbx-ffbdab1adab53c8aceeec50ff8a993ff.scn"]
+dest_files=["res://.godot/imported/animal-deer.fbx-87dc0f670080fef2722fdcc5dec3bd3a.scn"]
 
 [params]
 

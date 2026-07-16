@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dl8vvi5et44c4"
-path="res://.godot/imported/stairs-wide-wood-handrail.fbx-ba2284b9f4bb9b37f9d6a5017469456f.scn"
+path="res://.godot/imported/stairs-wide-wood-handrail.fbx-3851471812cb4e4009e5e6483b194819.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/stairs-wide-wood-handrail.fbx"
-dest_files=["res://.godot/imported/stairs-wide-wood-handrail.fbx-ba2284b9f4bb9b37f9d6a5017469456f.scn"]
+dest_files=["res://.godot/imported/stairs-wide-wood-handrail.fbx-3851471812cb4e4009e5e6483b194819.scn"]
 
 [params]
 

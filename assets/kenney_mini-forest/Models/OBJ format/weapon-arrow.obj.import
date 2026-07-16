@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b4uhrexri50n"
-path="res://.godot/imported/weapon-arrow.obj-8dc39d47561b02a2420dc5534ead952c.mesh"
+path="res://.godot/imported/weapon-arrow.obj-9a7a44ff501e8232b5f47a656f340055.mesh"
 
 [deps]
 
-files=["res://.godot/imported/weapon-arrow.obj-8dc39d47561b02a2420dc5534ead952c.mesh"]
+files=["res://.godot/imported/weapon-arrow.obj-9a7a44ff501e8232b5f47a656f340055.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/weapon-arrow.obj"
-dest_files=["res://.godot/imported/weapon-arrow.obj-8dc39d47561b02a2420dc5534ead952c.mesh", "res://.godot/imported/weapon-arrow.obj-8dc39d47561b02a2420dc5534ead952c.mesh"]
+dest_files=["res://.godot/imported/weapon-arrow.obj-9a7a44ff501e8232b5f47a656f340055.mesh", "res://.godot/imported/weapon-arrow.obj-9a7a44ff501e8232b5f47a656f340055.mesh"]
 
 [params]
 

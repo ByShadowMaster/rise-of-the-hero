@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bum2wf5f5dry8"
-path="res://.godot/imported/template-floor-layer-hole.obj-ab8e8afba7137cce946314e73639b6da.mesh"
+path="res://.godot/imported/template-floor-layer-hole.obj-9eb2722fb37004ccf4e0c9087aa98cd8.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-floor-layer-hole.obj-ab8e8afba7137cce946314e73639b6da.mesh"]
+files=["res://.godot/imported/template-floor-layer-hole.obj-9eb2722fb37004ccf4e0c9087aa98cd8.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/template-floor-layer-hole.obj"
-dest_files=["res://.godot/imported/template-floor-layer-hole.obj-ab8e8afba7137cce946314e73639b6da.mesh", "res://.godot/imported/template-floor-layer-hole.obj-ab8e8afba7137cce946314e73639b6da.mesh"]
+dest_files=["res://.godot/imported/template-floor-layer-hole.obj-9eb2722fb37004ccf4e0c9087aa98cd8.mesh", "res://.godot/imported/template-floor-layer-hole.obj-9eb2722fb37004ccf4e0c9087aa98cd8.mesh"]
 
 [params]
 

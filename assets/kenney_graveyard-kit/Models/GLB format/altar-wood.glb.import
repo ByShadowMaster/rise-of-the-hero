@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b3mfhvprlrvg2"
-path="res://.godot/imported/altar-wood.glb-3c737511e60bc78ee292455cbbb71b87.scn"
+path="res://.godot/imported/altar-wood.glb-9db76f6584e8aabe5990a72dc10a2da8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/altar-wood.glb"
-dest_files=["res://.godot/imported/altar-wood.glb-3c737511e60bc78ee292455cbbb71b87.scn"]
+dest_files=["res://.godot/imported/altar-wood.glb-9db76f6584e8aabe5990a72dc10a2da8.scn"]
 
 [params]
 

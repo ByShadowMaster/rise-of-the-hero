@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cfi8r2lq3aeoc"
-path="res://.godot/imported/stone-wall-curve.obj-cf60db330ecf66bb331edd61dbd7ea09.mesh"
+path="res://.godot/imported/stone-wall-curve.obj-455c0e412124dbe8ff8304d88d922b8b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stone-wall-curve.obj-cf60db330ecf66bb331edd61dbd7ea09.mesh"]
+files=["res://.godot/imported/stone-wall-curve.obj-455c0e412124dbe8ff8304d88d922b8b.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/stone-wall-curve.obj"
-dest_files=["res://.godot/imported/stone-wall-curve.obj-cf60db330ecf66bb331edd61dbd7ea09.mesh", "res://.godot/imported/stone-wall-curve.obj-cf60db330ecf66bb331edd61dbd7ea09.mesh"]
+dest_files=["res://.godot/imported/stone-wall-curve.obj-455c0e412124dbe8ff8304d88d922b8b.mesh", "res://.godot/imported/stone-wall-curve.obj-455c0e412124dbe8ff8304d88d922b8b.mesh"]
 
 [params]
 

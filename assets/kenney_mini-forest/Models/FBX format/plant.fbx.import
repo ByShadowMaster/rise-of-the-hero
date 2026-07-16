@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dfi3yokddpqgx"
-path="res://.godot/imported/plant.fbx-bfa76a92665baf78227fa8cb24181fc0.scn"
+path="res://.godot/imported/plant.fbx-89ff75cd425a07c3f0d33f5f948c74f1.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/plant.fbx"
-dest_files=["res://.godot/imported/plant.fbx-bfa76a92665baf78227fa8cb24181fc0.scn"]
+dest_files=["res://.godot/imported/plant.fbx-89ff75cd425a07c3f0d33f5f948c74f1.scn"]
 
 [params]
 

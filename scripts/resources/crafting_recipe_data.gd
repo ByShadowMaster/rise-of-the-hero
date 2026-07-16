@@ -15,6 +15,7 @@ enum Station {
 @export var result_item: ItemData
 @export var result_quantity: int = 1
 @export var result_item_id: StringName = &""
+@export var gold_cost: int = 0
 
 
 static func station_label(value: Station) -> String:

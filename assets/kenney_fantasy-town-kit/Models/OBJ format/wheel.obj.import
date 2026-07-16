@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bvuguq3nrritx"
-path="res://.godot/imported/wheel.obj-a14471223bb12a149da9a484ffc41130.mesh"
+path="res://.godot/imported/wheel.obj-c29a4715b35721e38e7f88be90d24799.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wheel.obj-a14471223bb12a149da9a484ffc41130.mesh"]
+files=["res://.godot/imported/wheel.obj-c29a4715b35721e38e7f88be90d24799.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wheel.obj"
-dest_files=["res://.godot/imported/wheel.obj-a14471223bb12a149da9a484ffc41130.mesh", "res://.godot/imported/wheel.obj-a14471223bb12a149da9a484ffc41130.mesh"]
+dest_files=["res://.godot/imported/wheel.obj-c29a4715b35721e38e7f88be90d24799.mesh", "res://.godot/imported/wheel.obj-c29a4715b35721e38e7f88be90d24799.mesh"]
 
 [params]
 

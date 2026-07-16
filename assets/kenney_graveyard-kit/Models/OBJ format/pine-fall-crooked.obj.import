@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cd5pur4br3cjj"
-path="res://.godot/imported/pine-fall-crooked.obj-986fdea9682626033d156ff213fc7a96.mesh"
+path="res://.godot/imported/pine-fall-crooked.obj-ecae9ee738ad5b276b52da5bdafad569.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pine-fall-crooked.obj-986fdea9682626033d156ff213fc7a96.mesh"]
+files=["res://.godot/imported/pine-fall-crooked.obj-ecae9ee738ad5b276b52da5bdafad569.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/pine-fall-crooked.obj"
-dest_files=["res://.godot/imported/pine-fall-crooked.obj-986fdea9682626033d156ff213fc7a96.mesh", "res://.godot/imported/pine-fall-crooked.obj-986fdea9682626033d156ff213fc7a96.mesh"]
+dest_files=["res://.godot/imported/pine-fall-crooked.obj-ecae9ee738ad5b276b52da5bdafad569.mesh", "res://.godot/imported/pine-fall-crooked.obj-ecae9ee738ad5b276b52da5bdafad569.mesh"]
 
 [params]
 

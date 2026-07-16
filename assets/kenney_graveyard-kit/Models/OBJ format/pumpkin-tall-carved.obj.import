@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bl6ompgrg5fao"
-path="res://.godot/imported/pumpkin-tall-carved.obj-54f41a09709350a925603a15e3a974cb.mesh"
+path="res://.godot/imported/pumpkin-tall-carved.obj-b8395ec2e70475d98a514e24dc69a5c1.mesh"
 
 [deps]
 
-files=["res://.godot/imported/pumpkin-tall-carved.obj-54f41a09709350a925603a15e3a974cb.mesh"]
+files=["res://.godot/imported/pumpkin-tall-carved.obj-b8395ec2e70475d98a514e24dc69a5c1.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/pumpkin-tall-carved.obj"
-dest_files=["res://.godot/imported/pumpkin-tall-carved.obj-54f41a09709350a925603a15e3a974cb.mesh", "res://.godot/imported/pumpkin-tall-carved.obj-54f41a09709350a925603a15e3a974cb.mesh"]
+dest_files=["res://.godot/imported/pumpkin-tall-carved.obj-b8395ec2e70475d98a514e24dc69a5c1.mesh", "res://.godot/imported/pumpkin-tall-carved.obj-b8395ec2e70475d98a514e24dc69a5c1.mesh"]
 
 [params]
 

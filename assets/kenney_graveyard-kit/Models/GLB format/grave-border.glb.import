@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cu84iab0h420t"
-path="res://.godot/imported/grave-border.glb-291e7cf157acb69477ca5e6cb39dd90b.scn"
+path="res://.godot/imported/grave-border.glb-f3e85d1d07252548b73fe300e8a7d724.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/grave-border.glb"
-dest_files=["res://.godot/imported/grave-border.glb-291e7cf157acb69477ca5e6cb39dd90b.scn"]
+dest_files=["res://.godot/imported/grave-border.glb-f3e85d1d07252548b73fe300e8a7d724.scn"]
 
 [params]
 

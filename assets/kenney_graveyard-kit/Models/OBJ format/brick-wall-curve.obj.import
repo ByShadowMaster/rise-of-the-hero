@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://xdstt87gknih"
-path="res://.godot/imported/brick-wall-curve.obj-48f79f11bfd261572b4c01f9d001233f.mesh"
+path="res://.godot/imported/brick-wall-curve.obj-c3cfe161c4ec28efaa29390392b14901.mesh"
 
 [deps]
 
-files=["res://.godot/imported/brick-wall-curve.obj-48f79f11bfd261572b4c01f9d001233f.mesh"]
+files=["res://.godot/imported/brick-wall-curve.obj-c3cfe161c4ec28efaa29390392b14901.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/brick-wall-curve.obj"
-dest_files=["res://.godot/imported/brick-wall-curve.obj-48f79f11bfd261572b4c01f9d001233f.mesh", "res://.godot/imported/brick-wall-curve.obj-48f79f11bfd261572b4c01f9d001233f.mesh"]
+dest_files=["res://.godot/imported/brick-wall-curve.obj-c3cfe161c4ec28efaa29390392b14901.mesh", "res://.godot/imported/brick-wall-curve.obj-c3cfe161c4ec28efaa29390392b14901.mesh"]
 
 [params]
 

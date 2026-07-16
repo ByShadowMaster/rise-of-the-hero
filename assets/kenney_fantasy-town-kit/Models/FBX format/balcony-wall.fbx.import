@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b5qhslm4prgpx"
-path="res://.godot/imported/balcony-wall.fbx-b031b3451983ecf1e8a5e1bf7d6cf22d.scn"
+path="res://.godot/imported/balcony-wall.fbx-2c770e5ba9ad5b91de4aef129d92eefe.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/balcony-wall.fbx"
-dest_files=["res://.godot/imported/balcony-wall.fbx-b031b3451983ecf1e8a5e1bf7d6cf22d.scn"]
+dest_files=["res://.godot/imported/balcony-wall.fbx-2c770e5ba9ad5b91de4aef129d92eefe.scn"]
 
 [params]
 

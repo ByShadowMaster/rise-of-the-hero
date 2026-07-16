@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dnwtc76ci7kof"
-path="res://.godot/imported/border-pillar.obj-aed94bbbef25cc4045f467f29b4bd361.mesh"
+path="res://.godot/imported/border-pillar.obj-59b32c168d4b6114af8642a704441d95.mesh"
 
 [deps]
 
-files=["res://.godot/imported/border-pillar.obj-aed94bbbef25cc4045f467f29b4bd361.mesh"]
+files=["res://.godot/imported/border-pillar.obj-59b32c168d4b6114af8642a704441d95.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/border-pillar.obj"
-dest_files=["res://.godot/imported/border-pillar.obj-aed94bbbef25cc4045f467f29b4bd361.mesh", "res://.godot/imported/border-pillar.obj-aed94bbbef25cc4045f467f29b4bd361.mesh"]
+dest_files=["res://.godot/imported/border-pillar.obj-59b32c168d4b6114af8642a704441d95.mesh", "res://.godot/imported/border-pillar.obj-59b32c168d4b6114af8642a704441d95.mesh"]
 
 [params]
 

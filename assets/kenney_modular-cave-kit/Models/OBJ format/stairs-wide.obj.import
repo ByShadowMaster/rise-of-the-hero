@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c1gmywh7tm3pm"
-path="res://.godot/imported/stairs-wide.obj-a69ee85939b695b1cd4956f2ff839c41.mesh"
+path="res://.godot/imported/stairs-wide.obj-c45e97811045f01eac6ce28fd737c360.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs-wide.obj-a69ee85939b695b1cd4956f2ff839c41.mesh"]
+files=["res://.godot/imported/stairs-wide.obj-c45e97811045f01eac6ce28fd737c360.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/stairs-wide.obj"
-dest_files=["res://.godot/imported/stairs-wide.obj-a69ee85939b695b1cd4956f2ff839c41.mesh", "res://.godot/imported/stairs-wide.obj-a69ee85939b695b1cd4956f2ff839c41.mesh"]
+dest_files=["res://.godot/imported/stairs-wide.obj-c45e97811045f01eac6ce28fd737c360.mesh", "res://.godot/imported/stairs-wide.obj-c45e97811045f01eac6ce28fd737c360.mesh"]
 
 [params]
 

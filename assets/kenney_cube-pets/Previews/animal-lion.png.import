@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bjyvpqmmkdrlx"
-path="res://.godot/imported/animal-lion.png-28f750f573dcb68e6a80b977dc939897.ctex"
+path="res://.godot/imported/animal-lion.png-39bd77c3496a52a1dd210b8e8dedf7cf.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Previews/animal-lion.png"
-dest_files=["res://.godot/imported/animal-lion.png-28f750f573dcb68e6a80b977dc939897.ctex"]
+dest_files=["res://.godot/imported/animal-lion.png-39bd77c3496a52a1dd210b8e8dedf7cf.ctex"]
 
 [params]
 

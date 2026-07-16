@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://drmtr6dcv10ch"
-path="res://.godot/imported/template-wall-corner.glb-d864c6a52cc1ee6b01c736860afb7455.scn"
+path="res://.godot/imported/template-wall-corner.glb-5bc597ea4ecbc3e6f4e58a175c82b8a3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/template-wall-corner.glb"
-dest_files=["res://.godot/imported/template-wall-corner.glb-d864c6a52cc1ee6b01c736860afb7455.scn"]
+dest_files=["res://.godot/imported/template-wall-corner.glb-5bc597ea4ecbc3e6f4e58a175c82b8a3.scn"]
 
 [params]
 

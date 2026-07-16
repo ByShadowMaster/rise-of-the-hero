@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dn22pvqkx4a55"
-path="res://.godot/imported/building-structure.glb-67852c573c3b20e984fe725665ac0931.scn"
+path="res://.godot/imported/building-structure.glb-67c5d84b175c3d2e1d605470763c4b3a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/building-structure.glb"
-dest_files=["res://.godot/imported/building-structure.glb-67852c573c3b20e984fe725665ac0931.scn"]
+dest_files=["res://.godot/imported/building-structure.glb-67c5d84b175c3d2e1d605470763c4b3a.scn"]
 
 [params]
 

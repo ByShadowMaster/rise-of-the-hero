@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://loading_progress_bar_001"]
+
+[ext_resource type="Script" path="res://ui/loading/loading_progress_bar.gd" id="1_bar"]
+
+[node name="LoadingProgressBar" type="VBoxContainer"]
+theme_override_constants/separation = 8
+script = ExtResource("1_bar")
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Loading..."
+
+[node name="PercentLabel" type="Label" parent="Header"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0%"
+horizontal_alignment = 2
+
+[node name="Bar" type="ProgressBar" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+size_flags_horizontal = 3
+show_percentage = false
+value = 0.0

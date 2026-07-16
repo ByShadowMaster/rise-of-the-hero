@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://brjm1wm5pjvt"
-path="res://.godot/imported/detail-plate.png-7cb715550b51d34c0680198db66d52eb.ctex"
+path="res://.godot/imported/detail-plate.png-3700e63ee3b5ed931372e08ac8153880.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/detail-plate.png"
-dest_files=["res://.godot/imported/detail-plate.png-7cb715550b51d34c0680198db66d52eb.ctex"]
+dest_files=["res://.godot/imported/detail-plate.png-3700e63ee3b5ed931372e08ac8153880.ctex"]
 
 [params]
 

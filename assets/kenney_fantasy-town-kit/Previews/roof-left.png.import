@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byhtrd4wx0fx4"
-path="res://.godot/imported/roof-left.png-f315c77c1b0db83489a9f06ac165d6c3.ctex"
+path="res://.godot/imported/roof-left.png-40ab488ab6dad7e0c0a874fe9c69233c.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/roof-left.png"
-dest_files=["res://.godot/imported/roof-left.png-f315c77c1b0db83489a9f06ac165d6c3.ctex"]
+dest_files=["res://.godot/imported/roof-left.png-40ab488ab6dad7e0c0a874fe9c69233c.ctex"]
 
 [params]
 

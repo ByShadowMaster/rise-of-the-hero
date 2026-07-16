@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://tltmrpoi62mc"
-path="res://.godot/imported/patch-grass.obj-cb1ae50ede236d1498931dd7341073b5.mesh"
+path="res://.godot/imported/patch-grass.obj-79440f5373f867a70080f0a2ed805d9c.mesh"
 
 [deps]
 
-files=["res://.godot/imported/patch-grass.obj-cb1ae50ede236d1498931dd7341073b5.mesh"]
+files=["res://.godot/imported/patch-grass.obj-79440f5373f867a70080f0a2ed805d9c.mesh"]
 
 source_file="res://assets/kenney_mini-forest/Models/OBJ format/patch-grass.obj"
-dest_files=["res://.godot/imported/patch-grass.obj-cb1ae50ede236d1498931dd7341073b5.mesh", "res://.godot/imported/patch-grass.obj-cb1ae50ede236d1498931dd7341073b5.mesh"]
+dest_files=["res://.godot/imported/patch-grass.obj-79440f5373f867a70080f0a2ed805d9c.mesh", "res://.godot/imported/patch-grass.obj-79440f5373f867a70080f0a2ed805d9c.mesh"]
 
 [params]
 

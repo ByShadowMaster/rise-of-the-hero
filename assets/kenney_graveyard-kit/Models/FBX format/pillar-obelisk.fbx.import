@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bkhgb4xpxxpmf"
-path="res://.godot/imported/pillar-obelisk.fbx-8edc08b3f005502448ec4070629d8ea2.scn"
+path="res://.godot/imported/pillar-obelisk.fbx-5f6944ba3775b8e53365b55e3f737a29.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/pillar-obelisk.fbx"
-dest_files=["res://.godot/imported/pillar-obelisk.fbx-8edc08b3f005502448ec4070629d8ea2.scn"]
+dest_files=["res://.godot/imported/pillar-obelisk.fbx-5f6944ba3775b8e53365b55e3f737a29.scn"]
 
 [params]
 

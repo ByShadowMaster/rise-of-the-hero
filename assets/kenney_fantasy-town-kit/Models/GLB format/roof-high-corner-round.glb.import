@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ckggsp4ys4nf"
-path="res://.godot/imported/roof-high-corner-round.glb-a1cdb7877b13a5aa5e6473cfb5f2d36f.scn"
+path="res://.godot/imported/roof-high-corner-round.glb-55c5b9ca5149c22f6fa07899ecfff048.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/roof-high-corner-round.glb"
-dest_files=["res://.godot/imported/roof-high-corner-round.glb-a1cdb7877b13a5aa5e6473cfb5f2d36f.scn"]
+dest_files=["res://.godot/imported/roof-high-corner-round.glb-55c5b9ca5149c22f6fa07899ecfff048.scn"]
 
 [params]
 

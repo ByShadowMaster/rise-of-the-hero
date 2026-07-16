@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cglkejoxjhmhl"
-path="res://.godot/imported/urn-square.obj-d0bf9fb0db4136652d24593de62d6e04.mesh"
+path="res://.godot/imported/urn-square.obj-e30a5fdb398b0fd5eb1fc44a6b7cd255.mesh"
 
 [deps]
 
-files=["res://.godot/imported/urn-square.obj-d0bf9fb0db4136652d24593de62d6e04.mesh"]
+files=["res://.godot/imported/urn-square.obj-e30a5fdb398b0fd5eb1fc44a6b7cd255.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/urn-square.obj"
-dest_files=["res://.godot/imported/urn-square.obj-d0bf9fb0db4136652d24593de62d6e04.mesh", "res://.godot/imported/urn-square.obj-d0bf9fb0db4136652d24593de62d6e04.mesh"]
+dest_files=["res://.godot/imported/urn-square.obj-e30a5fdb398b0fd5eb1fc44a6b7cd255.mesh", "res://.godot/imported/urn-square.obj-e30a5fdb398b0fd5eb1fc44a6b7cd255.mesh"]
 
 [params]
 

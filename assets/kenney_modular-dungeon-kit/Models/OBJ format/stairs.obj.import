@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://c5gvykhag28bj"
-path="res://.godot/imported/stairs.obj-0a93415563bbe81017fb5b8358fe5e5e.mesh"
+path="res://.godot/imported/stairs.obj-e8f06d1f8a2b0d9c06b8e21f814813e9.mesh"
 
 [deps]
 
-files=["res://.godot/imported/stairs.obj-0a93415563bbe81017fb5b8358fe5e5e.mesh"]
+files=["res://.godot/imported/stairs.obj-e8f06d1f8a2b0d9c06b8e21f814813e9.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/stairs.obj"
-dest_files=["res://.godot/imported/stairs.obj-0a93415563bbe81017fb5b8358fe5e5e.mesh", "res://.godot/imported/stairs.obj-0a93415563bbe81017fb5b8358fe5e5e.mesh"]
+dest_files=["res://.godot/imported/stairs.obj-e8f06d1f8a2b0d9c06b8e21f814813e9.mesh", "res://.godot/imported/stairs.obj-e8f06d1f8a2b0d9c06b8e21f814813e9.mesh"]
 
 [params]
 

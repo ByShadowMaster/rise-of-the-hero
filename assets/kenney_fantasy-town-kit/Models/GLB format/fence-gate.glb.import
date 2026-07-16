@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cj8bbgdb8grva"
-path="res://.godot/imported/fence-gate.glb-328b93c77ccdd93fb1c0f8c3a54dd4b8.scn"
+path="res://.godot/imported/fence-gate.glb-12c04dcee9cd44c46ec655aab9c4adc5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/fence-gate.glb"
-dest_files=["res://.godot/imported/fence-gate.glb-328b93c77ccdd93fb1c0f8c3a54dd4b8.scn"]
+dest_files=["res://.godot/imported/fence-gate.glb-12c04dcee9cd44c46ec655aab9c4adc5.scn"]
 
 [params]
 

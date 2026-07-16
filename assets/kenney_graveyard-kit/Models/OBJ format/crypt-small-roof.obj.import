@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ck3ldml5qs8g6"
-path="res://.godot/imported/crypt-small-roof.obj-fee51c888fd989eda7c4b7a6579352b9.mesh"
+path="res://.godot/imported/crypt-small-roof.obj-910db41c48d50bc80ccfa9980a574234.mesh"
 
 [deps]
 
-files=["res://.godot/imported/crypt-small-roof.obj-fee51c888fd989eda7c4b7a6579352b9.mesh"]
+files=["res://.godot/imported/crypt-small-roof.obj-910db41c48d50bc80ccfa9980a574234.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/crypt-small-roof.obj"
-dest_files=["res://.godot/imported/crypt-small-roof.obj-fee51c888fd989eda7c4b7a6579352b9.mesh", "res://.godot/imported/crypt-small-roof.obj-fee51c888fd989eda7c4b7a6579352b9.mesh"]
+dest_files=["res://.godot/imported/crypt-small-roof.obj-910db41c48d50bc80ccfa9980a574234.mesh", "res://.godot/imported/crypt-small-roof.obj-910db41c48d50bc80ccfa9980a574234.mesh"]
 
 [params]
 

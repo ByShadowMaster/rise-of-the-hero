@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://8mvx5otb4lec"
-path="res://.godot/imported/lantern-candle.fbx-cdaec866be41b9c73a69cdcf5b46d770.scn"
+path="res://.godot/imported/lantern-candle.fbx-918857a14c26116e01a2e8a3dd1a829d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/lantern-candle.fbx"
-dest_files=["res://.godot/imported/lantern-candle.fbx-cdaec866be41b9c73a69cdcf5b46d770.scn"]
+dest_files=["res://.godot/imported/lantern-candle.fbx-918857a14c26116e01a2e8a3dd1a829d.scn"]
 
 [params]
 

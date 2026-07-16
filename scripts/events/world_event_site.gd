@@ -9,6 +9,9 @@ const NPC_SCENE := preload("res://scenes/npcs/graybox_npc.tscn")
 const ENEMY_PATHS := {
 	&"wolf": "res://data/enemies/wolf.tres",
 	&"slime": "res://data/enemies/slime.tres",
+	&"spider": "res://data/enemies/spider.tres",
+	&"skeleton": "res://data/enemies/skeleton.tres",
+	&"demon": "res://data/enemies/demon.tres",
 }
 
 var event_data: WorldEventData

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://eh0stnxfwx8s"
-path="res://.godot/imported/corridor-end.fbx-ab9587d068550f17ef66b9dacd93ce17.scn"
+path="res://.godot/imported/corridor-end.fbx-c17ac42d58564fd2ca2ee28d37a52cbd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/corridor-end.fbx"
-dest_files=["res://.godot/imported/corridor-end.fbx-ab9587d068550f17ef66b9dacd93ce17.scn"]
+dest_files=["res://.godot/imported/corridor-end.fbx-c17ac42d58564fd2ca2ee28d37a52cbd.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dsggxun7xa8y"
-path="res://.godot/imported/corridor-wide-intersection.obj-f3a3958f4fdd6bec7d5757c636ad6ccb.mesh"
+path="res://.godot/imported/corridor-wide-intersection.obj-e8d994ffb166d39b704c23d88a18674e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/corridor-wide-intersection.obj-f3a3958f4fdd6bec7d5757c636ad6ccb.mesh"]
+files=["res://.godot/imported/corridor-wide-intersection.obj-e8d994ffb166d39b704c23d88a18674e.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/corridor-wide-intersection.obj"
-dest_files=["res://.godot/imported/corridor-wide-intersection.obj-f3a3958f4fdd6bec7d5757c636ad6ccb.mesh", "res://.godot/imported/corridor-wide-intersection.obj-f3a3958f4fdd6bec7d5757c636ad6ccb.mesh"]
+dest_files=["res://.godot/imported/corridor-wide-intersection.obj-e8d994ffb166d39b704c23d88a18674e.mesh", "res://.godot/imported/corridor-wide-intersection.obj-e8d994ffb166d39b704c23d88a18674e.mesh"]
 
 [params]
 

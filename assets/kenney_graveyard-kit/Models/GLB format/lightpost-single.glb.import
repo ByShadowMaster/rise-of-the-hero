@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cphatfcnjha6n"
-path="res://.godot/imported/lightpost-single.glb-ea29647a52d11a3e03a76faa0d7207fd.scn"
+path="res://.godot/imported/lightpost-single.glb-cd232e2c28c5b95fc3491646e6814ef6.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/lightpost-single.glb"
-dest_files=["res://.godot/imported/lightpost-single.glb-ea29647a52d11a3e03a76faa0d7207fd.scn"]
+dest_files=["res://.godot/imported/lightpost-single.glb-cd232e2c28c5b95fc3491646e6814ef6.scn"]
 
 [params]
 

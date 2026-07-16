@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ci0s3y8dqsiq4"
-path.s3tc="res://.godot/imported/colormap.png-f62f5114f7847b46edb9468296061f98.s3tc.ctex"
+uid="uid://bl4x4lsq6iomq"
+path.s3tc="res://.godot/imported/colormap.png-3c35174c054a08e2bb7d067e35e5bf6e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,7 +12,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/Textures/colormap.png"
-dest_files=["res://.godot/imported/colormap.png-f62f5114f7847b46edb9468296061f98.s3tc.ctex"]
+dest_files=["res://.godot/imported/colormap.png-3c35174c054a08e2bb7d067e35e5bf6e.s3tc.ctex"]
 
 [params]
 

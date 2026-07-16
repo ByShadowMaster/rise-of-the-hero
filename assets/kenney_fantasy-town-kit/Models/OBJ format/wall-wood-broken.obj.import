@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bg6531uwcrfr3"
-path="res://.godot/imported/wall-wood-broken.obj-b8e977d4641e3e542566697c2f30845b.mesh"
+path="res://.godot/imported/wall-wood-broken.obj-c78e16d4caf886af80658c41b310a90f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-broken.obj-b8e977d4641e3e542566697c2f30845b.mesh"]
+files=["res://.godot/imported/wall-wood-broken.obj-c78e16d4caf886af80658c41b310a90f.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-broken.obj"
-dest_files=["res://.godot/imported/wall-wood-broken.obj-b8e977d4641e3e542566697c2f30845b.mesh", "res://.godot/imported/wall-wood-broken.obj-b8e977d4641e3e542566697c2f30845b.mesh"]
+dest_files=["res://.godot/imported/wall-wood-broken.obj-c78e16d4caf886af80658c41b310a90f.mesh", "res://.godot/imported/wall-wood-broken.obj-c78e16d4caf886af80658c41b310a90f.mesh"]
 
 [params]
 

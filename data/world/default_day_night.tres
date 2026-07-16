@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="DayNightConfig" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/day_night/day_night_config.gd" id="1_cfg"]
+[ext_resource type="Texture2D" path="res://assets/kenney_skyboxes/Skyboxes/skybox-day.png" id="2_day"]
+[ext_resource type="Texture2D" path="res://assets/kenney_skyboxes/Skyboxes/skybox-morning.png" id="3_morning"]
+[ext_resource type="Texture2D" path="res://assets/kenney_skyboxes/Skyboxes/skybox-night.png" id="4_night"]
+[ext_resource type="Texture2D" path="res://assets/kenney_skyboxes/Skyboxes/skybox-alien.png" id="5_alien"]
+[ext_resource type="Texture2D" path="res://assets/kenney_skyboxes/Skyboxes/skybox-space.png" id="6_space"]
+
+[resource]
+script = ExtResource("1_cfg")
+day_length_seconds = 900.0
+start_hour = 8.0
+pause_when_game_paused = true
+sunrise_hour = 6.0
+sunset_hour = 18.5
+dawn_duration_hours = 1.25
+dusk_duration_hours = 1.25
+sun_day_color = Color(1, 0.96, 0.88, 1)
+sun_dawn_color = Color(1, 0.62, 0.35, 1)
+sun_dusk_color = Color(1, 0.45, 0.22, 1)
+sun_day_energy = 1.15
+sun_dawn_energy = 0.85
+sun_dusk_energy = 0.75
+sun_night_energy = 0.0
+sun_max_elevation_deg = 62.0
+moon_color = Color(0.55, 0.65, 0.95, 1)
+moon_night_energy = 0.28
+moon_day_energy = 0.0
+moon_max_elevation_deg = 48.0
+ambient_day_color = Color(0.62, 0.68, 0.74, 1)
+ambient_dawn_color = Color(0.78, 0.55, 0.42, 1)
+ambient_dusk_color = Color(0.72, 0.42, 0.38, 1)
+ambient_night_color = Color(0.18, 0.22, 0.38, 1)
+ambient_day_energy = 0.55
+ambient_dawn_energy = 0.42
+ambient_dusk_energy = 0.38
+ambient_night_energy = 0.18
+sky_day_color = Color(0.55, 0.62, 0.72, 1)
+sky_dawn_color = Color(0.85, 0.55, 0.38, 1)
+sky_dusk_color = Color(0.72, 0.32, 0.28, 1)
+sky_night_color = Color(0.06, 0.08, 0.16, 1)
+use_skyboxes = true
+skybox_day = ExtResource("2_day")
+skybox_morning = ExtResource("3_morning")
+skybox_night = ExtResource("4_night")
+skybox_alien = ExtResource("5_alien")
+skybox_space = ExtResource("6_space")
+skybox_energy_day = 1.0
+skybox_energy_dawn = 0.95
+skybox_energy_dusk = 0.9
+skybox_energy_night = 0.75
+skybox_tint_day = Color(1, 1, 1, 1)
+skybox_tint_dawn = Color(1.05, 0.95, 0.88, 1)
+skybox_tint_dusk = Color(1.08, 0.85, 0.78, 1)
+skybox_tint_night = Color(0.85, 0.9, 1.05, 1)
+fog_day_color = Color(0.62, 0.68, 0.72, 1)
+fog_dawn_color = Color(0.82, 0.6, 0.45, 1)
+fog_dusk_color = Color(0.7, 0.4, 0.35, 1)
+fog_night_color = Color(0.12, 0.14, 0.22, 1)
+fog_day_density = 0.0035
+fog_dawn_density = 0.0055
+fog_dusk_density = 0.006
+fog_night_density = 0.0085
+fog_sky_affect_day = 0.55
+fog_sky_affect_night = 0.85
+night_light_energy_day = 0.15
+night_light_energy_night = 1.35

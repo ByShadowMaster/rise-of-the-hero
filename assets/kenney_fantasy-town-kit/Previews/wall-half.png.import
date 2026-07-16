@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dt1hfrutdlksh"
-path="res://.godot/imported/wall-half.png-249bbfa5fc01e5d332e0c77f3841e19c.ctex"
+path="res://.godot/imported/wall-half.png-19ad7c34ab360f410b3d383a7245d392.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/wall-half.png"
-dest_files=["res://.godot/imported/wall-half.png-249bbfa5fc01e5d332e0c77f3841e19c.ctex"]
+dest_files=["res://.godot/imported/wall-half.png-19ad7c34ab360f410b3d383a7245d392.ctex"]
 
 [params]
 

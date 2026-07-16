@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dbd0ib785s4pr"
-path="res://.godot/imported/wall-wood-window-stone.obj-9865474ab66ac442234b533152530143.mesh"
+path="res://.godot/imported/wall-wood-window-stone.obj-c836328797daeb4c862ca0b62639a86a.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-wood-window-stone.obj-9865474ab66ac442234b533152530143.mesh"]
+files=["res://.godot/imported/wall-wood-window-stone.obj-c836328797daeb4c862ca0b62639a86a.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-wood-window-stone.obj"
-dest_files=["res://.godot/imported/wall-wood-window-stone.obj-9865474ab66ac442234b533152530143.mesh", "res://.godot/imported/wall-wood-window-stone.obj-9865474ab66ac442234b533152530143.mesh"]
+dest_files=["res://.godot/imported/wall-wood-window-stone.obj-c836328797daeb4c862ca0b62639a86a.mesh", "res://.godot/imported/wall-wood-window-stone.obj-c836328797daeb4c862ca0b62639a86a.mesh"]
 
 [params]
 

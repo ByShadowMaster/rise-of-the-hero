@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cu28yxa00y5t4"
-path="res://.godot/imported/debris-wood.glb-470d80c0593a99535838fa3180516387.scn"
+path="res://.godot/imported/debris-wood.glb-ce0e92b3a17a65489c37f3315c2b9c84.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/debris-wood.glb"
-dest_files=["res://.godot/imported/debris-wood.glb-470d80c0593a99535838fa3180516387.scn"]
+dest_files=["res://.godot/imported/debris-wood.glb-ce0e92b3a17a65489c37f3315c2b9c84.scn"]
 
 [params]
 

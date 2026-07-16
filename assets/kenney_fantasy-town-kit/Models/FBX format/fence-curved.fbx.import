@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cdtfuydf6weda"
-path="res://.godot/imported/fence-curved.fbx-463122d725a5587231cae0c7083a6bbd.scn"
+path="res://.godot/imported/fence-curved.fbx-3c29437542f8cb348150a0a0bfa50cd2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/fence-curved.fbx"
-dest_files=["res://.godot/imported/fence-curved.fbx-463122d725a5587231cae0c7083a6bbd.scn"]
+dest_files=["res://.godot/imported/fence-curved.fbx-3c29437542f8cb348150a0a0bfa50cd2.scn"]
 
 [params]
 

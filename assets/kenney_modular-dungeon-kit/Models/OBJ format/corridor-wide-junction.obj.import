@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b34bwcwpi131x"
-path="res://.godot/imported/corridor-wide-junction.obj-c536d35db42094a2483733cdb1aa3410.mesh"
+path="res://.godot/imported/corridor-wide-junction.obj-ccbf84e741d6474a76a2e1be6c675891.mesh"
 
 [deps]
 
-files=["res://.godot/imported/corridor-wide-junction.obj-c536d35db42094a2483733cdb1aa3410.mesh"]
+files=["res://.godot/imported/corridor-wide-junction.obj-ccbf84e741d6474a76a2e1be6c675891.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/corridor-wide-junction.obj"
-dest_files=["res://.godot/imported/corridor-wide-junction.obj-c536d35db42094a2483733cdb1aa3410.mesh", "res://.godot/imported/corridor-wide-junction.obj-c536d35db42094a2483733cdb1aa3410.mesh"]
+dest_files=["res://.godot/imported/corridor-wide-junction.obj-ccbf84e741d6474a76a2e1be6c675891.mesh", "res://.godot/imported/corridor-wide-junction.obj-ccbf84e741d6474a76a2e1be6c675891.mesh"]
 
 [params]
 

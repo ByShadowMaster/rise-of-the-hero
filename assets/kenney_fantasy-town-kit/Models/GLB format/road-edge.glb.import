@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://psdlb0cd7ev3"
-path="res://.godot/imported/road-edge.glb-450c5d84393a4d0ea80c42c7c9c5abbf.scn"
+path="res://.godot/imported/road-edge.glb-73246fa4544f8070d8dc9a84fa42f508.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/road-edge.glb"
-dest_files=["res://.godot/imported/road-edge.glb-450c5d84393a4d0ea80c42c7c9c5abbf.scn"]
+dest_files=["res://.godot/imported/road-edge.glb-73246fa4544f8070d8dc9a84fa42f508.scn"]
 
 [params]
 

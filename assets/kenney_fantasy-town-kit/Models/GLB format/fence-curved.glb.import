@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://w82fcrx3m7qn"
-path="res://.godot/imported/fence-curved.glb-f4a81b64440eef478028d90a85c41c57.scn"
+path="res://.godot/imported/fence-curved.glb-6ae52540a2a8e56da05e5eea40061428.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/fence-curved.glb"
-dest_files=["res://.godot/imported/fence-curved.glb-f4a81b64440eef478028d90a85c41c57.scn"]
+dest_files=["res://.godot/imported/fence-curved.glb-6ae52540a2a8e56da05e5eea40061428.scn"]
 
 [params]
 

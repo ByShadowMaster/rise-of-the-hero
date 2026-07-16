@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://3qo3kdcnp6fr"
-path="res://.godot/imported/corridor-corner.obj-2bd8fec6bb399694c346340215a948ec.mesh"
+path="res://.godot/imported/corridor-corner.obj-09d52d93c4d6d6e413d3695bc2bb81f1.mesh"
 
 [deps]
 
-files=["res://.godot/imported/corridor-corner.obj-2bd8fec6bb399694c346340215a948ec.mesh"]
+files=["res://.godot/imported/corridor-corner.obj-09d52d93c4d6d6e413d3695bc2bb81f1.mesh"]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/OBJ format/corridor-corner.obj"
-dest_files=["res://.godot/imported/corridor-corner.obj-2bd8fec6bb399694c346340215a948ec.mesh", "res://.godot/imported/corridor-corner.obj-2bd8fec6bb399694c346340215a948ec.mesh"]
+dest_files=["res://.godot/imported/corridor-corner.obj-09d52d93c4d6d6e413d3695bc2bb81f1.mesh", "res://.godot/imported/corridor-corner.obj-09d52d93c4d6d6e413d3695bc2bb81f1.mesh"]
 
 [params]
 

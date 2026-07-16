@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cglfahh4pg6pr"
-path="res://.godot/imported/grave-border.obj-012a8fe85f5e4f5ccef9bfe25e37710b.mesh"
+path="res://.godot/imported/grave-border.obj-4267c6b6bf2b07313faa4b2105610598.mesh"
 
 [deps]
 
-files=["res://.godot/imported/grave-border.obj-012a8fe85f5e4f5ccef9bfe25e37710b.mesh"]
+files=["res://.godot/imported/grave-border.obj-4267c6b6bf2b07313faa4b2105610598.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/grave-border.obj"
-dest_files=["res://.godot/imported/grave-border.obj-012a8fe85f5e4f5ccef9bfe25e37710b.mesh", "res://.godot/imported/grave-border.obj-012a8fe85f5e4f5ccef9bfe25e37710b.mesh"]
+dest_files=["res://.godot/imported/grave-border.obj-4267c6b6bf2b07313faa4b2105610598.mesh", "res://.godot/imported/grave-border.obj-4267c6b6bf2b07313faa4b2105610598.mesh"]
 
 [params]
 

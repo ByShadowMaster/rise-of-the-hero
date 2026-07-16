@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bx6escg7agqcf"
-path="res://.godot/imported/character-skeleton.glb-ee77c1597d44c527f90573c52edebf76.scn"
+path="res://.godot/imported/character-skeleton.glb-934bdef17f6c7eff929b095bd727be1d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/character-skeleton.glb"
-dest_files=["res://.godot/imported/character-skeleton.glb-ee77c1597d44c527f90573c52edebf76.scn"]
+dest_files=["res://.godot/imported/character-skeleton.glb-934bdef17f6c7eff929b095bd727be1d.scn"]
 
 [params]
 

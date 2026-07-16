@@ -1,7 +1,8 @@
-[gd_scene load_steps=5 format=3 uid="uid://item_pickup_001"]
+[gd_scene load_steps=6 format=3 uid="uid://item_pickup_001"]
 
 [ext_resource type="Script" path="res://scripts/loot/item_pickup.gd" id="1_pickup"]
 [ext_resource type="Script" path="res://scripts/art/pickup_visual.gd" id="2_art"]
+[ext_resource type="Script" path="res://scripts/vfx/loot_glow_vfx.gd" id="3_glow"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_pickup"]
 radius = 0.7
@@ -26,6 +27,9 @@ mesh = SubResource("SphereMesh_pickup")
 
 [node name="PickupVisual" type="Node" parent="."]
 script = ExtResource("2_art")
+
+[node name="LootGlowVfx" type="Node" parent="."]
+script = ExtResource("3_glow")
 
 [node name="Label3D" type="Label3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)

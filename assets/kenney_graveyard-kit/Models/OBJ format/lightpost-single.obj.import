@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bg7ynarb31t72"
-path="res://.godot/imported/lightpost-single.obj-57635474d644bb53d9493d447fb82752.mesh"
+path="res://.godot/imported/lightpost-single.obj-dd69b0bd668170145d0c5dbe823c8c77.mesh"
 
 [deps]
 
-files=["res://.godot/imported/lightpost-single.obj-57635474d644bb53d9493d447fb82752.mesh"]
+files=["res://.godot/imported/lightpost-single.obj-dd69b0bd668170145d0c5dbe823c8c77.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/lightpost-single.obj"
-dest_files=["res://.godot/imported/lightpost-single.obj-57635474d644bb53d9493d447fb82752.mesh", "res://.godot/imported/lightpost-single.obj-57635474d644bb53d9493d447fb82752.mesh"]
+dest_files=["res://.godot/imported/lightpost-single.obj-dd69b0bd668170145d0c5dbe823c8c77.mesh", "res://.godot/imported/lightpost-single.obj-dd69b0bd668170145d0c5dbe823c8c77.mesh"]
 
 [params]
 

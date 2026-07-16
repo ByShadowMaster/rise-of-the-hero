@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://hy5t7a7aee2q"
-path="res://.godot/imported/fountain-corner-inner-square.glb-480afeea98efccee8c4c8b505284f633.scn"
+path="res://.godot/imported/fountain-corner-inner-square.glb-7993bcd20d95c5253f11475565d2c5c4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/fountain-corner-inner-square.glb"
-dest_files=["res://.godot/imported/fountain-corner-inner-square.glb-480afeea98efccee8c4c8b505284f633.scn"]
+dest_files=["res://.godot/imported/fountain-corner-inner-square.glb-7993bcd20d95c5253f11475565d2c5c4.scn"]
 
 [params]
 

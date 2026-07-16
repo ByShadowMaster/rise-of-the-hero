@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cril01mi8lsxs"
-path="res://.godot/imported/road-corner-inner.glb-9468f2b83bc10d399073650a24149aed.scn"
+path="res://.godot/imported/road-corner-inner.glb-e613ebaa8ca2fb04bbc760917c78ab6b.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/road-corner-inner.glb"
-dest_files=["res://.godot/imported/road-corner-inner.glb-9468f2b83bc10d399073650a24149aed.scn"]
+dest_files=["res://.godot/imported/road-corner-inner.glb-e613ebaa8ca2fb04bbc760917c78ab6b.scn"]
 
 [params]
 

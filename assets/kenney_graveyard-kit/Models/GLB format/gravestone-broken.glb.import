@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bef3k6rcndb7r"
-path="res://.godot/imported/gravestone-broken.glb-1213e0d6c829e338f40884d7468fe36a.scn"
+path="res://.godot/imported/gravestone-broken.glb-61a31949c7fe5773bbf43c3eef7a4d23.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/gravestone-broken.glb"
-dest_files=["res://.godot/imported/gravestone-broken.glb-1213e0d6c829e338f40884d7468fe36a.scn"]
+dest_files=["res://.godot/imported/gravestone-broken.glb-61a31949c7fe5773bbf43c3eef7a4d23.scn"]
 
 [params]
 

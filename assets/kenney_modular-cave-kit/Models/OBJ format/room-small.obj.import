@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://var558k18n56"
-path="res://.godot/imported/room-small.obj-c99a2f569438fc42b85ff29d6a6a3cbb.mesh"
+path="res://.godot/imported/room-small.obj-08ec45e949bcd6d94bae586bec3b7461.mesh"
 
 [deps]
 
-files=["res://.godot/imported/room-small.obj-c99a2f569438fc42b85ff29d6a6a3cbb.mesh"]
+files=["res://.godot/imported/room-small.obj-08ec45e949bcd6d94bae586bec3b7461.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/room-small.obj"
-dest_files=["res://.godot/imported/room-small.obj-c99a2f569438fc42b85ff29d6a6a3cbb.mesh", "res://.godot/imported/room-small.obj-c99a2f569438fc42b85ff29d6a6a3cbb.mesh"]
+dest_files=["res://.godot/imported/room-small.obj-08ec45e949bcd6d94bae586bec3b7461.mesh", "res://.godot/imported/room-small.obj-08ec45e949bcd6d94bae586bec3b7461.mesh"]
 
 [params]
 

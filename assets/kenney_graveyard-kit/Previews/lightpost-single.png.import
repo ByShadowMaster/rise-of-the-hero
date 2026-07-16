@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dk85y5jm8atju"
-path="res://.godot/imported/lightpost-single.png-6efcdf598e80c7a760e6d058c0d5e8a9.ctex"
+path="res://.godot/imported/lightpost-single.png-a79db3e0a9945b410550502a4bbcbc04.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/lightpost-single.png"
-dest_files=["res://.godot/imported/lightpost-single.png-6efcdf598e80c7a760e6d058c0d5e8a9.ctex"]
+dest_files=["res://.godot/imported/lightpost-single.png-a79db3e0a9945b410550502a4bbcbc04.ctex"]
 
 [params]
 

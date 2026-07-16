@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dabtrmea277m1"
-path="res://.godot/imported/cross-wood.obj-7c061be123fb4bac7433bfaa3cb5c212.mesh"
+path="res://.godot/imported/cross-wood.obj-19e57f06c55f1ac054cb8a68a529b6e7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/cross-wood.obj-7c061be123fb4bac7433bfaa3cb5c212.mesh"]
+files=["res://.godot/imported/cross-wood.obj-19e57f06c55f1ac054cb8a68a529b6e7.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/cross-wood.obj"
-dest_files=["res://.godot/imported/cross-wood.obj-7c061be123fb4bac7433bfaa3cb5c212.mesh", "res://.godot/imported/cross-wood.obj-7c061be123fb4bac7433bfaa3cb5c212.mesh"]
+dest_files=["res://.godot/imported/cross-wood.obj-19e57f06c55f1ac054cb8a68a529b6e7.mesh", "res://.godot/imported/cross-wood.obj-19e57f06c55f1ac054cb8a68a529b6e7.mesh"]
 
 [params]
 

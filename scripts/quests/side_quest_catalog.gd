@@ -18,7 +18,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"guard_captain",
 		[_kill(&"obj_kill", "Defeat Slimes", &"slime", 3)],
-		40, 60,
+		28, 36,
 		[], [&"slime_gel"], [2]
 	)
 	_q(
@@ -28,7 +28,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"farmer",
 		[_collect(&"obj_wood", "Collect Wood", &"wood", 6)],
-		35, 50,
+		24, 30,
 		[], [&"wood"], [3]
 	)
 	_q(
@@ -38,7 +38,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"farmer",
 		[_collect(&"obj_stone", "Collect Stone", &"stone", 5)],
-		35, 50,
+		24, 30,
 		[], [&"stone"], [2]
 	)
 	_q(
@@ -48,7 +48,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"farmer",
 		[_find(&"obj_rake", "Find the Farmer's Rake", &"farmers_rake", 1)],
-		50, 70,
+		35, 42,
 		[], [&"wood", &"stone"], [2, 2]
 	)
 	_q(
@@ -61,7 +61,7 @@ static func _register_village() -> void:
 			_collect(&"obj_gel", "Collect Slime Gel", &"slime_gel", 3),
 			_deliver(&"obj_del", "Deliver gel to the Healer", &"healer", &"slime_gel", 3),
 		],
-		70, 90,
+		49, 54,
 		[], [&"health_potion"], [2]
 	)
 	_q(
@@ -74,7 +74,7 @@ static func _register_village() -> void:
 			_collect(&"obj_ore", "Collect Iron Ore", &"iron_ore", 3),
 			_deliver(&"obj_del", "Deliver ore to the Blacksmith", &"blacksmith", &"iron_ore", 3),
 		],
-		80, 100,
+		56, 60,
 		[], [&"iron_ore"], [1],
 		1, ItemData.ItemRarity.COMMON
 	)
@@ -85,7 +85,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"guard_captain",
 		[_collect(&"obj_pelt", "Collect Wolf Pelts", &"wolf_pelt", 3)],
-		60, 85,
+		42, 51,
 		[], [&"wolf_fang"], [1]
 	)
 	_q(
@@ -95,7 +95,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"merchant",
 		[_find(&"obj_locket", "Find the Lost Locket", &"lost_locket", 1)],
-		55, 75,
+		38, 45,
 		[], [&"health_potion"], [1],
 		1, ItemData.ItemRarity.COMMON, EquipmentData.EquipmentSlot.GLOVES
 	)
@@ -106,7 +106,7 @@ static func _register_village() -> void:
 		QuestData.QuestRegion.VILLAGE,
 		&"guard_captain",
 		[_kill(&"obj_wolves", "Defeat Wolves", &"wolf", 4)],
-		70, 100,
+		49, 60,
 		[], [&"wolf_pelt"], [2]
 	)
 	_q(
@@ -119,7 +119,7 @@ static func _register_village() -> void:
 			_find(&"obj_ledger", "Find the Merchant's Ledger", &"merchants_ledger", 1),
 			_deliver(&"obj_del", "Return the ledger", &"merchant", &"merchants_ledger", 1),
 		],
-		65, 80,
+		46, 48,
 		[], [&"wood"], [4]
 	)
 
@@ -133,7 +133,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"hunter",
 		[_kill(&"obj_beasts", "Defeat forest beasts", &"", 8)],
-		90, 140,
+		63, 84,
 		[], [&"wolf_fang", &"slime_gel"], [2, 2],
 		0, ItemData.ItemRarity.COMMON, EquipmentData.EquipmentSlot.WEAPON,
 		[]
@@ -145,7 +145,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"alchemist",
 		[_collect(&"obj_ess", "Collect Forest Essence", &"forest_essence", 1)],
-		100, 150,
+		70, 90,
 		[], [&"spider_venom"], [1]
 	)
 	_q(
@@ -155,7 +155,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"hunter",
 		[_explore(&"obj_exp", "Explore the Great Forest", &"forest", 1)],
-		40, 70,
+		28, 42,
 		[], [&"wood"], [5]
 	)
 	_q(
@@ -165,7 +165,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"hunter",
 		[_find(&"obj_map", "Find the Hunter's Map", &"hunters_map", 1)],
-		85, 120,
+		59, 72,
 		[], [&"wolf_pelt"], [2],
 		1, ItemData.ItemRarity.RARE, EquipmentData.EquipmentSlot.BOOTS
 	)
@@ -176,7 +176,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"alchemist",
 		[_collect(&"obj_venom", "Collect Spider Venom", &"spider_venom", 3)],
-		95, 130,
+		66, 78,
 		[], [&"greater_health_potion"], [1]
 	)
 	_q(
@@ -189,7 +189,7 @@ static func _register_forest() -> void:
 			_collect(&"obj_ess", "Collect Forest Essence", &"forest_essence", 1),
 			_deliver(&"obj_del", "Deliver essence to the Alchemist", &"alchemist", &"forest_essence", 1),
 		],
-		110, 160,
+		77, 96,
 		[], [&"health_potion", &"spider_venom"], [2, 1]
 	)
 	_q(
@@ -199,7 +199,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"hunter",
 		[_kill(&"obj_boss", "Defeat the Forest Guardian", &"forest_guardian", 1)],
-		200, 300,
+		120, 160,
 		[], [&"forest_essence", &"guardian_heart"], [1, 1],
 		1, ItemData.ItemRarity.RARE, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
@@ -214,7 +214,7 @@ static func _register_forest() -> void:
 			_collect(&"obj_wood", "Collect Wood", &"wood", 8),
 			_collect(&"obj_ore", "Collect Iron Ore", &"iron_ore", 4),
 		],
-		100, 140,
+		70, 84,
 		[], [&"iron_ore", &"wood"], [2, 4]
 	)
 	_q(
@@ -224,7 +224,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"hunter",
 		[_explore(&"obj_cave", "Explore the Cave Region", &"cave", 1)],
-		80, 110,
+		56, 66,
 		[], [&"stone", &"iron_ore"], [3, 2]
 	)
 	_q(
@@ -234,7 +234,7 @@ static func _register_forest() -> void:
 		QuestData.QuestRegion.FOREST,
 		&"merchant",
 		[_find(&"obj_relic", "Find the Stolen Relic", &"stolen_relic", 1)],
-		120, 170,
+		84, 102,
 		[], [&"iron_ore"], [2],
 		1, ItemData.ItemRarity.RARE, EquipmentData.EquipmentSlot.SHIELD
 	)
@@ -248,7 +248,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"scholar",
 		[_explore(&"obj_cave", "Explore the Cave Region", &"cave", 1)],
-		70, 100,
+		49, 60,
 		[], [&"iron_ore"], [3]
 	)
 	_q(
@@ -258,7 +258,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"scholar",
 		[_collect(&"obj_ore", "Collect Iron Ore", &"iron_ore", 6)],
-		110, 160,
+		77, 96,
 		[], [&"iron_ore", &"stone"], [3, 3]
 	)
 	_q(
@@ -268,7 +268,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"guard_captain",
 		[_kill(&"obj_kill", "Defeat forest beasts", &"", 10)],
-		120, 180,
+		84, 108,
 		[], [&"wolf_fang"], [3],
 		1, ItemData.ItemRarity.RARE, EquipmentData.EquipmentSlot.HELMET
 	)
@@ -279,7 +279,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"scholar",
 		[_find(&"obj_tome", "Find the Scholar's Tome", &"scholars_tome", 1)],
-		130, 190,
+		91, 114,
 		[], [&"ancient_bone"], [1],
 		1, ItemData.ItemRarity.RARE, EquipmentData.EquipmentSlot.CHEST
 	)
@@ -290,7 +290,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"alchemist",
 		[_collect(&"obj_bone", "Collect Ancient Bone", &"ancient_bone", 3)],
-		140, 200,
+		98, 120,
 		[], [&"spider_venom", &"ancient_bone"], [2, 1]
 	)
 	_q(
@@ -303,8 +303,8 @@ static func _register_dungeon() -> void:
 			_collect(&"obj_ore", "Collect Iron Ore", &"iron_ore", 5),
 			_deliver(&"obj_del", "Deliver ore to the Blacksmith", &"blacksmith", &"iron_ore", 5),
 		],
-		150, 210,
-		[], [&"steel_sword"], [1]
+		105, 126,
+		[], [&"iron_ore"], [4]
 	)
 	_q(
 		&"side_d_stone_cache",
@@ -313,7 +313,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"farmer",
 		[_collect(&"obj_stone", "Collect Stone", &"stone", 8)],
-		90, 130,
+		63, 78,
 		[], [&"stone"], [4]
 	)
 	_q(
@@ -323,7 +323,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"scholar",
 		[_explore(&"obj_ruins", "Explore the Ruined Kingdom", &"ruins", 1)],
-		120, 180,
+		84, 108,
 		[], [&"ancient_bone"], [2]
 	)
 	_q(
@@ -333,7 +333,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"scholar",
 		[_find(&"obj_signet", "Find the Royal Signet", &"royal_signet", 1)],
-		160, 230,
+		112, 138,
 		[], [&"iron_ore"], [4],
 		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.GLOVES
 	)
@@ -344,7 +344,7 @@ static func _register_dungeon() -> void:
 		QuestData.QuestRegion.DUNGEON,
 		&"guard_captain",
 		[_kill(&"obj_kill", "Defeat forest beasts", &"", 15)],
-		180, 260,
+		126, 156,
 		[], [&"wolf_pelt", &"slime_gel"], [3, 4],
 		1, ItemData.ItemRarity.RARE, EquipmentData.EquipmentSlot.BOOTS
 	)
@@ -359,7 +359,7 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"seer",
 		[_explore(&"obj_cor", "Explore the Corrupted Lands", &"corrupted", 1)],
-		150, 220,
+		105, 132,
 		[], [&"demon_crystal"], [1],
 		0, ItemData.ItemRarity.COMMON, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
@@ -371,7 +371,7 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"seer",
 		[_explore(&"obj_castle", "Explore the Demon Castle", &"demon_castle", 1)],
-		180, 260,
+		126, 156,
 		[], [&"demon_crystal"], [1],
 		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.SHIELD,
 		need_main
@@ -383,7 +383,7 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"seer",
 		[_collect(&"obj_crystal", "Collect Demon Crystal", &"demon_crystal", 2)],
-		200, 300,
+		140, 180,
 		[], [&"demon_crystal", &"ancient_bone"], [1, 2],
 		0, ItemData.ItemRarity.COMMON, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
@@ -395,7 +395,7 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"seer",
 		[_find(&"obj_amulet", "Find the Corrupted Amulet", &"corrupted_amulet", 1)],
-		220, 320,
+		154, 192,
 		[], [&"spider_venom"], [2],
 		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.HELMET,
 		need_main
@@ -410,7 +410,7 @@ static func _register_endgame() -> void:
 			_collect(&"obj_crystal", "Collect Demon Crystal", &"demon_crystal", 1),
 			_deliver(&"obj_del", "Deliver crystal to the Elder", &"village_elder", &"demon_crystal", 1),
 		],
-		240, 340,
+		168, 204,
 		[], [&"greater_health_potion"], [2],
 		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.CHEST,
 		need_main
@@ -422,7 +422,7 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"guard_captain",
 		[_kill(&"obj_kill", "Defeat forest beasts", &"", 20)],
-		220, 340,
+		154, 204,
 		[], [&"wolf_fang", &"slime_gel"], [4, 4],
 		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
@@ -437,7 +437,7 @@ static func _register_endgame() -> void:
 			_collect(&"obj_bone", "Collect Ancient Bone", &"ancient_bone", 4),
 			_collect(&"obj_crystal", "Collect Demon Crystal", &"demon_crystal", 2),
 		],
-		250, 360,
+		175, 216,
 		[], [&"ancient_bone", &"demon_crystal"], [2, 1],
 		0, ItemData.ItemRarity.COMMON, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
@@ -449,7 +449,7 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"hunter",
 		[_explore(&"obj_swamp", "Explore the Swamp", &"swamp", 1)],
-		160, 240,
+		112, 144,
 		[], [&"spider_venom", &"wood"], [2, 4],
 		0, ItemData.ItemRarity.COMMON, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
@@ -461,9 +461,9 @@ static func _register_endgame() -> void:
 		QuestData.QuestRegion.ENDGAME,
 		&"scholar",
 		[_find(&"obj_key", "Find Ancient Key Fragment", &"ancient_key_fragment", 1)],
-		200, 300,
+		140, 180,
 		[], [&"greater_health_potion"], [1],
-		1, ItemData.ItemRarity.LEGENDARY, EquipmentData.EquipmentSlot.WEAPON,
+		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.WEAPON,
 		need_main
 	)
 	_q(
@@ -476,9 +476,9 @@ static func _register_endgame() -> void:
 			_find(&"obj_signet", "Find the Royal Signet", &"royal_signet", 1),
 			_deliver(&"obj_del", "Deliver the signet to the Elder", &"village_elder", &"royal_signet", 1),
 		],
-		280, 400,
-		[], [&"demon_crystal", &"knight_sword"], [1, 1],
-		1, ItemData.ItemRarity.LEGENDARY, EquipmentData.EquipmentSlot.SHIELD,
+		196, 240,
+		[], [&"demon_crystal", &"ancient_bone"], [1, 3],
+		1, ItemData.ItemRarity.EPIC, EquipmentData.EquipmentSlot.SHIELD,
 		[&"side_d_royal_signet"]
 	)
 

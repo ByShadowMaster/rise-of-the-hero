@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dpra0soxd71kh"
-path="res://.godot/imported/poles-horizontal.obj-d043a52c9155e295e48906fb6073d2e5.mesh"
+path="res://.godot/imported/poles-horizontal.obj-c9c01aa26cc8cd5930c814b38231d699.mesh"
 
 [deps]
 
-files=["res://.godot/imported/poles-horizontal.obj-d043a52c9155e295e48906fb6073d2e5.mesh"]
+files=["res://.godot/imported/poles-horizontal.obj-c9c01aa26cc8cd5930c814b38231d699.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/poles-horizontal.obj"
-dest_files=["res://.godot/imported/poles-horizontal.obj-d043a52c9155e295e48906fb6073d2e5.mesh", "res://.godot/imported/poles-horizontal.obj-d043a52c9155e295e48906fb6073d2e5.mesh"]
+dest_files=["res://.godot/imported/poles-horizontal.obj-c9c01aa26cc8cd5930c814b38231d699.mesh", "res://.godot/imported/poles-horizontal.obj-c9c01aa26cc8cd5930c814b38231d699.mesh"]
 
 [params]
 

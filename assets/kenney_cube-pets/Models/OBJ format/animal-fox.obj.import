@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://6b1ncdiqrye0"
-path="res://.godot/imported/animal-fox.obj-fa1d9f016f4ca6b9c08efc56ddd625d5.mesh"
+path="res://.godot/imported/animal-fox.obj-1da3ff0abd1d458c3ecdca4e5a6924f7.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-fox.obj-fa1d9f016f4ca6b9c08efc56ddd625d5.mesh"]
+files=["res://.godot/imported/animal-fox.obj-1da3ff0abd1d458c3ecdca4e5a6924f7.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-fox.obj"
-dest_files=["res://.godot/imported/animal-fox.obj-fa1d9f016f4ca6b9c08efc56ddd625d5.mesh", "res://.godot/imported/animal-fox.obj-fa1d9f016f4ca6b9c08efc56ddd625d5.mesh"]
+dest_files=["res://.godot/imported/animal-fox.obj-1da3ff0abd1d458c3ecdca4e5a6924f7.mesh", "res://.godot/imported/animal-fox.obj-1da3ff0abd1d458c3ecdca4e5a6924f7.mesh"]
 
 [params]
 

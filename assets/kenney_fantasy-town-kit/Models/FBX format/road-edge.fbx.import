@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bsd11olrbffx2"
-path="res://.godot/imported/road-edge.fbx-b0e1f98ae89e31a0139826237f70bb95.scn"
+path="res://.godot/imported/road-edge.fbx-fd6ed5c35d598f22c3b1d673cb02b7a3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/road-edge.fbx"
-dest_files=["res://.godot/imported/road-edge.fbx-b0e1f98ae89e31a0139826237f70bb95.scn"]
+dest_files=["res://.godot/imported/road-edge.fbx-fd6ed5c35d598f22c3b1d673cb02b7a3.scn"]
 
 [params]
 

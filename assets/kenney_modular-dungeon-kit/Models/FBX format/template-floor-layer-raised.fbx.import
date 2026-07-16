@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cv2jldbw1gd47"
-path="res://.godot/imported/template-floor-layer-raised.fbx-af7cf19c6ba88e23ae8861e9c0edc90f.scn"
+path="res://.godot/imported/template-floor-layer-raised.fbx-e5fd3832c4b982d968cb69c1cfbcabc8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/template-floor-layer-raised.fbx"
-dest_files=["res://.godot/imported/template-floor-layer-raised.fbx-af7cf19c6ba88e23ae8861e9c0edc90f.scn"]
+dest_files=["res://.godot/imported/template-floor-layer-raised.fbx-e5fd3832c4b982d968cb69c1cfbcabc8.scn"]
 
 [params]
 

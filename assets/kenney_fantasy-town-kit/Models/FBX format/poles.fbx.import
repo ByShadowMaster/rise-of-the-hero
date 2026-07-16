@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bucic1vhdgxvl"
-path="res://.godot/imported/poles.fbx-d8d8c6fb40dfd11fbe764bb2188a78b1.scn"
+path="res://.godot/imported/poles.fbx-d5db0d969ec76d9b3358c87a5f1acbc5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/poles.fbx"
-dest_files=["res://.godot/imported/poles.fbx-d8d8c6fb40dfd11fbe764bb2188a78b1.scn"]
+dest_files=["res://.godot/imported/poles.fbx-d5db0d969ec76d9b3358c87a5f1acbc5.scn"]
 
 [params]
 

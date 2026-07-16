@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dv6243k317lj3"
-path="res://.godot/imported/animal-chick.png-4420b2186b3c12b24f80436920074bf5.ctex"
+path="res://.godot/imported/animal-chick.png-2ca0da58859b0fadc82f966021c12797.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Previews/animal-chick.png"
-dest_files=["res://.godot/imported/animal-chick.png-4420b2186b3c12b24f80436920074bf5.ctex"]
+dest_files=["res://.godot/imported/animal-chick.png-2ca0da58859b0fadc82f966021c12797.ctex"]
 
 [params]
 

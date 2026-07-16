@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://lvchy3bmod1o"
-path="res://.godot/imported/hay-bale.obj-80793b12526880441395e73ac7201c57.mesh"
+path="res://.godot/imported/hay-bale.obj-7cda2d9a981260e33a0e41d4dc61c25e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/hay-bale.obj-80793b12526880441395e73ac7201c57.mesh"]
+files=["res://.godot/imported/hay-bale.obj-7cda2d9a981260e33a0e41d4dc61c25e.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/hay-bale.obj"
-dest_files=["res://.godot/imported/hay-bale.obj-80793b12526880441395e73ac7201c57.mesh", "res://.godot/imported/hay-bale.obj-80793b12526880441395e73ac7201c57.mesh"]
+dest_files=["res://.godot/imported/hay-bale.obj-7cda2d9a981260e33a0e41d4dc61c25e.mesh", "res://.godot/imported/hay-bale.obj-7cda2d9a981260e33a0e41d4dc61c25e.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ck42ev4qcca3o"
-path="res://.godot/imported/corridor-corner.fbx-4f5894bd0a119ab1bbeda94d0f7fc260.scn"
+path="res://.godot/imported/corridor-corner.fbx-fa17cf67fe6a6d1a40aab9562f4d0592.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/corridor-corner.fbx"
-dest_files=["res://.godot/imported/corridor-corner.fbx-4f5894bd0a119ab1bbeda94d0f7fc260.scn"]
+dest_files=["res://.godot/imported/corridor-corner.fbx-fa17cf67fe6a6d1a40aab9562f4d0592.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dsvv70wg3l1fe"
-path="res://.godot/imported/animal-cow.glb-1a021a6b62ce68dd1aa01cfdbf5f1d30.scn"
+path="res://.godot/imported/animal-cow.glb-87e3c233807294a458dc127f9d904633.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-cow.glb"
-dest_files=["res://.godot/imported/animal-cow.glb-1a021a6b62ce68dd1aa01cfdbf5f1d30.scn"]
+dest_files=["res://.godot/imported/animal-cow.glb-87e3c233807294a458dc127f9d904633.scn"]
 
 [params]
 

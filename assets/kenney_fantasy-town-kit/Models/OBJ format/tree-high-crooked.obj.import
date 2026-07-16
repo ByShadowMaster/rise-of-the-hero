@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://ba3j3ws2cha42"
-path="res://.godot/imported/tree-high-crooked.obj-5bc02f6edaed5e34aff50b92208a6ff3.mesh"
+path="res://.godot/imported/tree-high-crooked.obj-6a3a1c521c43bf56e2e30dc36d504bc6.mesh"
 
 [deps]
 
-files=["res://.godot/imported/tree-high-crooked.obj-5bc02f6edaed5e34aff50b92208a6ff3.mesh"]
+files=["res://.godot/imported/tree-high-crooked.obj-6a3a1c521c43bf56e2e30dc36d504bc6.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/tree-high-crooked.obj"
-dest_files=["res://.godot/imported/tree-high-crooked.obj-5bc02f6edaed5e34aff50b92208a6ff3.mesh", "res://.godot/imported/tree-high-crooked.obj-5bc02f6edaed5e34aff50b92208a6ff3.mesh"]
+dest_files=["res://.godot/imported/tree-high-crooked.obj-6a3a1c521c43bf56e2e30dc36d504bc6.mesh", "res://.godot/imported/tree-high-crooked.obj-6a3a1c521c43bf56e2e30dc36d504bc6.mesh"]
 
 [params]
 

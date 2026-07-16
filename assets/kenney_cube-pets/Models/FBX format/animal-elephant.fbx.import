@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://djh0sh6y3px4x"
-path="res://.godot/imported/animal-elephant.fbx-6a435fd1a6652451207cfcec5fed7cd5.scn"
+path="res://.godot/imported/animal-elephant.fbx-79ba1dda7d02fbec055fe0b4aef87321.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-elephant.fbx"
-dest_files=["res://.godot/imported/animal-elephant.fbx-6a435fd1a6652451207cfcec5fed7cd5.scn"]
+dest_files=["res://.godot/imported/animal-elephant.fbx-79ba1dda7d02fbec055fe0b4aef87321.scn"]
 
 [params]
 

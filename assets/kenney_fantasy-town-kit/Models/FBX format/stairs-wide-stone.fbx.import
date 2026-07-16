@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cp0vtuerlif57"
-path="res://.godot/imported/stairs-wide-stone.fbx-f15677ead0de13178a5fc0eb72861a31.scn"
+path="res://.godot/imported/stairs-wide-stone.fbx-fa670fc875843ee98c4a18ee8d922de8.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/stairs-wide-stone.fbx"
-dest_files=["res://.godot/imported/stairs-wide-stone.fbx-f15677ead0de13178a5fc0eb72861a31.scn"]
+dest_files=["res://.godot/imported/stairs-wide-stone.fbx-fa670fc875843ee98c4a18ee8d922de8.scn"]
 
 [params]
 

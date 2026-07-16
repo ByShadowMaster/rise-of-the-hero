@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bsmyxgbauq16b"
-path="res://.godot/imported/stairs-stone-round.fbx-47096c7c5967b3f9f31036b19cd3bcb1.scn"
+path="res://.godot/imported/stairs-stone-round.fbx-0bbe791418064e9dc90e805905ed814c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/stairs-stone-round.fbx"
-dest_files=["res://.godot/imported/stairs-stone-round.fbx-47096c7c5967b3f9f31036b19cd3bcb1.scn"]
+dest_files=["res://.godot/imported/stairs-stone-round.fbx-0bbe791418064e9dc90e805905ed814c.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d4gju2h0lsnbk"
-path="res://.godot/imported/cross-wood.fbx-df58215d01509357bba3c81ebe2548f2.scn"
+path="res://.godot/imported/cross-wood.fbx-6df290e6d1fc579de956cb57c0f1fcc4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/cross-wood.fbx"
-dest_files=["res://.godot/imported/cross-wood.fbx-df58215d01509357bba3c81ebe2548f2.scn"]
+dest_files=["res://.godot/imported/cross-wood.fbx-6df290e6d1fc579de956cb57c0f1fcc4.scn"]
 
 [params]
 

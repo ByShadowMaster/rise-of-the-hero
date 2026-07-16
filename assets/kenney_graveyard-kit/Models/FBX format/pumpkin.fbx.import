@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://mpiqbpurfn6c"
-path="res://.godot/imported/pumpkin.fbx-238b642fd07ee3ab22350d2a9884f55e.scn"
+path="res://.godot/imported/pumpkin.fbx-ad8072c2b04dcecce89a1eab5212b50d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/pumpkin.fbx"
-dest_files=["res://.godot/imported/pumpkin.fbx-238b642fd07ee3ab22350d2a9884f55e.scn"]
+dest_files=["res://.godot/imported/pumpkin.fbx-ad8072c2b04dcecce89a1eab5212b50d.scn"]
 
 [params]
 

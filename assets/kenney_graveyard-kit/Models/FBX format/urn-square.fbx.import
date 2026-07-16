@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://83yjg8853l52"
-path="res://.godot/imported/urn-square.fbx-2cba7dcc85ce09acb66027a0bb1fe067.scn"
+path="res://.godot/imported/urn-square.fbx-1e29f97348aed09f850dc01ea31c90d4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/urn-square.fbx"
-dest_files=["res://.godot/imported/urn-square.fbx-2cba7dcc85ce09acb66027a0bb1fe067.scn"]
+dest_files=["res://.godot/imported/urn-square.fbx-1e29f97348aed09f850dc01ea31c90d4.scn"]
 
 [params]
 

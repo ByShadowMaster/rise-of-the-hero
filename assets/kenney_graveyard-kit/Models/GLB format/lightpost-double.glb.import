@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://diafkw2ictbu6"
-path="res://.godot/imported/lightpost-double.glb-2fc4a3d4cb4ed4ba02dd445738acfa38.scn"
+path="res://.godot/imported/lightpost-double.glb-7a2842f4de57281a4201a34df1b8163a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/lightpost-double.glb"
-dest_files=["res://.godot/imported/lightpost-double.glb-2fc4a3d4cb4ed4ba02dd445738acfa38.scn"]
+dest_files=["res://.godot/imported/lightpost-double.glb-7a2842f4de57281a4201a34df1b8163a.scn"]
 
 [params]
 

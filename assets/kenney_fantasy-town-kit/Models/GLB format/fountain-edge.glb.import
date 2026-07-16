@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://csni8c03gk450"
-path="res://.godot/imported/fountain-edge.glb-7c4a838718e125f45166f35d37ce83c3.scn"
+path="res://.godot/imported/fountain-edge.glb-fb098f49bbdf39ed4e82118a46d303dd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/fountain-edge.glb"
-dest_files=["res://.godot/imported/fountain-edge.glb-7c4a838718e125f45166f35d37ce83c3.scn"]
+dest_files=["res://.godot/imported/fountain-edge.glb-fb098f49bbdf39ed4e82118a46d303dd.scn"]
 
 [params]
 

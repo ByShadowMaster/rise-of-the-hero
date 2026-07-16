@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bnanbjw5ej4m6"
-path="res://.godot/imported/corridor-wide-end.fbx-a02f222c96e62d9acad48ae7dad9ed41.scn"
+path="res://.godot/imported/corridor-wide-end.fbx-e78f001df150a32bb95d0a22dae454ff.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-dungeon-kit/Models/FBX format/corridor-wide-end.fbx"
-dest_files=["res://.godot/imported/corridor-wide-end.fbx-a02f222c96e62d9acad48ae7dad9ed41.scn"]
+dest_files=["res://.godot/imported/corridor-wide-end.fbx-e78f001df150a32bb95d0a22dae454ff.scn"]
 
 [params]
 

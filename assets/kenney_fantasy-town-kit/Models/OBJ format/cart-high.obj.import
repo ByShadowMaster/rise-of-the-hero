@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://b83n7tgj2s02d"
-path="res://.godot/imported/cart-high.obj-e8aad8860be5e65a266164b488c927ba.mesh"
+path="res://.godot/imported/cart-high.obj-320b2d55bbbd6745f28fc833343b00ef.mesh"
 
 [deps]
 
-files=["res://.godot/imported/cart-high.obj-e8aad8860be5e65a266164b488c927ba.mesh"]
+files=["res://.godot/imported/cart-high.obj-320b2d55bbbd6745f28fc833343b00ef.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/cart-high.obj"
-dest_files=["res://.godot/imported/cart-high.obj-e8aad8860be5e65a266164b488c927ba.mesh", "res://.godot/imported/cart-high.obj-e8aad8860be5e65a266164b488c927ba.mesh"]
+dest_files=["res://.godot/imported/cart-high.obj-320b2d55bbbd6745f28fc833343b00ef.mesh", "res://.godot/imported/cart-high.obj-320b2d55bbbd6745f28fc833343b00ef.mesh"]
 
 [params]
 

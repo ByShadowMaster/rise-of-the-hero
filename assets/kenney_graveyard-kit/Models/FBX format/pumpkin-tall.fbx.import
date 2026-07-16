@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://du84na78ta02c"
-path="res://.godot/imported/pumpkin-tall.fbx-8f2ab4a6fab4158be1bdd04483949fb7.scn"
+path="res://.godot/imported/pumpkin-tall.fbx-12ae9416dee20b4c1491f1e4f23ac26a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/pumpkin-tall.fbx"
-dest_files=["res://.godot/imported/pumpkin-tall.fbx-8f2ab4a6fab4158be1bdd04483949fb7.scn"]
+dest_files=["res://.godot/imported/pumpkin-tall.fbx-12ae9416dee20b4c1491f1e4f23ac26a.scn"]
 
 [params]
 

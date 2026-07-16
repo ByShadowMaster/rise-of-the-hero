@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://47kqt1vegff1"
-path="res://.godot/imported/stairs-full.png-2173d30efad3af6d09c8fc05f85e30d9.ctex"
+path="res://.godot/imported/stairs-full.png-65bfa70a8561edf320556373a65b5eba.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/stairs-full.png"
-dest_files=["res://.godot/imported/stairs-full.png-2173d30efad3af6d09c8fc05f85e30d9.ctex"]
+dest_files=["res://.godot/imported/stairs-full.png-65bfa70a8561edf320556373a65b5eba.ctex"]
 
 [params]
 

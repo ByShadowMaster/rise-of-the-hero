@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ua4khqsm1bj"
-path="res://.godot/imported/road.glb-37a5ddd546221daa8d057eead3c58439.scn"
+path="res://.godot/imported/road.glb-0b64374f73e70d638df34f90f992f617.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/road.glb"
-dest_files=["res://.godot/imported/road.glb-37a5ddd546221daa8d057eead3c58439.scn"]
+dest_files=["res://.godot/imported/road.glb-0b64374f73e70d638df34f90f992f617.scn"]
 
 [params]
 

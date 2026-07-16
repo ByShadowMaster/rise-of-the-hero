@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://diqoo0xgf51ow"
-path="res://.godot/imported/stairs-wide-stone.png-05fc207d2ca39881115f336457734947.ctex"
+path="res://.godot/imported/stairs-wide-stone.png-e6fdd12d0f54cc1b0374ebfd95cefb75.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/stairs-wide-stone.png"
-dest_files=["res://.godot/imported/stairs-wide-stone.png-05fc207d2ca39881115f336457734947.ctex"]
+dest_files=["res://.godot/imported/stairs-wide-stone.png-e6fdd12d0f54cc1b0374ebfd95cefb75.ctex"]
 
 [params]
 

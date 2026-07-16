@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c3vghmeqgpk4x"
-path="res://.godot/imported/pillar-wood.glb-978e6dd054544fbdb22dddef6ce27b98.scn"
+path="res://.godot/imported/pillar-wood.glb-3f567f3bd3350294abd71d7fe1e9d263.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/pillar-wood.glb"
-dest_files=["res://.godot/imported/pillar-wood.glb-978e6dd054544fbdb22dddef6ce27b98.scn"]
+dest_files=["res://.godot/imported/pillar-wood.glb-3f567f3bd3350294abd71d7fe1e9d263.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://drtnt1yajiipy"
-path="res://.godot/imported/fountain-square-detail.glb-ec6ea54346ab32946f60b6ab212a0f04.scn"
+path="res://.godot/imported/fountain-square-detail.glb-1e29c4d3d0d55d46d044836dfedf470f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/fountain-square-detail.glb"
-dest_files=["res://.godot/imported/fountain-square-detail.glb-ec6ea54346ab32946f60b6ab212a0f04.scn"]
+dest_files=["res://.godot/imported/fountain-square-detail.glb-1e29c4d3d0d55d46d044836dfedf470f.scn"]
 
 [params]
 

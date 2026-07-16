@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bg0ju04s2ds7n"
-path="res://.godot/imported/animal-elephant.obj-84c676f0869cd7e647c73ae0860c6a97.mesh"
+path="res://.godot/imported/animal-elephant.obj-05f4e1a2203ba95c550b49ca629d869b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-elephant.obj-84c676f0869cd7e647c73ae0860c6a97.mesh"]
+files=["res://.godot/imported/animal-elephant.obj-05f4e1a2203ba95c550b49ca629d869b.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-elephant.obj"
-dest_files=["res://.godot/imported/animal-elephant.obj-84c676f0869cd7e647c73ae0860c6a97.mesh", "res://.godot/imported/animal-elephant.obj-84c676f0869cd7e647c73ae0860c6a97.mesh"]
+dest_files=["res://.godot/imported/animal-elephant.obj-05f4e1a2203ba95c550b49ca629d869b.mesh", "res://.godot/imported/animal-elephant.obj-05f4e1a2203ba95c550b49ca629d869b.mesh"]
 
 [params]
 

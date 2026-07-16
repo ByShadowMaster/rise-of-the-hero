@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ctg6h0gal68s4"
-path="res://.godot/imported/stairs-wide.glb-963c814ca2bbf2d71aea92b2b1d6c30a.scn"
+path="res://.godot/imported/stairs-wide.glb-29c328e239c7d492d7870a5fd385dd06.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/stairs-wide.glb"
-dest_files=["res://.godot/imported/stairs-wide.glb-963c814ca2bbf2d71aea92b2b1d6c30a.scn"]
+dest_files=["res://.godot/imported/stairs-wide.glb-29c328e239c7d492d7870a5fd385dd06.scn"]
 
 [params]
 

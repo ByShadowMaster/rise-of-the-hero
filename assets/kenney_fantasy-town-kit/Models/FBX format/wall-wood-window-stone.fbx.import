@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://l08spsegs1xx"
-path="res://.godot/imported/wall-wood-window-stone.fbx-babfd03e6d5a4c8fb05c8fce249e104a.scn"
+path="res://.godot/imported/wall-wood-window-stone.fbx-62c04e62fe6d10961a22c00e687c561a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/wall-wood-window-stone.fbx"
-dest_files=["res://.godot/imported/wall-wood-window-stone.fbx-babfd03e6d5a4c8fb05c8fce249e104a.scn"]
+dest_files=["res://.godot/imported/wall-wood-window-stone.fbx-62c04e62fe6d10961a22c00e687c561a.scn"]
 
 [params]
 

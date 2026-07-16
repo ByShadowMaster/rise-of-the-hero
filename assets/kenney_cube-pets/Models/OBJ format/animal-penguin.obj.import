@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://de1gfn12y2wbk"
-path="res://.godot/imported/animal-penguin.obj-c901a790fdfdf410317f18193fdc6397.mesh"
+path="res://.godot/imported/animal-penguin.obj-44e078d7dc0fa5ddb857fccdba5f07e2.mesh"
 
 [deps]
 
-files=["res://.godot/imported/animal-penguin.obj-c901a790fdfdf410317f18193fdc6397.mesh"]
+files=["res://.godot/imported/animal-penguin.obj-44e078d7dc0fa5ddb857fccdba5f07e2.mesh"]
 
 source_file="res://assets/kenney_cube-pets/Models/OBJ format/animal-penguin.obj"
-dest_files=["res://.godot/imported/animal-penguin.obj-c901a790fdfdf410317f18193fdc6397.mesh", "res://.godot/imported/animal-penguin.obj-c901a790fdfdf410317f18193fdc6397.mesh"]
+dest_files=["res://.godot/imported/animal-penguin.obj-44e078d7dc0fa5ddb857fccdba5f07e2.mesh", "res://.godot/imported/animal-penguin.obj-44e078d7dc0fa5ddb857fccdba5f07e2.mesh"]
 
 [params]
 

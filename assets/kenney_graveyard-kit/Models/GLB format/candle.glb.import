@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cl1wcoif7q6x3"
-path="res://.godot/imported/candle.glb-0cc2c2a46834a0fc471c9077cd8ad7ab.scn"
+path="res://.godot/imported/candle.glb-66bc92a6427eb2d4217a50fda8dee97c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/candle.glb"
-dest_files=["res://.godot/imported/candle.glb-0cc2c2a46834a0fc471c9077cd8ad7ab.scn"]
+dest_files=["res://.godot/imported/candle.glb-66bc92a6427eb2d4217a50fda8dee97c.scn"]
 
 [params]
 

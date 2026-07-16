@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://wyvol7m0po6x"
-path="res://.godot/imported/iron-fence-border-curve.glb-ab8606901e48c9bfd51991d7d91020fa.scn"
+path="res://.godot/imported/iron-fence-border-curve.glb-63e60fec4a0ef909f239b2772928b0d0.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/iron-fence-border-curve.glb"
-dest_files=["res://.godot/imported/iron-fence-border-curve.glb-ab8606901e48c9bfd51991d7d91020fa.scn"]
+dest_files=["res://.godot/imported/iron-fence-border-curve.glb-63e60fec4a0ef909f239b2772928b0d0.scn"]
 
 [params]
 

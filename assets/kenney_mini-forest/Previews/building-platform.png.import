@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccbxi4qo0roug"
-path="res://.godot/imported/building-platform.png-5642ace29de422804a5528a3f80ca12f.ctex"
+path="res://.godot/imported/building-platform.png-84b49453a50cb78683b9154ef9acd043.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Previews/building-platform.png"
-dest_files=["res://.godot/imported/building-platform.png-5642ace29de422804a5528a3f80ca12f.ctex"]
+dest_files=["res://.godot/imported/building-platform.png-84b49453a50cb78683b9154ef9acd043.ctex"]
 
 [params]
 

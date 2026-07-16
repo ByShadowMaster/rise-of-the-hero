@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dmfp84abg8tsb"
-path="res://.godot/imported/planks-half.fbx-122325fd16fa5387aa6689fb3ead51f3.scn"
+path="res://.godot/imported/planks-half.fbx-5f3de494d953bac5b54eb475713f80b3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/planks-half.fbx"
-dest_files=["res://.godot/imported/planks-half.fbx-122325fd16fa5387aa6689fb3ead51f3.scn"]
+dest_files=["res://.godot/imported/planks-half.fbx-5f3de494d953bac5b54eb475713f80b3.scn"]
 
 [params]
 

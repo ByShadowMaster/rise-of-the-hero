@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://8dw7ns0rxi2d"
-path="res://.godot/imported/animal-dog.fbx-1d684c9b3e3c077fbf9270cd279740fe.scn"
+path="res://.godot/imported/animal-dog.fbx-abbd141341f673e0d4cc23209000488c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-dog.fbx"
-dest_files=["res://.godot/imported/animal-dog.fbx-1d684c9b3e3c077fbf9270cd279740fe.scn"]
+dest_files=["res://.godot/imported/animal-dog.fbx-abbd141341f673e0d4cc23209000488c.scn"]
 
 [params]
 

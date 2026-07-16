@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cf8u6v21cxigp"
-path="res://.godot/imported/character-vampire.glb-65703055d27a99fe1a7ea390abfcb074.scn"
+path="res://.godot/imported/character-vampire.glb-b41bccacab87dccb0c63bef65663aa1b.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/character-vampire.glb"
-dest_files=["res://.godot/imported/character-vampire.glb-65703055d27a99fe1a7ea390abfcb074.scn"]
+dest_files=["res://.godot/imported/character-vampire.glb-b41bccacab87dccb0c63bef65663aa1b.scn"]
 
 [params]
 

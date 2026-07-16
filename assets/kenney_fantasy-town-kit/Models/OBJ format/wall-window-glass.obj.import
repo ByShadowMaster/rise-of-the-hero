@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dst37p5pbbg5x"
-path="res://.godot/imported/wall-window-glass.obj-717e01ad24172582c793dbd5a12e5461.mesh"
+path="res://.godot/imported/wall-window-glass.obj-770b6934145d111e20d21b3375740e9b.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-window-glass.obj-717e01ad24172582c793dbd5a12e5461.mesh"]
+files=["res://.godot/imported/wall-window-glass.obj-770b6934145d111e20d21b3375740e9b.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-window-glass.obj"
-dest_files=["res://.godot/imported/wall-window-glass.obj-717e01ad24172582c793dbd5a12e5461.mesh", "res://.godot/imported/wall-window-glass.obj-717e01ad24172582c793dbd5a12e5461.mesh"]
+dest_files=["res://.godot/imported/wall-window-glass.obj-770b6934145d111e20d21b3375740e9b.mesh", "res://.godot/imported/wall-window-glass.obj-770b6934145d111e20d21b3375740e9b.mesh"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c40j00u3is26v"
-path="res://.godot/imported/chimney-base.png-a690ac9e175152fd10f26baca63f457d.ctex"
+path="res://.godot/imported/chimney-base.png-b7e2fffecb3098b1b3f9f3e189627dd2.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/chimney-base.png"
-dest_files=["res://.godot/imported/chimney-base.png-a690ac9e175152fd10f26baca63f457d.ctex"]
+dest_files=["res://.godot/imported/chimney-base.png-b7e2fffecb3098b1b3f9f3e189627dd2.ctex"]
 
 [params]
 

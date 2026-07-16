@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsq3qad8n5ylq"
-path="res://.godot/imported/gravestone-wide.png-6f7dd28d341428d2e97d60936ab3f01d.ctex"
+path="res://.godot/imported/gravestone-wide.png-cd7616a51a213a3f23542daedf4aec6e.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/gravestone-wide.png"
-dest_files=["res://.godot/imported/gravestone-wide.png-6f7dd28d341428d2e97d60936ab3f01d.ctex"]
+dest_files=["res://.godot/imported/gravestone-wide.png-cd7616a51a213a3f23542daedf4aec6e.ctex"]
 
 [params]
 

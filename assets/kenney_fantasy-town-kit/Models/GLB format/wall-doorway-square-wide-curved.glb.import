@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d3a4stbqtn6cd"
-path="res://.godot/imported/wall-doorway-square-wide-curved.glb-e7ee22706b48c243365907bfcbbf71e4.scn"
+path="res://.godot/imported/wall-doorway-square-wide-curved.glb-76d1517dfce7362bb04fd1dee265478d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-doorway-square-wide-curved.glb"
-dest_files=["res://.godot/imported/wall-doorway-square-wide-curved.glb-e7ee22706b48c243365907bfcbbf71e4.scn"]
+dest_files=["res://.godot/imported/wall-doorway-square-wide-curved.glb-76d1517dfce7362bb04fd1dee265478d.scn"]
 
 [params]
 

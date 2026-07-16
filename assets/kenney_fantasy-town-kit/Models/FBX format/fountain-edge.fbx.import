@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dbc4hgs6ah815"
-path="res://.godot/imported/fountain-edge.fbx-3d6a70c5d68be3275080b8976e582dbe.scn"
+path="res://.godot/imported/fountain-edge.fbx-2b278907779e6cc9dfba7064fa752153.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/fountain-edge.fbx"
-dest_files=["res://.godot/imported/fountain-edge.fbx-3d6a70c5d68be3275080b8976e582dbe.scn"]
+dest_files=["res://.godot/imported/fountain-edge.fbx-2b278907779e6cc9dfba7064fa752153.scn"]
 
 [params]
 

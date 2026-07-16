@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dxf2fav6yn8b"
-path="res://.godot/imported/brick-wall-end.glb-bd1df10730f4a50fd31d2232f7527caa.scn"
+path="res://.godot/imported/brick-wall-end.glb-d2a329a411bce40e2fd6073a93105ef4.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/brick-wall-end.glb"
-dest_files=["res://.godot/imported/brick-wall-end.glb-bd1df10730f4a50fd31d2232f7527caa.scn"]
+dest_files=["res://.godot/imported/brick-wall-end.glb-d2a329a411bce40e2fd6073a93105ef4.scn"]
 
 [params]
 

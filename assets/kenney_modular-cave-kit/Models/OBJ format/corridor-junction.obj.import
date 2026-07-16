@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cnqud88hqbidb"
-path="res://.godot/imported/corridor-junction.obj-a06a9bad690a3379ea836b3a1d61cb3c.mesh"
+path="res://.godot/imported/corridor-junction.obj-212e0653ec84395c232dced113883e0a.mesh"
 
 [deps]
 
-files=["res://.godot/imported/corridor-junction.obj-a06a9bad690a3379ea836b3a1d61cb3c.mesh"]
+files=["res://.godot/imported/corridor-junction.obj-212e0653ec84395c232dced113883e0a.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/corridor-junction.obj"
-dest_files=["res://.godot/imported/corridor-junction.obj-a06a9bad690a3379ea836b3a1d61cb3c.mesh", "res://.godot/imported/corridor-junction.obj-a06a9bad690a3379ea836b3a1d61cb3c.mesh"]
+dest_files=["res://.godot/imported/corridor-junction.obj-212e0653ec84395c232dced113883e0a.mesh", "res://.godot/imported/corridor-junction.obj-212e0653ec84395c232dced113883e0a.mesh"]
 
 [params]
 

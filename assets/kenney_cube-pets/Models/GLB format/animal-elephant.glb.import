@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bfj1r84t3ejfq"
-path="res://.godot/imported/animal-elephant.glb-d721f7069bb8b1c362186c50d26a6636.scn"
+path="res://.godot/imported/animal-elephant.glb-e79094094e579c1335ef4360121f3e1b.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-elephant.glb"
-dest_files=["res://.godot/imported/animal-elephant.glb-d721f7069bb8b1c362186c50d26a6636.scn"]
+dest_files=["res://.godot/imported/animal-elephant.glb-e79094094e579c1335ef4360121f3e1b.scn"]
 
 [params]
 

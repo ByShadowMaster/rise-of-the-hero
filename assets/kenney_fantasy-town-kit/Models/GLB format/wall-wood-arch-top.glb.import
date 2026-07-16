@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c6i8ttel3xare"
-path="res://.godot/imported/wall-wood-arch-top.glb-bf91d07c1467872d431847722b758dae.scn"
+path="res://.godot/imported/wall-wood-arch-top.glb-86c0d53f21333baffec3546a40f70393.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-wood-arch-top.glb"
-dest_files=["res://.godot/imported/wall-wood-arch-top.glb-bf91d07c1467872d431847722b758dae.scn"]
+dest_files=["res://.godot/imported/wall-wood-arch-top.glb-86c0d53f21333baffec3546a40f70393.scn"]
 
 [params]
 

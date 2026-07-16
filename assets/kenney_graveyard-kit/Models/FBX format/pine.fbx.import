@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://hvhc5xspiqhf"
-path="res://.godot/imported/pine.fbx-023a6bbed54fc73971e04eedebd55941.scn"
+path="res://.godot/imported/pine.fbx-a1ac03e338444647db080dc84ea1cf32.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/pine.fbx"
-dest_files=["res://.godot/imported/pine.fbx-023a6bbed54fc73971e04eedebd55941.scn"]
+dest_files=["res://.godot/imported/pine.fbx-a1ac03e338444647db080dc84ea1cf32.scn"]
 
 [params]
 

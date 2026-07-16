@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dxnnpc6gmnxi0"
-path="res://.godot/imported/tree-high.fbx-541bb21a9e4ace2460b4d01e38302908.scn"
+path="res://.godot/imported/tree-high.fbx-b597be37bd573d879bbf060e2f7c6bee.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/tree-high.fbx"
-dest_files=["res://.godot/imported/tree-high.fbx-541bb21a9e4ace2460b4d01e38302908.scn"]
+dest_files=["res://.godot/imported/tree-high.fbx-b597be37bd573d879bbf060e2f7c6bee.scn"]
 
 [params]
 

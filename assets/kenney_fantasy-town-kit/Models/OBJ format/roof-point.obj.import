@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://cy26xqrte5dma"
-path="res://.godot/imported/roof-point.obj-2e2833cc46a48572489a5f3f295928e5.mesh"
+path="res://.godot/imported/roof-point.obj-f78fd798dbed4695279d2d7bfb51b281.mesh"
 
 [deps]
 
-files=["res://.godot/imported/roof-point.obj-2e2833cc46a48572489a5f3f295928e5.mesh"]
+files=["res://.godot/imported/roof-point.obj-f78fd798dbed4695279d2d7bfb51b281.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/roof-point.obj"
-dest_files=["res://.godot/imported/roof-point.obj-2e2833cc46a48572489a5f3f295928e5.mesh", "res://.godot/imported/roof-point.obj-2e2833cc46a48572489a5f3f295928e5.mesh"]
+dest_files=["res://.godot/imported/roof-point.obj-f78fd798dbed4695279d2d7bfb51b281.mesh", "res://.godot/imported/roof-point.obj-f78fd798dbed4695279d2d7bfb51b281.mesh"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://dt1xuibpwio0h"
-path="res://.godot/imported/character-vampire.obj-b4abdb3b828440dd80650d1d67eb4500.mesh"
+path="res://.godot/imported/character-vampire.obj-eec882e794fd9db21db72335cd687c2f.mesh"
 
 [deps]
 
-files=["res://.godot/imported/character-vampire.obj-b4abdb3b828440dd80650d1d67eb4500.mesh"]
+files=["res://.godot/imported/character-vampire.obj-eec882e794fd9db21db72335cd687c2f.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/character-vampire.obj"
-dest_files=["res://.godot/imported/character-vampire.obj-b4abdb3b828440dd80650d1d67eb4500.mesh", "res://.godot/imported/character-vampire.obj-b4abdb3b828440dd80650d1d67eb4500.mesh"]
+dest_files=["res://.godot/imported/character-vampire.obj-eec882e794fd9db21db72335cd687c2f.mesh", "res://.godot/imported/character-vampire.obj-eec882e794fd9db21db72335cd687c2f.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ccoxwh0a7gs4p"
-path="res://.godot/imported/hedge-curved.fbx-5c596ea75412b0c17da628b55ae01b6a.scn"
+path="res://.godot/imported/hedge-curved.fbx-4c09cc4b87edaa6c9ad9b7dd0fe424cd.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/hedge-curved.fbx"
-dest_files=["res://.godot/imported/hedge-curved.fbx-5c596ea75412b0c17da628b55ae01b6a.scn"]
+dest_files=["res://.godot/imported/hedge-curved.fbx-4c09cc4b87edaa6c9ad9b7dd0fe424cd.scn"]
 
 [params]
 

@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bnwqldak07cwx"
-path="res://.godot/imported/wall-arch-top-detail.obj-674a75901fad589260485ef63e8716a6.mesh"
+path="res://.godot/imported/wall-arch-top-detail.obj-79db7811b3dc08803635d4f5bfb15b47.mesh"
 
 [deps]
 
-files=["res://.godot/imported/wall-arch-top-detail.obj-674a75901fad589260485ef63e8716a6.mesh"]
+files=["res://.godot/imported/wall-arch-top-detail.obj-79db7811b3dc08803635d4f5bfb15b47.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/wall-arch-top-detail.obj"
-dest_files=["res://.godot/imported/wall-arch-top-detail.obj-674a75901fad589260485ef63e8716a6.mesh", "res://.godot/imported/wall-arch-top-detail.obj-674a75901fad589260485ef63e8716a6.mesh"]
+dest_files=["res://.godot/imported/wall-arch-top-detail.obj-79db7811b3dc08803635d4f5bfb15b47.mesh", "res://.godot/imported/wall-arch-top-detail.obj-79db7811b3dc08803635d4f5bfb15b47.mesh"]
 
 [params]
 

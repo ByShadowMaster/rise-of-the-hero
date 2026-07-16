@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://coafrb4ts4kbd"
-path="res://.godot/imported/building-platform.glb-9c7dfa2e56306397b94a257742ff514c.scn"
+path="res://.godot/imported/building-platform.glb-f545905973d2d18593b684c541f32293.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/building-platform.glb"
-dest_files=["res://.godot/imported/building-platform.glb-9c7dfa2e56306397b94a257742ff514c.scn"]
+dest_files=["res://.godot/imported/building-platform.glb-f545905973d2d18593b684c541f32293.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqgq03wpy0lyg"
-path="res://.godot/imported/gravestone-bevel.png-b8e90ad32696389130f97b3beee531ac.ctex"
+path="res://.godot/imported/gravestone-bevel.png-377ea8f9602ff84631653096879dec8b.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/gravestone-bevel.png"
-dest_files=["res://.godot/imported/gravestone-bevel.png-b8e90ad32696389130f97b3beee531ac.ctex"]
+dest_files=["res://.godot/imported/gravestone-bevel.png-377ea8f9602ff84631653096879dec8b.ctex"]
 
 [params]
 

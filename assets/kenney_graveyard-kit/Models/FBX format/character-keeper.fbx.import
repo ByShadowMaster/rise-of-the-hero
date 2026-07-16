@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://balb61eg6afbi"
-path="res://.godot/imported/character-keeper.fbx-7c6b329154bb302a866686272664f946.scn"
+path="res://.godot/imported/character-keeper.fbx-48716fafa4257a9fa1e99545db903e3c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/character-keeper.fbx"
-dest_files=["res://.godot/imported/character-keeper.fbx-7c6b329154bb302a866686272664f946.scn"]
+dest_files=["res://.godot/imported/character-keeper.fbx-48716fafa4257a9fa1e99545db903e3c.scn"]
 
 [params]
 

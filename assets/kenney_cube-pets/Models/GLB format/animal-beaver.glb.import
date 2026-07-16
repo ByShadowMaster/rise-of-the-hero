@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b2lv3anm6ta4n"
-path="res://.godot/imported/animal-beaver.glb-164c98e62c32b5d6f2a931db812772f2.scn"
+path="res://.godot/imported/animal-beaver.glb-395e56f773721d812390c0c5856682d6.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/GLB format/animal-beaver.glb"
-dest_files=["res://.godot/imported/animal-beaver.glb-164c98e62c32b5d6f2a931db812772f2.scn"]
+dest_files=["res://.godot/imported/animal-beaver.glb-395e56f773721d812390c0c5856682d6.scn"]
 
 [params]
 

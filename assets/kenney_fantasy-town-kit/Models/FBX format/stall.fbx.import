@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bn6re5cwwu1qe"
-path="res://.godot/imported/stall.fbx-fef863cfbaaecef454a4b5f9ccd18663.scn"
+path="res://.godot/imported/stall.fbx-7d85c5013084d2c7fef292d3cb13b59d.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/stall.fbx"
-dest_files=["res://.godot/imported/stall.fbx-fef863cfbaaecef454a4b5f9ccd18663.scn"]
+dest_files=["res://.godot/imported/stall.fbx-7d85c5013084d2c7fef292d3cb13b59d.scn"]
 
 [params]
 

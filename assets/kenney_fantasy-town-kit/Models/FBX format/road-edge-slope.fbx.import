@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dnnn3y5fqba73"
-path="res://.godot/imported/road-edge-slope.fbx-0cf6aaa7c260c01652a0f76f74d1e0e7.scn"
+path="res://.godot/imported/road-edge-slope.fbx-7714c23d38b758f3824319b242bf8da2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/road-edge-slope.fbx"
-dest_files=["res://.godot/imported/road-edge-slope.fbx-0cf6aaa7c260c01652a0f76f74d1e0e7.scn"]
+dest_files=["res://.godot/imported/road-edge-slope.fbx-7714c23d38b758f3824319b242bf8da2.scn"]
 
 [params]
 

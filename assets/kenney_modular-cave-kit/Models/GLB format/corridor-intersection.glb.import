@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://btkq5lj6640lh"
-path="res://.godot/imported/corridor-intersection.glb-3c04caf74806603e0d3f8f2a716e934a.scn"
+path="res://.godot/imported/corridor-intersection.glb-2d5195f528fd318b5092c98cc40bc21f.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/GLB format/corridor-intersection.glb"
-dest_files=["res://.godot/imported/corridor-intersection.glb-3c04caf74806603e0d3f8f2a716e934a.scn"]
+dest_files=["res://.godot/imported/corridor-intersection.glb-2d5195f528fd318b5092c98cc40bc21f.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c51r55r13tjy8"
-path="res://.godot/imported/gravestone-cross-large.png-ca737514c8fa5aefa74589ede062166d.ctex"
+path="res://.godot/imported/gravestone-cross-large.png-6e7cd8f53c5ea7c4970298a14ef8b5bf.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/gravestone-cross-large.png"
-dest_files=["res://.godot/imported/gravestone-cross-large.png-ca737514c8fa5aefa74589ede062166d.ctex"]
+dest_files=["res://.godot/imported/gravestone-cross-large.png-6e7cd8f53c5ea7c4970298a14ef8b5bf.ctex"]
 
 [params]
 

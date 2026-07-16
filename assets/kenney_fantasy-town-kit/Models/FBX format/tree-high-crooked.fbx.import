@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://wintw2osxy5g"
-path="res://.godot/imported/tree-high-crooked.fbx-dce8c2f5a55edd41aa30bc9f7b2b86aa.scn"
+path="res://.godot/imported/tree-high-crooked.fbx-13b34847f2feebcdfd739f5cde60948b.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/tree-high-crooked.fbx"
-dest_files=["res://.godot/imported/tree-high-crooked.fbx-dce8c2f5a55edd41aa30bc9f7b2b86aa.scn"]
+dest_files=["res://.godot/imported/tree-high-crooked.fbx-13b34847f2feebcdfd739f5cde60948b.scn"]
 
 [params]
 

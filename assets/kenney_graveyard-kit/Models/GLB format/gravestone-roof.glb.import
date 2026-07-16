@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bqa52cyw05r3w"
-path="res://.godot/imported/gravestone-roof.glb-9fc74f9d46e40395c2739c25ae1cef41.scn"
+path="res://.godot/imported/gravestone-roof.glb-544944276c4a9824c7d45e0adb26d05c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/gravestone-roof.glb"
-dest_files=["res://.godot/imported/gravestone-roof.glb-9fc74f9d46e40395c2739c25ae1cef41.scn"]
+dest_files=["res://.godot/imported/gravestone-roof.glb-544944276c4a9824c7d45e0adb26d05c.scn"]
 
 [params]
 

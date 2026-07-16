@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://q4e24g110a2i"
-path="res://.godot/imported/wall-slope.glb-6d10fe3c402613a9a69d4e913b980b06.scn"
+path="res://.godot/imported/wall-slope.glb-fb0267046b1e9482e0a4eb4cbf48798a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/wall-slope.glb"
-dest_files=["res://.godot/imported/wall-slope.glb-6d10fe3c402613a9a69d4e913b980b06.scn"]
+dest_files=["res://.godot/imported/wall-slope.glb-fb0267046b1e9482e0a4eb4cbf48798a.scn"]
 
 [params]
 

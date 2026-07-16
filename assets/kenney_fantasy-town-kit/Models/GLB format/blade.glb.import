@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dl7swglfxslma"
-path="res://.godot/imported/blade.glb-2fda33f3f4142621a4e20a68a2c36f15.scn"
+path="res://.godot/imported/blade.glb-9dba9075ae6de68b347fcb0747808d8c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/blade.glb"
-dest_files=["res://.godot/imported/blade.glb-2fda33f3f4142621a4e20a68a2c36f15.scn"]
+dest_files=["res://.godot/imported/blade.glb-9dba9075ae6de68b347fcb0747808d8c.scn"]
 
 [params]
 

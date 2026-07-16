@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://271uev68pcat"
-path="res://.godot/imported/animal-penguin.png-10c53f0abe9fa1ce73b5894876772520.ctex"
+path="res://.godot/imported/animal-penguin.png-6159ac25883729cd7ba748d1fac7f573.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Previews/animal-penguin.png"
-dest_files=["res://.godot/imported/animal-penguin.png-10c53f0abe9fa1ce73b5894876772520.ctex"]
+dest_files=["res://.godot/imported/animal-penguin.png-6159ac25883729cd7ba748d1fac7f573.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://4kfk6g31gu5p"
-path="res://.godot/imported/roof-high-cornerinner.glb-82bc1df3aad6602828fb6891e25e754f.scn"
+path="res://.godot/imported/roof-high-cornerinner.glb-9f0af043f30f9f8a91a20b7cae955eb3.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/roof-high-cornerinner.glb"
-dest_files=["res://.godot/imported/roof-high-cornerinner.glb-82bc1df3aad6602828fb6891e25e754f.scn"]
+dest_files=["res://.godot/imported/roof-high-cornerinner.glb-9f0af043f30f9f8a91a20b7cae955eb3.scn"]
 
 [params]
 

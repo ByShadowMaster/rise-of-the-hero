@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c4hop35lefgbp"
-path="res://.godot/imported/stairs-full-corner-inner.fbx-1f6095002e2fdf08ac89aaa1d2e8d335.scn"
+path="res://.godot/imported/stairs-full-corner-inner.fbx-8308a9aea0b0acc5023a3c70ad51d6f2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/stairs-full-corner-inner.fbx"
-dest_files=["res://.godot/imported/stairs-full-corner-inner.fbx-1f6095002e2fdf08ac89aaa1d2e8d335.scn"]
+dest_files=["res://.godot/imported/stairs-full-corner-inner.fbx-8308a9aea0b0acc5023a3c70ad51d6f2.scn"]
 
 [params]
 

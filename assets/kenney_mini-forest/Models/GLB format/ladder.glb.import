@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cv3y2rpwoyxcl"
-path="res://.godot/imported/ladder.glb-667e58e152361a14b2ec83d158831bc6.scn"
+path="res://.godot/imported/ladder.glb-1b849645fb1d304e9e53c486bb180739.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/GLB format/ladder.glb"
-dest_files=["res://.godot/imported/ladder.glb-667e58e152361a14b2ec83d158831bc6.scn"]
+dest_files=["res://.godot/imported/ladder.glb-1b849645fb1d304e9e53c486bb180739.scn"]
 
 [params]
 

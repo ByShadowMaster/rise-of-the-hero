@@ -12,5 +12,5 @@ drop_chance = 0.25
 [resource]
 script = ExtResource("1")
 entries = Array[ExtResource("2")]([SubResource("LootEntry_potion")])
-guaranteed_gold_min = 1
-guaranteed_gold_max = 5
+guaranteed_gold_min = 0
+guaranteed_gold_max = 0

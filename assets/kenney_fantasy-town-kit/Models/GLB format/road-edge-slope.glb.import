@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d2qwuwqqn167y"
-path="res://.godot/imported/road-edge-slope.glb-873ebe045be974df54ed93237319f66a.scn"
+path="res://.godot/imported/road-edge-slope.glb-7c4b96d821add48efc3112ca346e684a.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/road-edge-slope.glb"
-dest_files=["res://.godot/imported/road-edge-slope.glb-873ebe045be974df54ed93237319f66a.scn"]
+dest_files=["res://.godot/imported/road-edge-slope.glb-7c4b96d821add48efc3112ca346e684a.scn"]
 
 [params]
 

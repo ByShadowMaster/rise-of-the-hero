@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bak0jakowao8f"
-path="res://.godot/imported/rock-wide.fbx-18fb1b5ef7579cef4c5741cbd7b8852b.scn"
+path="res://.godot/imported/rock-wide.fbx-1a9f8ca2381249d05072d71ff8b644cb.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/FBX format/rock-wide.fbx"
-dest_files=["res://.godot/imported/rock-wide.fbx-18fb1b5ef7579cef4c5741cbd7b8852b.scn"]
+dest_files=["res://.godot/imported/rock-wide.fbx-1a9f8ca2381249d05072d71ff8b644cb.scn"]
 
 [params]
 

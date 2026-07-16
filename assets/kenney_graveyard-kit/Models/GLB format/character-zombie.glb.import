@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cp0wt61xbwlyx"
-path="res://.godot/imported/character-zombie.glb-87fe09b30ba379603e28c26684b62dfb.scn"
+path="res://.godot/imported/character-zombie.glb-a58e87428e4028680ed8343f93f08cb2.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/GLB format/character-zombie.glb"
-dest_files=["res://.godot/imported/character-zombie.glb-87fe09b30ba379603e28c26684b62dfb.scn"]
+dest_files=["res://.godot/imported/character-zombie.glb-a58e87428e4028680ed8343f93f08cb2.scn"]
 
 [params]
 

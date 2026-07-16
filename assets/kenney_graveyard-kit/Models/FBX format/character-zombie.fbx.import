@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ccmiun1qrf6yd"
-path="res://.godot/imported/character-zombie.fbx-d3ca0a65e0f4437e94468f510afaf307.scn"
+path="res://.godot/imported/character-zombie.fbx-14207fbf56f5827bfcc1d14b6a49d2b5.scn"
 
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Models/FBX format/character-zombie.fbx"
-dest_files=["res://.godot/imported/character-zombie.fbx-d3ca0a65e0f4437e94468f510afaf307.scn"]
+dest_files=["res://.godot/imported/character-zombie.fbx-14207fbf56f5827bfcc1d14b6a49d2b5.scn"]
 
 [params]
 

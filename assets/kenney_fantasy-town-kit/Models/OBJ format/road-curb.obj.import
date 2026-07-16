@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://djqfsxudpaiik"
-path="res://.godot/imported/road-curb.obj-532d0502f610ffb39ba44b274639947b.mesh"
+path="res://.godot/imported/road-curb.obj-ff4c7eb72acca08b904c7a6cbeda3f74.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-curb.obj-532d0502f610ffb39ba44b274639947b.mesh"]
+files=["res://.godot/imported/road-curb.obj-ff4c7eb72acca08b904c7a6cbeda3f74.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/road-curb.obj"
-dest_files=["res://.godot/imported/road-curb.obj-532d0502f610ffb39ba44b274639947b.mesh", "res://.godot/imported/road-curb.obj-532d0502f610ffb39ba44b274639947b.mesh"]
+dest_files=["res://.godot/imported/road-curb.obj-ff4c7eb72acca08b904c7a6cbeda3f74.mesh", "res://.godot/imported/road-curb.obj-ff4c7eb72acca08b904c7a6cbeda3f74.mesh"]
 
 [params]
 

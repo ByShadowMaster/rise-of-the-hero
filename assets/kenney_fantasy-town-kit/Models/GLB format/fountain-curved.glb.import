@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5ecs7h5sx7w"
-path="res://.godot/imported/fountain-curved.glb-bebce2dc409814a865b4b26566a0ff80.scn"
+path="res://.godot/imported/fountain-curved.glb-52da0c038e741a5b7178c2cb81b5757c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/fountain-curved.glb"
-dest_files=["res://.godot/imported/fountain-curved.glb-bebce2dc409814a865b4b26566a0ff80.scn"]
+dest_files=["res://.godot/imported/fountain-curved.glb-52da0c038e741a5b7178c2cb81b5757c.scn"]
 
 [params]
 

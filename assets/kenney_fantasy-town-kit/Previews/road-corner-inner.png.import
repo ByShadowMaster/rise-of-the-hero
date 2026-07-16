@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5uom140t7yyf"
-path="res://.godot/imported/road-corner-inner.png-33e0230dc602ee263f91bf7fbe06f649.ctex"
+path="res://.godot/imported/road-corner-inner.png-b018bb9d50cbc564348b88f65742aa16.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Previews/road-corner-inner.png"
-dest_files=["res://.godot/imported/road-corner-inner.png-33e0230dc602ee263f91bf7fbe06f649.ctex"]
+dest_files=["res://.godot/imported/road-corner-inner.png-b018bb9d50cbc564348b88f65742aa16.ctex"]
 
 [params]
 

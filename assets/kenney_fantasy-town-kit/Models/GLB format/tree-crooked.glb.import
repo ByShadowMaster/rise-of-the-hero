@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c715adj8mpevl"
-path="res://.godot/imported/tree-crooked.glb-19d36b601653344069f38517fb030e19.scn"
+path="res://.godot/imported/tree-crooked.glb-8e1b0cbe0444f6de1115f549e834ec25.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/tree-crooked.glb"
-dest_files=["res://.godot/imported/tree-crooked.glb-19d36b601653344069f38517fb030e19.scn"]
+dest_files=["res://.godot/imported/tree-crooked.glb-8e1b0cbe0444f6de1115f549e834ec25.scn"]
 
 [params]
 

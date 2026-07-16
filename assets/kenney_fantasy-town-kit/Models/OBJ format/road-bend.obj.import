@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://nio5hkr3pg0i"
-path="res://.godot/imported/road-bend.obj-c123e9c8a545454995feb821a3259dc5.mesh"
+path="res://.godot/imported/road-bend.obj-a1723b8ea2cf2909a5840e57ba452e5e.mesh"
 
 [deps]
 
-files=["res://.godot/imported/road-bend.obj-c123e9c8a545454995feb821a3259dc5.mesh"]
+files=["res://.godot/imported/road-bend.obj-a1723b8ea2cf2909a5840e57ba452e5e.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/road-bend.obj"
-dest_files=["res://.godot/imported/road-bend.obj-c123e9c8a545454995feb821a3259dc5.mesh", "res://.godot/imported/road-bend.obj-c123e9c8a545454995feb821a3259dc5.mesh"]
+dest_files=["res://.godot/imported/road-bend.obj-a1723b8ea2cf2909a5840e57ba452e5e.mesh", "res://.godot/imported/road-bend.obj-a1723b8ea2cf2909a5840e57ba452e5e.mesh"]
 
 [params]
 

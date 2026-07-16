@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://djd32wdwfok2y"
-path="res://.godot/imported/animal-panda.fbx-bfdaaef4b41f3aaf54cb52ff3379b148.scn"
+path="res://.godot/imported/animal-panda.fbx-3ac68eabff35eab3716ff33374ea4a41.scn"
 
 [deps]
 
 source_file="res://assets/kenney_cube-pets/Models/FBX format/animal-panda.fbx"
-dest_files=["res://.godot/imported/animal-panda.fbx-bfdaaef4b41f3aaf54cb52ff3379b148.scn"]
+dest_files=["res://.godot/imported/animal-panda.fbx-3ac68eabff35eab3716ff33374ea4a41.scn"]
 
 [params]
 

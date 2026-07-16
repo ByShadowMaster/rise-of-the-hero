@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://s5v5pb114grg"
-path="res://.godot/imported/character-keeper.obj-71d8103f3e2e7f21860a45538ca511e1.mesh"
+path="res://.godot/imported/character-keeper.obj-bb51b08dec47e6b924172f9da40ce687.mesh"
 
 [deps]
 
-files=["res://.godot/imported/character-keeper.obj-71d8103f3e2e7f21860a45538ca511e1.mesh"]
+files=["res://.godot/imported/character-keeper.obj-bb51b08dec47e6b924172f9da40ce687.mesh"]
 
 source_file="res://assets/kenney_graveyard-kit/Models/OBJ format/character-keeper.obj"
-dest_files=["res://.godot/imported/character-keeper.obj-71d8103f3e2e7f21860a45538ca511e1.mesh", "res://.godot/imported/character-keeper.obj-71d8103f3e2e7f21860a45538ca511e1.mesh"]
+dest_files=["res://.godot/imported/character-keeper.obj-bb51b08dec47e6b924172f9da40ce687.mesh", "res://.godot/imported/character-keeper.obj-bb51b08dec47e6b924172f9da40ce687.mesh"]
 
 [params]
 

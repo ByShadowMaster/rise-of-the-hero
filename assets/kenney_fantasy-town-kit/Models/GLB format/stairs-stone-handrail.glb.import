@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://3vavlv1e3mv5"
-path="res://.godot/imported/stairs-stone-handrail.glb-a2e260dc148d7b72d3e275883d2de1cc.scn"
+path="res://.godot/imported/stairs-stone-handrail.glb-ab4c55209bac672c15d9529b6866a603.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/stairs-stone-handrail.glb"
-dest_files=["res://.godot/imported/stairs-stone-handrail.glb-a2e260dc148d7b72d3e275883d2de1cc.scn"]
+dest_files=["res://.godot/imported/stairs-stone-handrail.glb-ab4c55209bac672c15d9529b6866a603.scn"]
 
 [params]
 

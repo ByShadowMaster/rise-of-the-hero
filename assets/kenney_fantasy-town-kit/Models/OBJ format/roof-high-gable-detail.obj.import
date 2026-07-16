@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://l1fr3jr3f5tj"
-path="res://.godot/imported/roof-high-gable-detail.obj-9f5c602483f3c3756639e3755dc73595.mesh"
+path="res://.godot/imported/roof-high-gable-detail.obj-d02774de241c47fce0040021ec1fb613.mesh"
 
 [deps]
 
-files=["res://.godot/imported/roof-high-gable-detail.obj-9f5c602483f3c3756639e3755dc73595.mesh"]
+files=["res://.godot/imported/roof-high-gable-detail.obj-d02774de241c47fce0040021ec1fb613.mesh"]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/OBJ format/roof-high-gable-detail.obj"
-dest_files=["res://.godot/imported/roof-high-gable-detail.obj-9f5c602483f3c3756639e3755dc73595.mesh", "res://.godot/imported/roof-high-gable-detail.obj-9f5c602483f3c3756639e3755dc73595.mesh"]
+dest_files=["res://.godot/imported/roof-high-gable-detail.obj-d02774de241c47fce0040021ec1fb613.mesh", "res://.godot/imported/roof-high-gable-detail.obj-d02774de241c47fce0040021ec1fb613.mesh"]
 
 [params]
 

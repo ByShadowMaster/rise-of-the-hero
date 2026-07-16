@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b36xwwbqcugwv"
-path="res://.godot/imported/crypt-large.png-410239a0794fd22faf337c097477a8bb.ctex"
+path="res://.godot/imported/crypt-large.png-b3d647b4bb4d2ff47a3121bfcf0e062c.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/crypt-large.png"
-dest_files=["res://.godot/imported/crypt-large.png-410239a0794fd22faf337c097477a8bb.ctex"]
+dest_files=["res://.godot/imported/crypt-large.png-b3d647b4bb4d2ff47a3121bfcf0e062c.ctex"]
 
 [params]
 

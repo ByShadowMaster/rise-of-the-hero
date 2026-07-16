@@ -4,14 +4,14 @@ importer="wavefront_obj"
 importer_version=1
 type="Mesh"
 uid="uid://bbywxcrlug4t0"
-path="res://.godot/imported/template-floor-detail-a.obj-f12fc0f3df0d1483411a523a1f662054.mesh"
+path="res://.godot/imported/template-floor-detail-a.obj-b2dffab25cb5de18baed50a5fa7b0b89.mesh"
 
 [deps]
 
-files=["res://.godot/imported/template-floor-detail-a.obj-f12fc0f3df0d1483411a523a1f662054.mesh"]
+files=["res://.godot/imported/template-floor-detail-a.obj-b2dffab25cb5de18baed50a5fa7b0b89.mesh"]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/OBJ format/template-floor-detail-a.obj"
-dest_files=["res://.godot/imported/template-floor-detail-a.obj-f12fc0f3df0d1483411a523a1f662054.mesh", "res://.godot/imported/template-floor-detail-a.obj-f12fc0f3df0d1483411a523a1f662054.mesh"]
+dest_files=["res://.godot/imported/template-floor-detail-a.obj-b2dffab25cb5de18baed50a5fa7b0b89.mesh", "res://.godot/imported/template-floor-detail-a.obj-b2dffab25cb5de18baed50a5fa7b0b89.mesh"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c4p81d8q2n3sf"
-path="res://.godot/imported/template-floor-detail-a.fbx-68ff3550e9fd689d8cc6dcfebf014859.scn"
+path="res://.godot/imported/template-floor-detail-a.fbx-8f79e16b77ea99144fee12248a972ebf.scn"
 
 [deps]
 
 source_file="res://assets/kenney_modular-cave-kit/Models/FBX format/template-floor-detail-a.fbx"
-dest_files=["res://.godot/imported/template-floor-detail-a.fbx-68ff3550e9fd689d8cc6dcfebf014859.scn"]
+dest_files=["res://.godot/imported/template-floor-detail-a.fbx-8f79e16b77ea99144fee12248a972ebf.scn"]
 
 [params]
 

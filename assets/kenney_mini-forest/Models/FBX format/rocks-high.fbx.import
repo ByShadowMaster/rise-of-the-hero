@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dgm3nvjr0kuoc"
-path="res://.godot/imported/rocks-high.fbx-6fb1ea169d1385221cfe016e0aae41a9.scn"
+path="res://.godot/imported/rocks-high.fbx-5527cba1b61c10af7decfafa16e3d50c.scn"
 
 [deps]
 
 source_file="res://assets/kenney_mini-forest/Models/FBX format/rocks-high.fbx"
-dest_files=["res://.godot/imported/rocks-high.fbx-6fb1ea169d1385221cfe016e0aae41a9.scn"]
+dest_files=["res://.godot/imported/rocks-high.fbx-5527cba1b61c10af7decfafa16e3d50c.scn"]
 
 [params]
 

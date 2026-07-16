@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yticuaq6i7iu"
-path="res://.godot/imported/hay-bale.png-519e59d67bca6dbc0ac73d7b6cdce2f1.ctex"
+path="res://.godot/imported/hay-bale.png-22137e1d2f2087dfeb6c7382798f243c.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://assets/kenney_graveyard-kit/Previews/hay-bale.png"
-dest_files=["res://.godot/imported/hay-bale.png-519e59d67bca6dbc0ac73d7b6cdce2f1.ctex"]
+dest_files=["res://.godot/imported/hay-bale.png-22137e1d2f2087dfeb6c7382798f243c.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://4ykoqyg54phw"
-path="res://.godot/imported/balcony-wall-fence.glb-c1cac2562dba6082b51d98885c90c3bb.scn"
+path="res://.godot/imported/balcony-wall-fence.glb-8de62ae29f1bacf2f44ba09a70725937.scn"
 
 [deps]
 
 source_file="res://assets/kenney_fantasy-town-kit/Models/GLB format/balcony-wall-fence.glb"
-dest_files=["res://.godot/imported/balcony-wall-fence.glb-c1cac2562dba6082b51d98885c90c3bb.scn"]
+dest_files=["res://.godot/imported/balcony-wall-fence.glb-8de62ae29f1bacf2f44ba09a70725937.scn"]
 
 [params]
 

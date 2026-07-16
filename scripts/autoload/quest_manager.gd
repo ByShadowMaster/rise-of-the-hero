@@ -51,6 +51,55 @@ func is_active(quest_id: StringName) -> bool:
 	return active_quests.has(quest_id)
 
 
+func get_quest_progress_ratio(quest_id: StringName) -> float:
+	var quest: QuestData = get_quest(quest_id)
+	if quest == null:
+		quest = active_quests.get(quest_id) as QuestData
+	if quest == null or quest.objectives.is_empty():
+		return 1.0 if is_completed(quest_id) else 0.0
+	if is_completed(quest_id):
+		return 1.0
+	var total_required := 0
+	var total_progress := 0
+	for objective in quest.objectives:
+		if objective == null or objective.is_optional:
+			continue
+		total_required += maxi(1, objective.required_amount)
+		var progress: int = 0
+		if objective_progress.has(quest_id):
+			progress = int(objective_progress[quest_id].get(objective.id, 0))
+		total_progress += mini(progress, objective.required_amount)
+	if total_required <= 0:
+		return 0.0
+	return clampf(float(total_progress) / float(total_required), 0.0, 1.0)
+
+
+func get_active_quests_of_type(quest_type: QuestData.QuestType) -> Array[QuestData]:
+	var list: Array[QuestData] = []
+	for quest_id in active_quests.keys():
+		var quest: QuestData = active_quests[quest_id]
+		if quest != null and quest.quest_type == quest_type:
+			list.append(quest)
+	list.sort_custom(func(a: QuestData, b: QuestData) -> bool:
+		if a.chapter != b.chapter:
+			return a.chapter < b.chapter
+		return String(a.display_name) < String(b.display_name)
+	)
+	return list
+
+
+func get_completed_quests() -> Array[QuestData]:
+	var list: Array[QuestData] = []
+	for quest_id in completed_quest_ids:
+		var quest: QuestData = get_quest(quest_id)
+		if quest != null:
+			list.append(quest)
+	list.sort_custom(func(a: QuestData, b: QuestData) -> bool:
+		return String(a.display_name) < String(b.display_name)
+	)
+	return list
+
+
 func can_accept(quest_id: StringName) -> bool:
 	var quest: QuestData = get_quest(quest_id)
 	if quest == null or is_active(quest_id) or is_completed(quest_id):
@@ -176,27 +225,51 @@ func report_progress(
 
 
 func get_active_tracker_text() -> String:
-	if active_quests.is_empty():
+	var info := get_active_tracker_info()
+	if info.is_empty():
 		return ""
+	var title: String = String(info.get("title", ""))
+	var objective: String = String(info.get("objective", ""))
+	var current: int = int(info.get("current", 0))
+	var required: int = int(info.get("required", 0))
+	var region: String = String(info.get("region", ""))
+	var prefix := "[%s] " % region if not region.is_empty() else ""
+	if objective.is_empty():
+		return "%s%s" % [prefix, title]
+	return "%s%s\n• %s (%d/%d)" % [prefix, title, objective, current, required]
+
+
+func get_active_tracker_info() -> Dictionary:
+	if active_quests.is_empty():
+		return {}
 	var preferred := _preferred_active_quest_id()
 	var quest: QuestData = active_quests.get(preferred)
 	if quest == null:
-		return ""
+		return {}
+	var region := ""
+	if quest.region != QuestData.QuestRegion.NONE:
+		region = QuestData.region_label(quest.region)
 	for objective in quest.objectives:
 		if objective == null or objective.is_optional:
 			continue
 		var current: int = int(objective_progress.get(preferred, {}).get(objective.id, 0))
 		if current < objective.required_amount:
-			var region := QuestData.region_label(quest.region)
-			var prefix := "[%s] " % region if quest.region != QuestData.QuestRegion.NONE else ""
-			return "%s%s\n• %s (%d/%d)" % [
-				prefix,
-				quest.display_name,
-				objective.description,
-				current,
-				objective.required_amount,
-			]
-	return quest.display_name
+			return {
+				"quest_id": preferred,
+				"title": quest.display_name,
+				"objective": objective.description,
+				"current": current,
+				"required": objective.required_amount,
+				"region": region,
+			}
+	return {
+		"quest_id": preferred,
+		"title": quest.display_name,
+		"objective": "",
+		"current": 0,
+		"required": 0,
+		"region": region,
+	}
 
 
 func _preferred_active_quest_id() -> StringName:

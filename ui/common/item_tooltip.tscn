@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ui_item_tooltip_001"]
+
+[ext_resource type="Script" path="res://ui/common/item_tooltip.gd" id="1_tip"]
+
+[node name="ItemTooltip" type="PanelContainer"]
+mouse_filter = 2
+script = ExtResource("1_tip")

@@ -21,28 +21,28 @@ const RARITY_PREFIX := {
 ## attack, defense, max_health, move_speed, sell_mult — min/max inclusive.
 const RARITY_RANGES := {
 	ItemData.ItemRarity.COMMON: {
-		"attack": Vector2i(0, 2),
+		"attack": Vector2i(0, 1),
 		"defense": Vector2i(0, 2),
 		"max_health": Vector2i(0, 8),
 		"move_speed": Vector2(0.0, 0.1),
 		"sell_mult": Vector2(8, 16),
 	},
 	ItemData.ItemRarity.RARE: {
-		"attack": Vector2i(2, 5),
+		"attack": Vector2i(1, 3),
 		"defense": Vector2i(2, 5),
 		"max_health": Vector2i(8, 18),
 		"move_speed": Vector2(0.05, 0.2),
 		"sell_mult": Vector2(20, 40),
 	},
 	ItemData.ItemRarity.EPIC: {
-		"attack": Vector2i(5, 10),
+		"attack": Vector2i(3, 6),
 		"defense": Vector2i(5, 10),
 		"max_health": Vector2i(18, 35),
 		"move_speed": Vector2(0.15, 0.35),
 		"sell_mult": Vector2(50, 90),
 	},
 	ItemData.ItemRarity.LEGENDARY: {
-		"attack": Vector2i(10, 18),
+		"attack": Vector2i(6, 10),
 		"defense": Vector2i(10, 16),
 		"max_health": Vector2i(35, 60),
 		"move_speed": Vector2(0.25, 0.5),

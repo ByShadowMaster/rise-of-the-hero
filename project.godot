@@ -33,6 +33,10 @@ CraftingManager="*res://scripts/autoload/crafting_manager.gd"
 WorldEventManager="*res://scripts/autoload/world_event_manager.gd"
 LoreManager="*res://scripts/autoload/lore_manager.gd"
 DataRegistry="*res://scripts/autoload/data_registry.gd"
+VfxManager="*res://scripts/autoload/vfx_manager.gd"
+LoadingManager="*res://scripts/autoload/loading_manager.gd"
+LocalizationManager="*res://scripts/autoload/localization_manager.gd"
+SettingsManager="*res://scripts/autoload/settings_manager.gd"
 
 [display]
 

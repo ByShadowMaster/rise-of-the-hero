@@ -12,7 +12,7 @@ static func register_all() -> void:
 		1.1,
 		[&"forest", &"ruins", &"cave", &"swamp"],
 		[],
-		45.0, 160.0, 40, 40, [&"health_potion", &"iron_ore"], [1, 2],
+		45.0, 160.0, 40, 32, [&"health_potion", &"iron_ore"], [1, 2],
 		0, &"", Color(0.55, 0.75, 0.95)
 	)
 	_reg(
@@ -23,7 +23,7 @@ static func register_all() -> void:
 		1.2,
 		[&"forest", &"ruins", &"corrupted", &"swamp"],
 		[&"village"],
-		50.0, 140.0, 55, 80, [&"wolf_fang", &"wolf_pelt"], [1, 1],
+		50.0, 140.0, 55, 64, [&"wolf_fang", &"wolf_pelt"], [1, 1],
 		3, &"wolf", Color(0.9, 0.35, 0.3)
 	)
 	_reg(
@@ -34,7 +34,7 @@ static func register_all() -> void:
 		1.4,
 		[&"forest", &"swamp", &"ruins"],
 		[&"village", &"demon_castle"],
-		40.0, 110.0, 45, 55, [&"wolf_pelt"], [2],
+		40.0, 110.0, 45, 44, [&"wolf_pelt"], [2],
 		4, &"wolf", Color(0.75, 0.55, 0.4)
 	)
 	_reg(
@@ -45,7 +45,7 @@ static func register_all() -> void:
 		1.0,
 		[&"forest", &"cave", &"ruins", &"swamp"],
 		[],
-		50.0, 150.0, 35, 50, [&"wood", &"health_potion"], [3, 1],
+		50.0, 150.0, 35, 40, [&"wood", &"health_potion"], [3, 1],
 		0, &"", Color(0.7, 0.85, 0.55)
 	)
 	_reg(
@@ -56,7 +56,7 @@ static func register_all() -> void:
 		0.9,
 		[&"forest", &"cave", &"ruins", &"corrupted", &"swamp"],
 		[&"village"],
-		55.0, 170.0, 60, 90, [&"iron_ore", &"stone"], [2, 2],
+		55.0, 170.0, 60, 72, [&"iron_ore", &"stone"], [2, 2],
 		0, &"", Color(0.95, 0.8, 0.25)
 	)
 	_reg(
@@ -67,7 +67,7 @@ static func register_all() -> void:
 		1.0,
 		[&"forest", &"ruins", &"swamp", &"corrupted"],
 		[],
-		48.0, 140.0, 40, 70, [&"wood", &"slime_gel"], [4, 2],
+		48.0, 140.0, 40, 56, [&"wood", &"slime_gel"], [4, 2],
 		1, &"slime", Color(0.65, 0.55, 0.4)
 	)
 	_reg(
@@ -78,7 +78,7 @@ static func register_all() -> void:
 		0.7,
 		[&"forest", &"cave", &"ruins", &"corrupted", &"swamp"],
 		[&"village"],
-		60.0, 180.0, 80, 140, [&"ancient_bone", &"spider_venom"], [1, 1],
+		60.0, 180.0, 80, 112, [&"ancient_bone", &"spider_venom"], [1, 1],
 		1, &"wolf", Color(0.75, 0.35, 0.85)
 	)
 	_reg(
@@ -89,7 +89,7 @@ static func register_all() -> void:
 		1.1,
 		[&"forest", &"ruins", &"cave"],
 		[],
-		45.0, 130.0, 50, 65, [&"wood", &"stone", &"iron_ore"], [3, 3, 2],
+		45.0, 130.0, 50, 52, [&"wood", &"stone", &"iron_ore"], [3, 3, 2],
 		2, &"slime", Color(0.55, 0.7, 0.45)
 	)
 	_reg(
@@ -100,7 +100,7 @@ static func register_all() -> void:
 		0.85,
 		[&"village", &"forest"],
 		[],
-		35.0, 90.0, 70, 120, [&"health_potion", &"wolf_pelt"], [2, 2],
+		35.0, 90.0, 70, 96, [&"health_potion", &"wolf_pelt"], [2, 2],
 		5, &"wolf", Color(0.95, 0.45, 0.35)
 	)
 

@@ -163,10 +163,13 @@ func _build_terrain_mesh() -> void:
 	var verts := PackedVector3Array()
 	var normals := PackedVector3Array()
 	var colors := PackedColorArray()
+	var uvs := PackedVector2Array()
 	var indices := PackedInt32Array()
 	verts.resize((w + 1) * (d + 1))
 	normals.resize((w + 1) * (d + 1))
 	colors.resize((w + 1) * (d + 1))
+	uvs.resize((w + 1) * (d + 1))
+	const UV_TILE := 0.12
 	for zi in d + 1:
 		for xi in w + 1:
 			var xz := OpenWorldLayout.grid_to_world(xi, zi)
@@ -174,6 +177,7 @@ func _build_terrain_mesh() -> void:
 			var idx := zi * (w + 1) + xi
 			verts[idx] = Vector3(xz.x, y, xz.y)
 			colors[idx] = _biome_color(xz)
+			uvs[idx] = Vector2(xz.x * UV_TILE, xz.y * UV_TILE)
 	for zi in d + 1:
 		for xi in w + 1:
 			var idx := zi * (w + 1) + xi
@@ -196,6 +200,7 @@ func _build_terrain_mesh() -> void:
 	arrays[Mesh.ARRAY_VERTEX] = verts
 	arrays[Mesh.ARRAY_NORMAL] = normals
 	arrays[Mesh.ARRAY_COLOR] = colors
+	arrays[Mesh.ARRAY_TEX_UV] = uvs
 	arrays[Mesh.ARRAY_INDEX] = indices
 	var mesh := ArrayMesh.new()
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays)
@@ -204,6 +209,10 @@ func _build_terrain_mesh() -> void:
 	var mat := StandardMaterial3D.new()
 	mat.vertex_color_use_as_albedo = true
 	mat.roughness = 0.92
+	mat.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST
+	const GRASS_TEX := "res://assets/kenney_retro-textures-fantasy/PNG/floor_ground_grass.png"
+	if ResourceLoader.exists(GRASS_TEX):
+		mat.albedo_texture = load(GRASS_TEX) as Texture2D
 	mesh_instance.material_override = mat
 	root.add_child(mesh_instance)
 	# Trimesh matches authored mesh verts exactly (avoids heightmap transform quirks).
@@ -306,6 +315,7 @@ func _build_village() -> void:
 	var root := _chunk_content(&"village")
 	var plaza := Vector2(0, 42)
 	var y := sample_height(plaza.x, plaza.y)
+	_place_fantasy_floor(root, Vector3(plaza.x, y + 0.03, plaza.y), Vector2(22.0, 18.0), FantasyMaterials.FLOOR_STONE)
 	_place_house(root, Vector3(-14, y, 36), 6.0, true, true)
 	_collider_box(root, Vector3(-14, y + 1.5, 36), Vector3(6, 3, 6))
 	_place_house(root, Vector3(14, y, 36), 6.0, false, true)
@@ -395,6 +405,7 @@ func _build_cave_region() -> void:
 	var root := _chunk_content(&"cave")
 	var mouth := Vector2(148, -95)
 	var y := sample_height(mouth.x, mouth.y)
+	_place_fantasy_floor(root, Vector3(mouth.x + 12.0, y + 0.04, mouth.y + 4.0), Vector2(16.0, 14.0), FantasyMaterials.FLOOR_DUNGEON)
 	_model(root, CAVE + "gate-rock.glb", Vector3(mouth.x, y, mouth.y), -90.0, Vector3(3.5, 3.2, 3.2))
 	_model(root, CAVE + "corridor.glb", Vector3(mouth.x + 8.0, y, mouth.y), -90.0, Vector3(2.6, 2.4, 2.6))
 	_model(root, CAVE + "room-small.glb", Vector3(mouth.x + 18.0, y, mouth.y - 6.0), 0.0, Vector3(2.4, 2.2, 2.4))
@@ -602,6 +613,14 @@ func _distance_point_segment(p: Vector2, a: Vector2, b: Vector2) -> float:
 		return p.distance_to(a)
 	var t := clampf((p - a).dot(ab) / len_sq, 0.0, 1.0)
 	return p.distance_to(a + ab * t)
+
+
+func _place_fantasy_floor(parent: Node, origin: Vector3, size: Vector2, material_path: String) -> void:
+	var floor_mesh := FantasyMaterials.make_textured_plane(material_path, size, 0.0)
+	if floor_mesh == null:
+		return
+	floor_mesh.position = origin
+	parent.add_child(floor_mesh)
 
 
 func _place_house(parent: Node, origin: Vector3, footprint: float, wood: bool, chimney: bool) -> void:

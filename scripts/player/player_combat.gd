@@ -68,7 +68,7 @@ func try_attack() -> bool:
 		hitbox.enable()
 	if sword != null:
 		sword.play_swing()
-	AudioManager.play_sfx_id(&"player_attack")
+	AudioManager.play_player_attack()
 	attack_started.emit()
 	return true
 
@@ -92,6 +92,7 @@ func try_dodge() -> bool:
 	is_dodging = true
 	_dodge_left = dodge_duration
 	_invuln_left = dodge_invuln_duration
+	AudioManager.play_player_dodge()
 	dodge_started.emit()
 	return true
 

@@ -1,22 +1,37 @@
 class_name HotbarView
-extends HBoxContainer
-## 8-slot action hotbar.
+extends PanelContainer
+## Compact 8-slot action hotbar with HUD chrome.
 
 signal slot_activated(index: int)
 
 const SLOT_SCENE: PackedScene = preload("res://ui/common/item_slot.tscn")
 const SLOT_COUNT: int = 8
 
+@onready var slots_row: HBoxContainer = %SlotsRow
+
 var _slots: Array[ItemSlotView] = []
+var _slot_size: float = 46.0
 
 
 func _ready() -> void:
-	alignment = BoxContainer.ALIGNMENT_CENTER
-	add_theme_constant_override("separation", 8)
+	mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_theme_stylebox_override("panel", UiStyle.hud_panel_style())
+	if slots_row:
+		slots_row.alignment = BoxContainer.ALIGNMENT_CENTER
+		slots_row.add_theme_constant_override("separation", 6)
+		slots_row.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_build_slots()
 	InventoryManager.inventory_changed.connect(refresh)
 	InventoryManager.hotbar_changed.connect(refresh)
 	refresh()
+
+
+func set_hud_scale(scale_factor: float) -> void:
+	_slot_size = clampf(round(46.0 * scale_factor), 40.0, 58.0)
+	for slot in _slots:
+		var size := Vector2(_slot_size, _slot_size)
+		slot.slot_size = size
+		slot.custom_minimum_size = size
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -53,16 +68,22 @@ func refresh() -> void:
 
 
 func _build_slots() -> void:
-	for child in get_children():
+	if slots_row == null:
+		return
+	for child in slots_row.get_children():
 		child.queue_free()
 	_slots.clear()
 	for i in SLOT_COUNT:
 		var slot := SLOT_SCENE.instantiate() as ItemSlotView
-		slot.slot_size = Vector2(48, 48)
-		slot.custom_minimum_size = Vector2(48, 48)
+		var size := Vector2(_slot_size, _slot_size)
+		slot.slot_size = size
+		slot.custom_minimum_size = size
 		slot.hotbar_index = i
+		slot.slot_kind = &"hotbar"
+		slot.enable_drag = false
+		slot.show_comparison_tooltip = false
 		slot.slot_pressed.connect(_on_slot_pressed)
-		add_child(slot)
+		slots_row.add_child(slot)
 		_slots.append(slot)
 
 

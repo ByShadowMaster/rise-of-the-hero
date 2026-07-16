@@ -1,0 +1,140 @@
+keys,en,es
+MENU_NEW_GAME,New Game,Nueva Partida
+MENU_CONTINUE,Continue,Continuar
+MENU_SETTINGS,Settings,Ajustes
+MENU_CREDITS,Credits,Créditos
+MENU_EXIT,Exit,Salir
+MENU_HINT,Enter / A · Select    Esc / B · Back,Enter / A · Seleccionar    Esc / B · Atrás
+PAUSE_TITLE,Paused,Pausa
+PAUSE_RESUME,Resume,Reanudar
+PAUSE_SAVE,Save Game,Guardar
+PAUSE_LOAD,Load Game,Cargar
+PAUSE_SETTINGS,Settings,Ajustes
+PAUSE_MAIN_MENU,Main Menu,Menú Principal
+PAUSE_EXIT,Exit Game,Salir del Juego
+SETTINGS_TITLE,Settings,Ajustes
+SETTINGS_TAB_GRAPHICS,Graphics,Gráficos
+SETTINGS_TAB_AUDIO,Audio,Audio
+SETTINGS_TAB_GAMEPLAY,Gameplay,Juego
+SETTINGS_TAB_CONTROLS,Controls,Controles
+SETTINGS_BACK,Back,Volver
+SETTINGS_AUTO_SAVE,Settings save automatically,Los ajustes se guardan automáticamente
+SETTINGS_APPLIED,Applied,Aplicado
+AUDIO_HEADER,Volumes,Volúmenes
+AUDIO_HINT,Changes apply instantly and save automatically. Drag a slider to preview.,Los cambios se aplican al instante y se guardan solos. Arrastra un control para previsualizar.
+AUDIO_MASTER,Master Volume,Volumen general
+AUDIO_MUSIC,Music Volume,Volumen de música
+AUDIO_SFX,SFX Volume,Volumen de efectos
+AUDIO_AMBIENT,Ambient Volume,Volumen ambiental
+AUDIO_UI,UI Volume,Volumen de interfaz
+AUDIO_PREVIEW,Preview,Vista previa
+GFX_DISPLAY,Display,Pantalla
+GFX_QUALITY,Quality,Calidad
+GFX_PERFORMANCE,Performance,Rendimiento
+GFX_WINDOW_MODE,Window Mode,Modo de ventana
+GFX_WINDOWED,Windowed,Ventana
+GFX_BORDERLESS,Borderless,Sin bordes
+GFX_FULLSCREEN,Fullscreen,Pantalla completa
+GFX_RESOLUTION,Resolution,Resolución
+GFX_VSYNC,VSync,VSync
+GFX_AA,Anti-Aliasing,Antialiasing
+GFX_SHADOWS,Shadows,Sombras
+GFX_VIEW_DISTANCE,View Distance,Distancia de visión
+GFX_POST,Post Processing,Postprocesado
+GFX_MAX_FPS,Max FPS,FPS máximos
+GFX_FPS_UNLIMITED,Unlimited,Ilimitado
+GFX_RENDER_SCALE,3D Render Scale,Escala de render 3D
+GFX_REVERT,Revert Changes,Revertir cambios
+GFX_DEFAULTS,Reset Defaults,Restablecer
+GFX_OFF,Off,Desactivado
+GFX_LOW,Low,Bajo
+GFX_MEDIUM,Medium,Medio
+GFX_HIGH,High,Alto
+GFX_ULTRA,Ultra,Ultra
+GFX_NEAR,Near,Cercana
+GFX_FAR,Far,Lejana
+GFX_AA_2X,MSAA 2x,MSAA 2x
+GFX_AA_4X,MSAA 4x,MSAA 4x
+GFX_AA_8X,MSAA 8x,MSAA 8x
+GFX_STATUS,Changes apply and save immediately,Los cambios se aplican y guardan al instante
+GFX_REVERTED,Reverted,Revertido
+GFX_DEFAULTS_DONE,Defaults restored,Valores restablecidos
+GAME_CAMERA,Camera,Cámara
+GAME_FOV,FOV,FOV
+GAME_SENSITIVITY,Mouse Sensitivity,Sensibilidad del ratón
+GAME_INVERT_Y,Invert Y,Invertir eje Y
+GAME_CAMERA_SHAKE,Camera Shake,Temblor de cámara
+GAME_HEADER,Gameplay,Juego
+GAME_DAMAGE_NUMBERS,Show Damage Numbers,Mostrar números de daño
+GAME_AUTO_LOOT,Auto Loot,Botín automático
+GAME_AUTO_SAVE,Auto Save Frequency,Frecuencia de autoguardado
+GAME_AUTO_SAVE_OFF,Off,Desactivado
+GAME_AUTO_SAVE_1M,Every 1 Minute,Cada 1 minuto
+GAME_AUTO_SAVE_5M,Every 5 Minutes,Cada 5 minutos
+GAME_AUTO_SAVE_10M,Every 10 Minutes,Cada 10 minutos
+GAME_INTERFACE,Interface,Interfaz
+GAME_LANGUAGE,Language,Idioma
+GAME_LANGUAGE_HINT,UI language. More locales can be added later.,Idioma de la interfaz. Se pueden añadir más idiomas después.
+GAME_LOADING_TIPS,Loading Screen Tips,Consejos en la pantalla de carga
+GAME_HUD_HINTS,Menu Control Hints,Ayudas de control en menús
+GAME_STATUS,Changes apply and save immediately,Los cambios se aplican y guardan al instante
+GAME_LANGUAGE_SAVED,Language updated,Idioma actualizado
+CTRL_CONTROLLER,Controller,Mando
+CTRL_VIBRATION,Controller Vibration,Vibración del mando
+CTRL_BINDINGS,Key Bindings,Asignación de teclas
+CTRL_REBIND_HINT,"Key Rebinding — click a binding, then press a key, mouse button, or gamepad button. Esc cancels.","Reasignar teclas — pulsa una acción y luego una tecla, botón del ratón o mando. Esc cancela."
+CTRL_RESET,Reset Bindings to Defaults,Restablecer controles
+CTRL_LISTENING,Listening — Esc to cancel,Escuchando — Esc para cancelar
+CTRL_CANCELLED,Rebind cancelled,Reasignación cancelada
+CTRL_SAVED,Bindings save automatically,Las asignaciones se guardan solas
+CTRL_PRESS_KEY,Press any key...,Pulsa una tecla...
+DEATH_TITLE,YOU DIED,HAS MUERTO
+DEATH_GOLD_LOST,Gold lost  ·  %d,Oro perdido  ·  %d
+DEATH_GOLD_NONE,Gold lost  ·  none,Oro perdido  ·  ninguno
+DEATH_HINT,Inventory kept  ·  Respawn at 50% HP in the village,Inventario conservado  ·  Reapareces al 50% de vida en la aldea
+DEATH_FALLEN,Fallen in battle,Caído en combate
+DEATH_SLAIN_BY,Slain by %s,Derrotado por %s
+DEATH_RESPAWN,Respawn,Reaparecer
+DEATH_MAIN_MENU,Main Menu,Menú Principal
+VICTORY_TITLE,VICTORY,VICTORIA
+VICTORY_SUBTITLE,Rise of the Hero,El Ascenso del Héroe
+VICTORY_EPILOGUE,"The Demon King's soul unravels into quiet light.\nThe kingdoms will remember this dawn.\n\nYour legend begins here.","El alma del Rey Demonio se deshace en luz.\nLos reinos recordarán este amanecer.\n\nTu leyenda empieza aquí."
+VICTORY_ART,ENDING ARTWORK\n(placeholder),ARTE DEL FINAL\n(marcador de posición)
+VICTORY_PLAYTIME,Total Playtime,Tiempo de juego
+VICTORY_LEVEL,Level Reached,Nivel alcanzado
+VICTORY_BOSSES,Bosses Defeated,Jefes derrotados
+VICTORY_QUESTS,Quests Completed,Misiones completadas
+VICTORY_MENU,Return to Main Menu,Volver al menú principal
+LANG_EN,English,Inglés
+LANG_ES,Español,Español
+SETTINGS_BINDING_SAVED,Binding saved,Asignación guardada
+SETTINGS_SAVED,Saved,Guardado
+CTRL_SAVED_FLASH,Saved,Guardado
+CTRL_SAVED_ACTION,Saved: %s,Guardado: %s
+CTRL_DEFAULTS,Defaults restored,Controles restablecidos
+CTRL_UNBOUND,Unbound,Sin asignar
+CTRL_MOUSE_LEFT,Left Mouse,Ratón izquierdo
+CTRL_MOUSE_RIGHT,Right Mouse,Ratón derecho
+CTRL_MOUSE_MIDDLE,Middle Mouse,Ratón central
+CTRL_MOUSE_4,Mouse 4,Ratón 4
+CTRL_MOUSE_5,Mouse 5,Ratón 5
+CTRL_PAD_BUTTON,Pad Button %d,Botón mando %d
+CTRL_ACTION_MOVE_FORWARD,Move Forward,Avanzar
+CTRL_ACTION_MOVE_BACK,Move Backward,Retroceder
+CTRL_ACTION_MOVE_LEFT,Move Left,Mover izquierda
+CTRL_ACTION_MOVE_RIGHT,Move Right,Mover derecha
+CTRL_ACTION_JUMP,Jump,Saltar
+CTRL_ACTION_ATTACK,Attack,Atacar
+CTRL_ACTION_BLOCK,Block,Bloquear
+CTRL_ACTION_DODGE,Dodge,Esquivar
+CTRL_ACTION_INVENTORY,Inventory,Inventario
+CTRL_ACTION_JOURNAL,Journal,Diario
+CTRL_ACTION_INTERACT,Interact,Interactuar
+GFX_NOTHING_REVERT,Nothing to revert,Nada que revertir
+PAUSE_HINT,↑↓ / stick  ·  Enter / A  ·  Esc / B resume,↑↓ / stick  ·  Enter / A  ·  Esc / B reanudar
+PAUSE_SAVED,Game saved.,Partida guardada.
+PAUSE_SAVE_FAILED,Save failed.,Error al guardar.
+PAUSE_NO_SAVE,No save found.,No hay partida guardada.
+PAUSE_LOAD_FAILED,Load failed.,Error al cargar.
+PAUSE_SAVED_BTN,Saved!,¡Guardado!
+MENU_HINT_CONTROLS,Keyboard · Gamepad  ·  Enter / A to confirm,Teclado · Mando  ·  Enter / A para confirmar

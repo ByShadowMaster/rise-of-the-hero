@@ -77,6 +77,8 @@ func can_craft(recipe: CraftingRecipeData) -> bool:
 		return false
 	if recipe.resolve_result_item() == null:
 		return false
+	if recipe.gold_cost > 0 and InventoryManager.gold < recipe.gold_cost:
+		return false
 	return get_missing_materials(recipe).is_empty()
 
 
@@ -95,11 +97,17 @@ func craft(recipe: CraftingRecipeData) -> bool:
 			names.append("%s x%d" % [row.get("display_name", "?"), int(row.get("missing", 1))])
 		craft_failed.emit(recipe, "Missing: %s" % ", ".join(names))
 		return false
+	var gold_cost: int = maxi(0, recipe.gold_cost)
+	if gold_cost > 0 and not InventoryManager.spend_gold(gold_cost):
+		craft_failed.emit(recipe, "Need %dg." % gold_cost)
+		return false
 	for ingredient in recipe.ingredients:
 		if ingredient == null:
 			continue
 		var removed: int = InventoryManager.remove_item(ingredient.item_id, maxi(1, ingredient.quantity))
 		if removed < maxi(1, ingredient.quantity):
+			if gold_cost > 0:
+				InventoryManager.add_gold(gold_cost)
 			craft_failed.emit(recipe, "Could not consume materials.")
 			return false
 	var qty: int = maxi(1, recipe.result_quantity)
@@ -119,6 +127,8 @@ func craft(recipe: CraftingRecipeData) -> bool:
 			var refund: ItemData = InventoryManager.get_item(ingredient.item_id)
 			if refund != null:
 				InventoryManager.add_item(refund, maxi(1, ingredient.quantity))
+		if gold_cost > 0:
+			InventoryManager.add_gold(gold_cost)
 		craft_failed.emit(recipe, "Inventory full.")
 		return false
 	craft_succeeded.emit(recipe, to_add, qty)

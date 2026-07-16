@@ -1,6 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://main_menu_001"]
+[gd_scene load_steps=6 format=3 uid="uid://main_menu_001"]
 
 [ext_resource type="Script" path="res://ui/menus/main_menu.gd" id="1_menu"]
+[ext_resource type="PackedScene" path="res://ui/common/menu_atmosphere_bg.tscn" id="2_bg"]
+[ext_resource type="PackedScene" path="res://ui/common/game_logo.tscn" id="3_logo"]
+[ext_resource type="PackedScene" path="res://ui/menus/settings_panel.tscn" id="4_settings"]
+[ext_resource type="PackedScene" path="res://ui/menus/credits_panel.tscn" id="5_credits"]
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -11,47 +15,131 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_menu")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Atmosphere" parent="." instance=ExtResource("2_bg")]
+unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.08, 0.09, 0.12, 1)
 
-[node name="Center" type="VBoxContainer" parent="."]
+[node name="BottomGlow" type="ColorRect" parent="."]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -140.0
-offset_top = -120.0
-offset_right = 140.0
-offset_bottom = 120.0
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -220.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0.08, 0.09, 0.06, 0.55)
+
+[node name="SafeArea" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 48
+
+[node name="Layout" type="HBoxContainer" parent="SafeArea"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 48
+
+[node name="BrandColumn" type="VBoxContainer" parent="SafeArea/Layout"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="TopSpacer" type="Control" parent="SafeArea/Layout/BrandColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.55
+
+[node name="GameLogo" parent="SafeArea/Layout/BrandColumn" instance=ExtResource("3_logo")]
+unique_name_in_owner = true
+layout_mode = 2
+title_text = "Rise of the Hero"
+subtitle_text = "Forge your legend across forest, ruin, and castle."
+
+[node name="HintLabel" type="Label" parent="SafeArea/Layout/BrandColumn"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.58, 0.5, 0.9)
+theme_override_font_sizes/font_size = 12
+text = "Keyboard · Gamepad  ·  Enter / A to confirm"
+
+[node name="BottomSpacer" type="Control" parent="SafeArea/Layout/BrandColumn"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.2
+
+[node name="MenuColumn" type="VBoxContainer" parent="SafeArea/Layout"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.85
 theme_override_constants/separation = 12
+alignment = 1
 
-[node name="Title" type="Label" parent="Center"]
+[node name="MenuTopSpacer" type="Control" parent="SafeArea/Layout/MenuColumn"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
-text = "Rise of the Hero"
-horizontal_alignment = 1
+size_flags_vertical = 3
 
-[node name="NewGameButton" type="Button" parent="Center"]
+[node name="MenuBox" type="VBoxContainer" parent="SafeArea/Layout/MenuColumn"]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
-text = "New Game"
+size_flags_horizontal = 0
+theme_override_constants/separation = 10
 
-[node name="ContinueButton" type="Button" parent="Center"]
-unique_name_in_owner = true
+[node name="MenuBottomSpacer" type="Control" parent="SafeArea/Layout/MenuColumn"]
 layout_mode = 2
-text = "Continue"
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.85
 
-[node name="QuitButton" type="Button" parent="Center"]
+[node name="VersionLabel" type="Label" parent="."]
 unique_name_in_owner = true
-layout_mode = 2
-text = "Quit"
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_top = -36.0
+offset_right = -24.0
+offset_bottom = -14.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.55, 0.52, 0.45, 0.85)
+theme_override_font_sizes/font_size = 13
+text = "v0.1.0"
+horizontal_alignment = 2
+
+[node name="SettingsPanel" parent="." instance=ExtResource("4_settings")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CreditsPanel" parent="." instance=ExtResource("5_credits")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

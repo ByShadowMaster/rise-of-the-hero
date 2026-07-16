@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://game_logo_001"]
+
+[ext_resource type="Script" path="res://ui/common/game_logo.gd" id="1_logo"]
+
+[node name="GameLogo" type="VBoxContainer"]
+theme_override_constants/separation = 8
+script = ExtResource("1_logo")
+
+[node name="TitleLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "Rise of the Hero"
+
+[node name="Rule" type="ColorRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 2)
+layout_mode = 2
+size_flags_horizontal = 0
+color = Color(0.78, 0.62, 0.3, 0.85)
+
+[node name="SubtitleLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "A Fantasy Adventure"

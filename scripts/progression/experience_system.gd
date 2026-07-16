@@ -23,8 +23,10 @@ func _on_enemy_died(enemy: Node, _enemy_id: StringName) -> void:
 		if enemy_base.enemy_data == null:
 			return
 		_player_stats.add_experience(enemy_base.enemy_data.experience_reward)
+		# Kill gold comes only from enemy_data. Loot-table gold is for chests/pickups only.
 		var gold: int = CombatResolver.roll_gold(
 			enemy_base.enemy_data.gold_reward_min,
 			enemy_base.enemy_data.gold_reward_max
 		)
-		InventoryManager.add_gold(gold)
+		if gold > 0:
+			InventoryManager.add_gold(gold)

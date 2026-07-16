@@ -13,5 +13,5 @@ func experience_to_reach(level: int) -> int:
 		return 0
 	var index: int = level - 2
 	if index >= experience_per_level.size():
-		return experience_per_level[experience_per_level.size() - 1] + (index - experience_per_level.size() + 1) * 500
+		return experience_per_level[experience_per_level.size() - 1] + (index - experience_per_level.size() + 1) * 1800
 	return experience_per_level[index]

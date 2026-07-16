@@ -88,6 +88,50 @@ func clear() -> void:
 	changed.emit()
 
 
+func swap_slots(a: int, b: int) -> bool:
+	if a < 0 or b < 0 or a >= slots.size() or b >= slots.size() or a == b:
+		return false
+	var slot_a: InventorySlot = slots[a]
+	var slot_b: InventorySlot = slots[b]
+	var item_a: ItemData = slot_a.item
+	var qty_a: int = slot_a.quantity
+	slot_a.item = slot_b.item
+	slot_a.quantity = slot_b.quantity
+	slot_b.item = item_a
+	slot_b.quantity = qty_a
+	changed.emit()
+	return true
+
+
+func move_or_merge(from_index: int, to_index: int) -> bool:
+	if from_index < 0 or to_index < 0 or from_index >= slots.size() or to_index >= slots.size():
+		return false
+	if from_index == to_index:
+		return false
+	var from_slot: InventorySlot = slots[from_index]
+	var to_slot: InventorySlot = slots[to_index]
+	if from_slot.is_empty():
+		return false
+	if to_slot.is_empty():
+		to_slot.item = from_slot.item
+		to_slot.quantity = from_slot.quantity
+		from_slot.item = null
+		from_slot.quantity = 0
+		changed.emit()
+		return true
+	if to_slot.can_stack(from_slot.item):
+		var space: int = to_slot.item.max_stack - to_slot.quantity
+		var moved: int = mini(space, from_slot.quantity)
+		to_slot.quantity += moved
+		from_slot.quantity -= moved
+		if from_slot.quantity <= 0:
+			from_slot.item = null
+			from_slot.quantity = 0
+		changed.emit()
+		return true
+	return swap_slots(from_index, to_index)
+
+
 func to_save_array() -> Array[Dictionary]:
 	var result: Array[Dictionary] = []
 	for slot in slots:

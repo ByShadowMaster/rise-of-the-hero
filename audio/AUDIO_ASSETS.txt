@@ -1,43 +1,29 @@
-Audio asset map (swap files in place; keep filenames)
+Audio layout
 
-Player SFX
-  audio/sfx/footstep.wav
-  audio/sfx/player_jump.wav
-  audio/sfx/sword_swing.wav          (player_attack)
-  audio/sfx/player_hit.wav
-  audio/sfx/player_death.wav
+audio/                          ← all game audio lives here
+  AUDIO_ASSETS.txt              ← this map
+  kenney_rpg-audio/             ← RPG SFX (doors, coins, blades, cloth, footsteps)
+  kenney_ui-audio/              ← UI clicks / switches
+  kenney_impact-sounds/         ← impacts + surface footsteps
+  kenney_voiceover-pack/        ← Male/Female VO (level up, mission, win/lose)
+  kenney_voiceover-pack-fighter/← combat announcer VO
 
-Enemy SFX
-  audio/sfx/enemy_aggro.wav
-  audio/sfx/enemy_attack.wav
-  audio/sfx/enemy_hit.wav
-  audio/sfx/hit.wav                  (generic fallback)
-  audio/sfx/enemy_death.wav
+Gameplay mapping (scripts/audio/audio_catalog.gd)
+  Player footsteps     → impact footstep_grass_*
+  Jump / dodge         → rpg cloth*
+  Attack / swing       → rpg knifeSlice / drawKnife
+  Hits                 → impact punch / metal / generic
+  Chest / merchant     → rpg doorOpen / coins / metalClick
+  UI click             → ui click1
+  Inventory open/close → rpg bookOpen / bookClose
+  Quest / level up     → voice Male mission_completed / level_up
+  Boss intro / combat  → fighter fight / battle_mode
+  Boss victory / loss  → fighter you_win / flawless_victory / you_lose
+  Thunder              → impactBell_heavy
 
-UI SFX
-  audio/sfx/ui_click.wav
-  audio/sfx/ui_inventory_open.wav
-  audio/sfx/ui_inventory_close.wav
-  audio/sfx/ui_quest_complete.wav
-  audio/sfx/ui_level_up.wav
-
-Boss
-  audio/sfx/boss_intro.wav
-  audio/music/boss_theme.wav
-  audio/sfx/boss_defeat.wav
-
-Ambient beds
-  audio/ambient/forest.wav
-  audio/ambient/wind.wav
-  audio/ambient/river.wav
-  audio/ambient/dungeon.wav
-  audio/ambient/cave.wav
-  audio/ambient/village.wav
-
-Other
-  audio/sfx/chest_open.wav
-  audio/sfx/merchant_open.wav
-  audio/sfx/merchant_coin.wav
+Not in current packs (add later under audio/ if needed)
+  Region ambient beds (forest/cave/village loops)
+  Long music beds
 
 Registry: scripts/audio/audio_catalog.gd
-Regenerate placeholders: tools/generate_audio_placeholders.ps1
+Router: scripts/autoload/audio_manager.gd

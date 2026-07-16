@@ -11,11 +11,38 @@ var pending_player_restore: bool = false
 var _playtime_base: float = 0.0
 var _session_start_sec: float = 0.0
 var _session_tracking: bool = false
+var _auto_save_elapsed: float = 0.0
+var _auto_save_interval: float = 300.0
 
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	_session_start_sec = _now()
+	set_process(true)
+	call_deferred("apply_auto_save_settings")
+
+
+func _process(delta: float) -> void:
+	if _auto_save_interval <= 0.0:
+		return
+	if GameManager == null or GameManager.current_state != GameManager.GameState.PLAYING:
+		return
+	if not _session_tracking:
+		return
+	_auto_save_elapsed += delta
+	if _auto_save_elapsed < _auto_save_interval:
+		return
+	_auto_save_elapsed = 0.0
+	if save_game(false):
+		EventBus.notice.emit("Auto-saved.")
+
+
+func apply_auto_save_settings() -> void:
+	if SettingsManager == null:
+		_auto_save_interval = 300.0
+		return
+	_auto_save_interval = SettingsManager.get_auto_save_interval_seconds()
+	_auto_save_elapsed = 0.0
 
 
 func has_save() -> bool:
@@ -26,18 +53,20 @@ func get_save_path() -> String:
 	return SAVE_PATH
 
 
-func save_game() -> bool:
+func save_game(show_notice: bool = true) -> bool:
 	EventBus.save_requested.emit()
 	_capture_all_state()
 	var file := FileAccess.open(SAVE_PATH, FileAccess.WRITE)
 	if file == null:
 		EventBus.save_completed.emit(false)
-		EventBus.notice.emit("Save failed.")
+		if show_notice:
+			EventBus.notice.emit("Save failed.")
 		return false
 	file.store_string(JSON.stringify(current_save.to_dictionary(), "\t"))
 	file.close()
 	EventBus.save_completed.emit(true)
-	EventBus.notice.emit("Game saved.")
+	if show_notice:
+		EventBus.notice.emit("Game saved.")
 	return true
 
 
@@ -91,6 +120,7 @@ func create_new_save() -> void:
 func begin_play_session() -> void:
 	_session_start_sec = _now()
 	_session_tracking = true
+	_auto_save_elapsed = 0.0
 
 
 func apply_pending_player_restore(player: Node) -> bool:
@@ -117,6 +147,20 @@ func _capture_all_state() -> void:
 	var player := _find_player()
 	if player != null and player.has_method("write_to_save_data"):
 		player.call("write_to_save_data", current_save)
+
+
+func get_playtime_seconds() -> float:
+	return _get_playtime_seconds()
+
+
+func format_playtime(seconds: float = -1.0) -> String:
+	var total: int = int(floor(seconds if seconds >= 0.0 else _get_playtime_seconds()))
+	var hours: int = total / 3600
+	var minutes: int = (total % 3600) / 60
+	var secs: int = total % 60
+	if hours > 0:
+		return "%d:%02d:%02d" % [hours, minutes, secs]
+	return "%d:%02d" % [minutes, secs]
 
 
 func _get_playtime_seconds() -> float:

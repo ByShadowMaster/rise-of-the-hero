@@ -120,7 +120,7 @@ func notify_aggro() -> void:
 	if _aggro_sound_played or health.is_dead:
 		return
 	_aggro_sound_played = true
-	AudioManager.play_sfx_id(&"enemy_aggro")
+	AudioManager.play_enemy_aggro()
 
 
 func clear_aggro() -> void:
@@ -135,7 +135,7 @@ func perform_attack() -> void:
 	face_player()
 	hitbox.damage = enemy_data.attack_damage
 	hitbox.enable()
-	AudioManager.play_sfx_id(&"enemy_attack")
+	AudioManager.play_enemy_attack()
 
 
 func begin_patrol() -> void:
@@ -248,11 +248,19 @@ func _on_died() -> void:
 	if state_machine != null:
 		state_machine.set_process(false)
 		state_machine.set_physics_process(false)
+	velocity = Vector3.ZERO
 	var enemy_id: StringName = enemy_data.id if enemy_data else &""
 	if loot_drop != null:
 		loot_drop.drop_loot(global_position, {"is_boss": self is BossBase, "luck": 0.0})
 	died.emit(enemy_id)
 	EventBus.enemy_died.emit(self, enemy_id)
+	# Presentation hook: prefer BossVisual, then EnemyVisual.
+	var visual := get_node_or_null("BossVisual")
+	if visual == null:
+		visual = get_node_or_null("EnemyVisual")
+	if visual != null and visual.has_method("play_death"):
+		visual.call("play_death")
+		return
 	var death_tween := create_tween()
 	death_tween.tween_property(self, "scale", Vector3(0.05, 0.05, 0.05), 0.25)
 	death_tween.tween_callback(queue_free)

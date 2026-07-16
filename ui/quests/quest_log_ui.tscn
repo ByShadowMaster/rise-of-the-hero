@@ -12,58 +12,148 @@ unique_name_in_owner = true
 title = "Quest Journal"
 show_gold = false
 
-[node name="ModeRow" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+[node name="TabRow" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="SearchRow" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="ModeQuests" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/ModeRow"]
+[node name="SearchEdit" type="LineEdit" parent="PanelFrame/Panel/Margin/VBox/ContentHost/SearchRow"]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Quests"
+placeholder_text = "Search quests and lore..."
+clear_button_enabled = true
 
-[node name="ModeLore" type="Button" parent="PanelFrame/Panel/Margin/VBox/ContentHost/ModeRow"]
+[node name="ResultCount" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/SearchRow"]
 unique_name_in_owner = true
 layout_mode = 2
-size_flags_horizontal = 3
-text = "Codex"
+theme_override_font_sizes/font_size = 11
+text = "0"
+vertical_alignment = 1
 
 [node name="Body" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 16
+theme_override_constants/separation = 12
 
-[node name="QuestList" type="ItemList" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+[node name="ListPanel" type="PanelContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(240, 360)
+custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
 
-[node name="Detail" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+[node name="ListMargin" type="MarginContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/ListPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="ListScroll" type="ScrollContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/ListPanel/ListMargin"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 380)
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="EntryList" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/ListPanel/ListMargin/ListScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="DetailPanel" type="PanelContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DetailMargin" type="MarginContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="DetailScroll" type="ScrollContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="DetailStack" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 10
 
-[node name="QuestTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+[node name="MetaLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "Quest"
+theme_override_font_sizes/font_size = 11
+text = ""
 
-[node name="QuestBody" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+[node name="QuestTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Select an entry"
+autowrap_mode = 3
+
+[node name="QuestBody" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
 unique_name_in_owner = true
 layout_mode = 2
 autowrap_mode = 3
-text = "Description"
+text = ""
 
-[node name="ObjectivesLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+[node name="ProgressHeader" type="HBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
 unique_name_in_owner = true
 layout_mode = 2
-size_flags_vertical = 3
-autowrap_mode = 3
+
+[node name="ProgressTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack/ProgressHeader"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 12
+text = "PROGRESS"
+
+[node name="ProgressPercent" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack/ProgressHeader"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "0%"
+horizontal_alignment = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+max_value = 1.0
+show_percentage = false
+
+[node name="ObjectivesTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
 text = "OBJECTIVES"
 
-[node name="RewardsLabel" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/Detail"]
+[node name="ObjectivesBox" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="RewardsTitle" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "REWARDS"
+
+[node name="RewardsBox" type="VBoxContainer" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="LoreBody" type="Label" parent="PanelFrame/Panel/Margin/VBox/ContentHost/Body/DetailPanel/DetailMargin/DetailScroll/DetailStack"]
 unique_name_in_owner = true
 layout_mode = 2
 autowrap_mode = 3
-text = "REWARDS"
+text = ""

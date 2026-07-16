@@ -23,10 +23,11 @@ func _ready() -> void:
 func apply_damage(info: DamageInfo) -> int:
 	if is_dead or is_invulnerable or info == null:
 		return 0
-	var mitigated: int = maxi(0, info.amount - defense)
-	if mitigated <= 0:
+	if info.amount <= 0:
 		damaged.emit(info)
 		return 0
+	# Always deal at least 1 so defense cannot fully nullify hits.
+	var mitigated: int = maxi(1, info.amount - defense)
 	current_health = maxi(0, current_health - mitigated)
 	damaged.emit(info)
 	health_changed.emit(current_health, max_health)

@@ -19,11 +19,17 @@ const GROUP_NAME: StringName = &"player"
 @onready var sword: SwordWeapon = $CameraPivot/SwordWeapon
 
 const FOOTSTEP_INTERVAL: float = 0.38
+const BASE_MOUSE_SENSITIVITY: float = 0.0025
 
 var _look_yaw: float = 0.0
 var _look_pitch: float = 0.0
 var _is_alive: bool = true
 var _footstep_timer: float = 0.0
+var _invert_y: bool = false
+var _look_sensitivity: float = BASE_MOUSE_SENSITIVITY
+var _shake_trauma: float = 0.0
+var _camera_base_pos: Vector3 = Vector3.ZERO
+var last_death_cause: String = "" ## Killer display name; empty means fallen in battle.
 
 
 func _ready() -> void:
@@ -48,8 +54,17 @@ func _ready() -> void:
 	InventoryManager.equipment_changed.connect(_on_equipment_changed)
 	stats.recompute_effective_stats(InventoryManager.get_equipment_bonuses())
 	health.set_max_health(stats.max_health, false)
+	if SettingsManager:
+		SettingsManager.settings_changed.connect(_on_settings_changed)
+		apply_look_settings(SettingsManager.mouse_sensitivity, SettingsManager.invert_y)
+		camera.fov = SettingsManager.field_of_view
+	else:
+		_look_sensitivity = mouse_sensitivity
+
 	health.defense = stats.defense
 	_sync_weapon_damage()
+	if camera != null:
+		_camera_base_pos = camera.position
 	EventBus.player_health_changed.emit(health.current_health, health.max_health)
 	EventBus.player_spawned.emit(self)
 
@@ -61,8 +76,12 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		var motion := event as InputEventMouseMotion
-		_look_yaw -= motion.relative.x * mouse_sensitivity
-		_look_pitch -= motion.relative.y * mouse_sensitivity
+		_look_yaw -= motion.relative.x * _look_sensitivity
+		var pitch_delta: float = motion.relative.y * _look_sensitivity
+		if _invert_y:
+			_look_pitch += pitch_delta
+		else:
+			_look_pitch -= pitch_delta
 		_look_pitch = clampf(_look_pitch, deg_to_rad(-85.0), deg_to_rad(85.0))
 		rotation.y = _look_yaw
 		camera_pivot.rotation.x = _look_pitch
@@ -87,7 +106,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y -= gravity * delta
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = jump_velocity
-		AudioManager.play_sfx_id(&"player_jump")
+		AudioManager.play_player_jump()
 	var input_dir := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var direction := (transform.basis * Vector3(input_dir.x, 0.0, input_dir.y)).normalized()
 	var speed: float = stats.move_speed
@@ -103,6 +122,30 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0.0, speed)
 	move_and_slide()
 	_update_footsteps(delta)
+	_update_camera_shake(delta)
+
+
+func _update_camera_shake(delta: float) -> void:
+	if camera == null:
+		return
+	if _shake_trauma <= 0.001:
+		_shake_trauma = 0.0
+		camera.position = _camera_base_pos
+		return
+	_shake_trauma = maxf(0.0, _shake_trauma - delta * 1.8)
+	var shake := _shake_trauma * _shake_trauma
+	var offset := Vector3(
+		randf_range(-1.0, 1.0) * shake * 0.08,
+		randf_range(-1.0, 1.0) * shake * 0.06,
+		0.0
+	)
+	camera.position = _camera_base_pos + offset
+
+
+func add_camera_shake(amount: float) -> void:
+	if SettingsManager and not SettingsManager.camera_shake:
+		return
+	_shake_trauma = clampf(_shake_trauma + amount, 0.0, 1.0)
 
 
 func _update_footsteps(delta: float) -> void:
@@ -113,7 +156,7 @@ func _update_footsteps(delta: float) -> void:
 		return
 	_footstep_timer -= delta
 	if _footstep_timer <= 0.0:
-		AudioManager.play_sfx_id(&"footstep")
+		AudioManager.play_player_footstep()
 		_footstep_timer = FOOTSTEP_INTERVAL
 
 
@@ -153,6 +196,21 @@ func apply_knockback(force: Vector3) -> void:
 	velocity.z += force.z
 
 
+func apply_look_settings(sensitivity_scale: float, invert_y: bool) -> void:
+	_look_sensitivity = BASE_MOUSE_SENSITIVITY * clampf(sensitivity_scale, 0.25, 3.0)
+	_invert_y = invert_y
+	mouse_sensitivity = _look_sensitivity
+
+
+func _on_settings_changed(section: StringName) -> void:
+	if section == &"all" or section == &"controls":
+		if SettingsManager:
+			apply_look_settings(SettingsManager.mouse_sensitivity, SettingsManager.invert_y)
+	if section == &"all" or section == &"gameplay":
+		if SettingsManager and camera:
+			camera.fov = SettingsManager.field_of_view
+
+
 func _sync_weapon_damage() -> void:
 	combat.attack_damage = maxi(stats.attack, 1)
 	if InventoryManager.equipped_weapon != null:
@@ -174,8 +232,12 @@ func _on_equipment_changed() -> void:
 
 func _on_hit_received(info: DamageInfo) -> void:
 	combat.modify_incoming_damage(info)
+	if info != null and info.amount > 0:
+		last_death_cause = _resolve_death_cause(info)
 	if info.knockback != Vector3.ZERO and info.amount > 0:
 		apply_knockback(info.knockback)
+	if info.amount > 0:
+		add_camera_shake(clampf(float(info.amount) / 40.0, 0.15, 0.55))
 
 
 func _on_health_changed(current: int, maximum: int) -> void:
@@ -191,6 +253,30 @@ func _on_died() -> void:
 	EventBus.player_died.emit()
 	GameManager.current_state = GameManager.GameState.GAME_OVER
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+
+func _resolve_death_cause(info: DamageInfo) -> String:
+	if info == null or info.source == null:
+		return ""
+	var source: Node = info.source
+	if "enemy_data" in source and source.enemy_data != null:
+		var data = source.enemy_data
+		var name_text: String = String(data.display_name)
+		if name_text.is_empty():
+			name_text = String(data.id).capitalize()
+		if not name_text.is_empty():
+			return name_text
+	if "boss_data" in source and source.boss_data != null:
+		var boss = source.boss_data
+		var boss_name: String = String(boss.display_name) if "display_name" in boss else ""
+		if boss_name.is_empty() and "boss_health_bar_title" in boss:
+			boss_name = String(boss.boss_health_bar_title)
+		if not boss_name.is_empty():
+			return boss_name
+	var node_name := String(source.name).strip_edges()
+	if not node_name.is_empty() and node_name != "HitboxComponent":
+		return node_name.replace("_", " ").capitalize()
+	return ""
 
 
 func respawn_at(world_position: Vector3, health_ratio: float = 0.5) -> void:

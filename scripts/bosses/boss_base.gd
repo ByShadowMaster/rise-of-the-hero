@@ -105,10 +105,14 @@ func set_phase(phase: int) -> void:
 		return
 	current_phase = phase
 	phase_changed.emit(current_phase)
-	if current_phase >= 2:
-		_cooldown_scale = 0.75
+	if boss_data != null:
+		EventBus.boss_phase_changed.emit(boss_data.id, current_phase)
 	if current_phase >= 3:
-		_cooldown_scale = 0.6
+		_cooldown_scale = 0.7
+	elif current_phase >= 2:
+		_cooldown_scale = 0.85
+	else:
+		_cooldown_scale = 1.0
 	if current_phase > _phase_notified and boss_data != null:
 		_phase_notified = current_phase
 		EventBus.notice.emit("%s grows more aggressive!" % boss_data.display_name)
@@ -170,7 +174,7 @@ func _perform_basic_melee() -> void:
 	hitbox.damage = enemy_data.attack_damage if enemy_data else 5
 	hitbox.knockback_force = 7.0
 	hitbox.enable()
-	AudioManager.play_sfx_id(&"enemy_attack")
+	AudioManager.play_enemy_attack()
 	_action_locked = false
 
 
@@ -180,7 +184,7 @@ func _start_melee(attack: BossAttackData) -> void:
 	hitbox.damage = attack.damage
 	hitbox.knockback_force = attack.knockback
 	hitbox.enable()
-	AudioManager.play_sfx_id(&"enemy_attack")
+	AudioManager.play_enemy_attack()
 	_flash_attack_color(Color(0.85, 0.45, 0.15))
 	_finish_action_after(attack.active_duration, attack.id)
 
@@ -200,7 +204,7 @@ func _start_charge(attack: BossAttackData) -> void:
 	hitbox.damage = attack.damage
 	hitbox.knockback_force = attack.knockback
 	hitbox.enable()
-	AudioManager.play_sfx_id(&"enemy_attack")
+	AudioManager.play_enemy_attack()
 	_flash_attack_color(Color(0.95, 0.2, 0.15))
 
 

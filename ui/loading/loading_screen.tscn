@@ -1,0 +1,134 @@
+[gd_scene load_steps=3 format=3 uid="uid://loading_screen_001"]
+
+[ext_resource type="Script" path="res://ui/loading/loading_screen.gd" id="1_screen"]
+[ext_resource type="PackedScene" path="res://ui/common/menu_atmosphere_bg.tscn" id="2_bg"]
+
+[node name="LoadingScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_screen")
+
+[node name="Atmosphere" parent="." instance=ExtResource("2_bg")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mist_strength = 0.28
+shaft_strength = 0.18
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.02, 0.02, 0.02, 0.35)
+
+[node name="Safe" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 40
+
+[node name="Root" type="VBoxContainer" parent="Safe"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="LogoSlot" type="CenterContainer" parent="Safe/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ArtFrame" type="PanelContainer" parent="Safe/Root"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ArtStack" type="Control" parent="Safe/Root/ArtFrame"]
+clip_contents = true
+custom_minimum_size = Vector2(0, 280)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ArtPlaceholder" type="ColorRect" parent="Safe/Root/ArtFrame/ArtStack"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18, 0.16, 0.14, 1)
+
+[node name="ArtTexture" type="TextureRect" parent="Safe/Root/ArtFrame/ArtStack"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ArtScrim" type="ColorRect" parent="Safe/Root/ArtFrame/ArtStack"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -88.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0.02, 0.02, 0.02, 0.72)
+
+[node name="ArtTitle" type="Label" parent="Safe/Root/ArtFrame/ArtStack"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -52.0
+offset_right = -20.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 22
+text = "Loading"
+vertical_alignment = 2
+
+[node name="TipBlock" type="VBoxContainer" parent="Safe/Root"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TipHeader" type="Label" parent="Safe/Root/TipBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "TIP"
+
+[node name="TipLabel" type="Label" parent="Safe/Root/TipBlock"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+text = "Craft better weapons at the forge"
+
+[node name="ProgressSlot" type="VBoxContainer" parent="Safe/Root"]
+unique_name_in_owner = true
+layout_mode = 2
